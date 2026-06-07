@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://ucf-henat.github.io/GeoOutageOnto/#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://ucf-henat.github.io/GeoOutageOnto/#","name":"GeoOutageOnto", "headline":"Document describing the ontology https://ucf-henat.github.io/GeoOutageOnto/#", "dateReleased":"Wed May 21 15:29:30 EDT 2025", "dateModified":"5/20/2025", "license":"https://creativecommons.org/licenses/by/4.0/deed.en", "codeRepository":"https://github.com/UCF-HENAT/GeoOutageOnto", "author":[{"@type":"Person","name":"Ethan Frakes"},{"@type":"Person","name":"Yinghui Wu"},{"@type":"Person","name":"Roger H. French"},{"@type":"Person","name":"Mengjie Li"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://ucf-henat.github.io/GeoOutageOnto/#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://ucf-henat.github.io/GeoOutageOnto/#","name":"GeoOutageOnto", "headline":"GeoOutageOnto 1.1.0 is an ontology for representing multimodal geospatial resilience knowledge about power outages and related hazards. This GeoOutageBench iteration models administrative areas, outage records, CDC Social Vulnerability Index records, HURDAT hurricane events and tracks, NOAA Storm Events, satellite platforms, sensors, nighttime-light imagery, outage prediction maps, and their spatial, temporal, provenance, and media relationships. It provides the schema context for GeoOutageKG 1.1 and supports ontology-grounded NL2SPARQL and spatiotemporal KGQA evaluation in GeoOutageBench.", "dateReleased":"Sun Jun 07 15:24:42 EDT 2026", "dateModified":"6/7/2026", "license":"https://creativecommons.org/licenses/by/4.0/deed.en", "codeRepository":"https://github.com/UCF-HENAT/GeoOutageBench", "author":[{"@type":"Person","name":"Ethan D. Frakes","url":"mailto:ethan.frakes@ucf.edu"},{"@type":"Person","name":"Amy Kvien","url":"mailto:amy.kvien@ucf.edu"},{"@type":"Person","name":"Rishabh Kundu","url":"mailto:rxk857@case.edu"},{"@type":"Person","name":"Redad Mehdi","url":"mailto:mxm1684@case.edu"},{"@type":"Person","name":"Van D. Tran","url":"mailto:vxt101@case.edu"},{"@type":"Person","name":"Vibha S. Mandayam","url":"mailto:vsm21@case.edu"},{"@type":"Person","name":"Kristopher O. Davis","url":"mailto:kristopher.davis@ucf.edu"},{"@type":"Person","name":"Erika I. Barcelos","url":"mailto:eib14@case.edu"},{"@type":"Person","name":"Roger H. French","url":"mailto:roger.french@case.edu"},{"@type":"Person","name":"Yinghui Wu","url":"mailto:yinghui.wu2@case.edu"},{"@type":"Person","name":"Mengjie Li","url":"mailto:mengjie.li@ucf.edu"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -61,6 +61,7 @@ function loadTOC(){
       $("#nstable").load("sections/ns-en.html"); 
       $("#overview").load("sections/overview-en.html"); 
       $("#description").load("sections/description-en.html"); 
+      $("#references").load("sections/references-en.html"); 
       $("#crossref").load("sections/crossref-en.html", null, loadHash); 
     });
     </script> 
@@ -74,18 +75,18 @@ function loadTOC(){
 
 
 <dl>
-<dt>Modified on: 5/20/2025</dt>
+<dt>Modified on: 6/7/2026</dt>
+<dt>This version:</dt>
+<dd><a href="1.1.0">1.1.0</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://ucf-henat.github.io/GeoOutageOnto/#">https://ucf-henat.github.io/GeoOutageOnto/#</a></dd>
-<dt>Issued on:</dt>
-<dd>Date issued</dd>
 <dt>Authors:</dt>
-<dd>Ethan Frakes, University of Central Florida</dd><dd>Yinghui Wu, Case Western Reserve University</dd><dd>Roger H. French, Case Western Reserve University</dd><dd>Mengjie Li, University of Central Florida</dd>
+<dd><a href="mailto:ethan.frakes@ucf.edu">Ethan D. Frakes</a>, <a href="https://www.ucf.edu/">University of Central Florida</a></dd><dd><a href="mailto:amy.kvien@ucf.edu">Amy Kvien</a>, <a href="https://www.ucf.edu/">University of Central Florida</a></dd><dd><a href="mailto:rxk857@case.edu">Rishabh Kundu</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:mxm1684@case.edu">Redad Mehdi</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:vxt101@case.edu">Van D. Tran</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:vsm21@case.edu">Vibha S. Mandayam</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:kristopher.davis@ucf.edu">Kristopher O. Davis</a>, <a href="https://www.ucf.edu/">University of Central Florida</a></dd><dd><a href="mailto:eib14@case.edu">Erika I. Barcelos</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:roger.french@case.edu">Roger H. French</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:yinghui.wu2@case.edu">Yinghui Wu</a>, <a href="https://case.edu/">Case Western Reserve University</a></dd><dd><a href="mailto:mengjie.li@ucf.edu">Mengjie Li</a>, <a href="https://www.ucf.edu/">University of Central Florida</a></dd>
 
 <dt>Publisher:</dt>
-<dd>UCF HENAT Lab</dd>
+<dd>UCF HENAT Lab & CWRU SDLE</dd>
 <dt>Imported Ontologies:</dt>
-<dd><a href="https://www.geosatdb.cn/#/">GeoSatDB</a></dd><dd><a href="https://www.w3.org/TR/mediaont-10/">Ontology for Media Resources</a></dd><dd><a href="https://www.dbpedia.org/">DBpedia</a></dd>
+<dd><a href="https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html">MDS-Onto</a></dd>
 
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.en" target="_blank"><img src="https://img.shields.io/badge/License-Creative%20Commons%20Attribution%204.0%20International-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/deed.en" /></a>
 <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="license" target="_blank">
@@ -97,10 +98,10 @@ function loadTOC(){
 <dt>DOI:</dt>
 <dd><a href="http://dx.doi.org/https://doi.org/10.17605/OSF.IO/QVD8B"><img src ="https://img.shields.io/badge/DOI-https://doi.org/10.17605/OSF.IO/QVD8B-blue.svg" alt="https://doi.org/10.17605/OSF.IO/QVD8B" /></a></dd>
 <dt>Vocabulary maintained at:</dt>
-<dd><a href="https://github.com/UCF-HENAT/GeoOutageOnto">https://github.com/UCF-HENAT/GeoOutageOnto</a></dd>
+<dd><a href="https://github.com/UCF-HENAT/GeoOutageBench">https://github.com/UCF-HENAT/GeoOutageBench</a></dd>
 </dl>
 
-<hr/>
+<a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
 </div>
 <div class="status">
 <div>
@@ -112,6 +113,7 @@ function loadTOC(){
      <div id="overview"></div>
      <div id="description"></div>
      <div id="crossref"></div>
+     <div id="references"></div>
 <div id="acknowledgments">
 <h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <p>

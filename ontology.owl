@@ -1,12 +1,45 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://www.w3.org/2002/07/owl#"
-     xml:base="http://www.w3.org/2002/07/owl"
+<rdf:RDF xmlns="https://ucf-henat.github.io/GeoOutageOnto/#Ontology#"
+     xml:base="https://ucf-henat.github.io/GeoOutageOnto/#Ontology"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
-    <Ontology/>
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#Ontology">
+        <owl:imports rdf:resource="https://cwrusdle.bitbucket.io/mds/Ontology"/>
+        <terms:creator>UCF HENAT &amp; CWRU SDLE Research Center</terms:creator>
+        <terms:description xml:lang="en">An ontology for representing geospatial resilience data, including outage records, satellite imagery, outage maps, storm events, hurricanes, counties, sensors, and spectral bands.</terms:description>
+        <rdfs:label xml:lang="en">GeoOutageOnto</rdfs:label>
+        <owl:versionInfo>1.1.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
     
 
 
@@ -22,65 +55,258 @@
     
 
 
+    <!-- https://cwrusdle.bitbucket.io/mds/containsSensor -->
+
+
+    <owl:ObjectProperty rdf:about="https://cwrusdle.bitbucket.io/mds/containsSensor"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/generatedBySatellite -->
+
+
+    <owl:ObjectProperty rdf:about="https://cwrusdle.bitbucket.io/mds/generatedBySatellite"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/generatedBySensor -->
+
+
+    <owl:ObjectProperty rdf:about="https://cwrusdle.bitbucket.io/mds/generatedBySensor"/>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#containsSensor -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#containsSensor">
+        <rdfs:subPropertyOf rdf:resource="https://cwrusdle.bitbucket.io/mds/containsSensor"/>
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#Satellite"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#Sensor"/>
+        <rdfs:comment xml:lang="en">Links a satellite directly to a sensor instrument that is equipped on board.</rdfs:comment>
+        <rdfs:label xml:lang="en">contains sensor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct"/>
+        <rdfs:comment xml:lang="en">Links a satellite image to the broader satellite dataset product used as its source.</rdfs:comment>
+        <rdfs:label xml:lang="en">derived from satellite dataset</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite -->
 
 
-    <ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite">
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage"/>
-        <rdfs:range rdf:resource="https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A"/>
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite">
+        <rdfs:subPropertyOf rdf:resource="https://cwrusdle.bitbucket.io/mds/generatedBySatellite"/>
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#Satellite"/>
         <rdfs:comment xml:lang="en">Indicates which satellite captured the image.</rdfs:comment>
         <rdfs:label xml:lang="en">from satellite</rdfs:label>
-    </ObjectProperty>
+    </owl:ObjectProperty>
     
 
 
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#fromSensor -->
 
 
-    <ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#fromSensor">
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage"/>
-        <rdfs:range rdf:resource="https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b"/>
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#fromSensor">
+        <rdfs:subPropertyOf rdf:resource="https://cwrusdle.bitbucket.io/mds/generatedBySensor"/>
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#Sensor"/>
         <rdfs:comment xml:lang="en">Indicates which sensor (instrument) on the satellite captured the image.</rdfs:comment>
         <rdfs:label xml:lang="en">from sensor</rdfs:label>
-    </ObjectProperty>
+    </owl:ObjectProperty>
     
 
 
-    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage -->
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage -->
 
 
-    <ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage">
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord"/>
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage">
+        <owl:inverseOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap"/>
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageMap"/>
         <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage"/>
-        <rdfs:comment xml:lang="en">Associates numerical outage record with NTL image from same day as recorded outage record.</rdfs:comment>
-        <rdfs:label xml:lang="en">has NTL image</rdfs:label>
-    </ObjectProperty>
+        <rdfs:comment xml:lang="en">Associates a power outage severity map with the NTL image from which it was generated.</rdfs:comment>
+        <rdfs:label xml:lang="en">generated from NTL image</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct"/>
+        <rdfs:comment xml:lang="en">Links a satellite image to the dataset product or collection from which it was derived.</rdfs:comment>
+        <rdfs:label xml:lang="en">has dataset product</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit"/>
+        <rdfs:comment xml:lang="en">Links a satellite to its orbital configuration or orbit classification.</rdfs:comment>
+        <rdfs:label xml:lang="en">has orbit</rdfs:label>
+    </owl:ObjectProperty>
     
 
 
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap -->
 
 
-    <ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap">
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap">
         <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage"/>
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord"/>
         <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageMap"/>
-        <rdfs:comment xml:lang="en">Associates numerical NTL image or outage record with power outage severity map generated from NTL image.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Associates an NTL image with a power outage severity map generated from that image.</rdfs:comment>
         <rdfs:label xml:lang="en">has outage map</rdfs:label>
-    </ObjectProperty>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule"/>
+        <rdfs:comment xml:lang="en">Links a satellite image to its source granule, tile, or scene.</rdfs:comment>
+        <rdfs:label xml:lang="en">has source granule</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem"/>
+        <rdfs:comment xml:lang="en">Links a satellite image to its coordinate reference system, projection, or spatial grid.</rdfs:comment>
+        <rdfs:label xml:lang="en">has spatial reference system</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand"/>
+        <rdfs:comment xml:lang="en">Links a satellite image or sensor to a spectral band it represents, captures, or supports.</rdfs:comment>
+        <rdfs:label xml:lang="en">has spectral band</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord"/>
+        <rdfs:comment xml:lang="en">Associates a hurricane event record with its individual 6-hourly position and intensity track records.</rdfs:comment>
+        <rdfs:label xml:lang="en">has track record</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#locatedInState -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#locatedInState">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#County"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#State"/>
+        <rdfs:comment xml:lang="en">Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance.</rdfs:comment>
+        <rdfs:label xml:lang="en">located in state</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#County"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#County"/>
+        <rdfs:comment xml:lang="en">Links a county to the counties that share a border with it.</rdfs:comment>
+        <rdfs:label xml:lang="en">neighboring counties</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#State"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#State"/>
+        <rdfs:comment xml:lang="en">Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it.</rdfs:comment>
+        <rdfs:label xml:lang="en">neighboring states</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#County"/>
+        <rdfs:comment xml:lang="en">Links a storm event to the county (via CZ_FIPS) where it took place.</rdfs:comment>
+        <rdfs:label xml:lang="en">occurred in county</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#occurredInState -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#occurredInState">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#State"/>
+        <rdfs:comment xml:lang="en">Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place.</rdfs:comment>
+        <rdfs:label xml:lang="en">occurred in state</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode -->
+
+
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord"/>
+        <rdfs:comment xml:lang="en">Links an individual storm event record to its broader storm episode record.</rdfs:comment>
+        <rdfs:label xml:lang="en">part of episode</rdfs:label>
+    </owl:ObjectProperty>
     
 
 
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#representsCounty -->
 
 
-    <ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#representsCounty">
-        <rdfs:domain rdf:resource="http://www.w3.org/ns/ma-ont#Image"/>
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord"/>
-        <rdfs:range rdf:resource="https://dbpedia.org/ontology/AdministrativeRegion"/>
-        <rdfs:comment xml:lang="en">Links an NTL image, outage map, or outage record to U.S. county (instance of dbo:AdministrativeRegion) that it depicts.</rdfs:comment>
+    <owl:ObjectProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#representsCounty">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"/>
+        <rdfs:range rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#County"/>
+        <rdfs:comment xml:lang="en">Links an NTL image, outage map, or outage record to U.S. county that it depicts.</rdfs:comment>
         <rdfs:label xml:lang="en">represents county</rdfs:label>
-    </ObjectProperty>
+    </owl:ObjectProperty>
     
 
 
@@ -96,27 +322,672 @@
     
 
 
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#lat -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#lat"/>
+    
+
+
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#long -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#long"/>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The date and time when the satellite observation was acquired.</rdfs:comment>
+        <rdfs:label xml:lang="en">Acquisition DateTime</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Age-adjusted all-cause mortality rate per 100,000 population.</rdfs:comment>
+        <rdfs:label xml:lang="en">All-Cause Mortality Rate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#basin -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#basin">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The ocean basin where the storm occurred (e.g., ATL, EPAC).</rdfs:comment>
+        <rdfs:label xml:lang="en">Basin</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Age-adjusted cancer mortality rate per 100,000 population.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cancer Mortality Rate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Age-adjusted cardiovascular disease mortality rate per 100,000 population.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cardiovascular Disease Mortality Rate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The estimated percentage of cloud cover in the satellite image or source granule.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cloud Cover Percentage</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The collection or processing version of the source satellite dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">Collection Version</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#damageCrops -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#damageCrops">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Estimated crop damage formatted as a string.</rdfs:comment>
+        <rdfs:label xml:lang="en">Crop Damage</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#damageProperty -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#damageProperty">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Estimated property damage formatted as a string (e.g., &apos;250K&apos;, &apos;2.5M&apos;).</rdfs:comment>
+        <rdfs:label xml:lang="en">Property Damage</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">A flag indicating whether the observation was acquired during daytime, nighttime, or both.</rdfs:comment>
+        <rdfs:label xml:lang="en">Day/Night Flag</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">Number of direct deaths attributed to the storm event.</rdfs:comment>
+        <rdfs:label xml:lang="en">Direct Deaths</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Percentage of adults with diagnosed diabetes.</rdfs:comment>
+        <rdfs:label xml:lang="en">Diabetes Prevalence</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#episodeId -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#episodeId">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The unique identifier for a storm episode.</rdfs:comment>
+        <rdfs:label xml:lang="en">Episode ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">Event end date and time for tabular data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Event End Time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">A descriptive narrative detailing the storm event&apos;s progression and impacts.</rdfs:comment>
+        <rdfs:label xml:lang="en">Event Narrative</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">Event start date and time for tabular data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Event Start Time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#fipsCode -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#fipsCode">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia.</rdfs:comment>
+        <rdfs:label xml:lang="en">FIPS Code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#granuleId -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#granuleId">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The source granule, scene, or file identifier for a satellite image.</rdfs:comment>
+        <rdfs:label xml:lang="en">Granule ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The official NHC storm identifier (e.g., AL092021).</rdfs:comment>
+        <rdfs:label xml:lang="en">Storm ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">Number of direct injuries attributed to the storm event.</rdfs:comment>
+        <rdfs:label xml:lang="en">Direct Injuries</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The instrument or acquisition mode used to capture the satellite image.</rdfs:comment>
+        <rdfs:label xml:lang="en">Instrument Mode</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#lat -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#lat">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#lat"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Latitude as a decimal literal.</rdfs:comment>
+        <rdfs:label xml:lang="en">Latitude</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/Latitude"/>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/hasLat"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#lon -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#lon">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#long"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Longitude as a decimal literal.</rdfs:comment>
+        <rdfs:label xml:lang="en">Longitude</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/Longitude"/>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/hasLong"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">The maximum sustained wind speed as a literal value in knots.</rdfs:comment>
+        <rdfs:label xml:lang="en">Maximum Sustained Wind Speed (knots)</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/WindSpeed"/>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/hasWindSpeed"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#minPressure -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#minPressure">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">The minimum central pressure of the storm in millibars.</rdfs:comment>
+        <rdfs:label xml:lang="en">Minimum Central Pressure (mb)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Percentage of population that identifies as racial/ethnic minority.</rdfs:comment>
+        <rdfs:label xml:lang="en">Minority Percentage</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages -->
 
 
-    <DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages">
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord"/>
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-        <rdfs:comment xml:lang="en">Numerical outage record for county at date and time from Eagle-I dataset.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Numerical outage record per customer for county at date and time from Eagle-I dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Number of Outages</rdfs:label>
-    </DatatypeProperty>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Percentage of adults with obesity (BMI &gt;= 30).</rdfs:comment>
+        <rdfs:label xml:lang="en">Obesity Prevalence</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The orbit number or pass identifier associated with the satellite image acquisition.</rdfs:comment>
+        <rdfs:label xml:lang="en">Orbit Number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#povertyRate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#povertyRate">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Percentage of population below poverty level.</rdfs:comment>
+        <rdfs:label xml:lang="en">Poverty Rate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#processingLevel -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#processingLevel">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The processing level of the satellite image product, such as L1B, L2, or L3.</rdfs:comment>
+        <rdfs:label xml:lang="en">Processing Level</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#productShortName -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#productShortName">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier.</rdfs:comment>
+        <rdfs:label xml:lang="en">Product Short Name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The date and time when the source image product or granule was produced or processed.</rdfs:comment>
+        <rdfs:label xml:lang="en">Production DateTime</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">A quality assurance flag or summary value associated with the satellite image.</rdfs:comment>
+        <rdfs:label xml:lang="en">Quality Flag</rdfs:label>
+    </owl:DatatypeProperty>
     
 
 
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime -->
 
 
-    <DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime">
-        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord"/>
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-        <rdfs:comment xml:lang="en">Date and time for numerical outage record for county from Eagle-I dataset.</rdfs:comment>
-        <rdfs:label xml:lang="en">Outage Record DateTime</rdfs:label>
-    </DatatypeProperty>
+        <rdfs:comment xml:lang="en">Date and time for tabular data, if only one time point provided.</rdfs:comment>
+        <rdfs:label xml:lang="en">Record DateTime</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+        <rdfs:comment xml:lang="en">A URL where the source satellite image, granule, or product metadata can be accessed.</rdfs:comment>
+        <rdfs:label xml:lang="en">Source Download URL</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://cwrusdle.bitbucket.io/mds/FileURI"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The native or nominal spatial resolution of the satellite image, including units when available.</rdfs:comment>
+        <rdfs:label xml:lang="en">Spatial Resolution</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#State"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia.</rdfs:comment>
+        <rdfs:label xml:lang="en">State Postal Code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#status -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#status">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The phase or status of the storm at a given time (e.g., TD, TS, HU).</rdfs:comment>
+        <rdfs:label xml:lang="en">Storm Status</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#stormEventId -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#stormEventId">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The unique identifier for a specific storm event.</rdfs:comment>
+        <rdfs:label xml:lang="en">Event ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#stormEventType -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#stormEventType">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Type of storm event from the NOAA Storm Events Database.</rdfs:comment>
+        <rdfs:label xml:lang="en">Storm Type</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The household composition and disability theme score from the SVI, including age, disability, and household structure.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Household Composition and Disability Theme Score</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The housing and transportation theme score from the SVI, including housing type and vehicle access.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Housing and Transportation Theme Score</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Minority Status and Language Theme Score</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Overall Score</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Socioeconomic Theme Score</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#sviYear -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#sviYear">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">The year of the SVI data record.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Year</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The temporal compositing or revisit interval represented by the satellite image product.</rdfs:comment>
+        <rdfs:label xml:lang="en">Temporal Resolution</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#tileId -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#tileId">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The spatial tile identifier associated with a gridded satellite image product.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tile ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#torFScale -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#torFScale">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2).</rdfs:comment>
+        <rdfs:label xml:lang="en">Tornado F-Scale</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#torLength -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#torLength">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">The length of the tornado track measured in miles.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tornado Length (miles)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#torWidth -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#torWidth">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">The maximum width of the tornado measured in yards.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tornado Width (yards)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">The estimated total population of the county from CDC SVI (E_TOTPOP).</rdfs:comment>
+        <rdfs:label xml:lang="en">Total Population</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate">
+        <rdfs:domain rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Percentage of civilian labor force that is unemployed.</rdfs:comment>
+        <rdfs:label xml:lang="en">Unemployment Rate</rdfs:label>
+    </owl:DatatypeProperty>
     
 
 
@@ -132,63 +1003,376 @@
     
 
 
-    <!-- http://www.w3.org/ns/ma-ont#Image -->
+    <!-- http://www.opengis.net/ont/geosparql#Feature -->
 
 
-    <Class rdf:about="http://www.w3.org/ns/ma-ont#Image"/>
+    <owl:Class rdf:about="http://www.opengis.net/ont/geosparql#Feature"/>
     
 
 
-    <!-- https://dbpedia.org/ontology/AdministrativeRegion -->
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing -->
 
 
-    <Class rdf:about="https://dbpedia.org/ontology/AdministrativeRegion"/>
+    <owl:Class rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/Band -->
+
+
+    <owl:Class rdf:about="https://cwrusdle.bitbucket.io/mds/Band"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/Dataset -->
+
+
+    <owl:Class rdf:about="https://cwrusdle.bitbucket.io/mds/Dataset"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/GeospatialFeature -->
+
+
+    <owl:Class rdf:about="https://cwrusdle.bitbucket.io/mds/GeospatialFeature"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/GeospatialRaster -->
+
+
+    <owl:Class rdf:about="https://cwrusdle.bitbucket.io/mds/GeospatialRaster"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/Satellite -->
+
+
+    <owl:Class rdf:about="https://cwrusdle.bitbucket.io/mds/Satellite"/>
+    
+
+
+    <!-- https://cwrusdle.bitbucket.io/mds/Sensor -->
+
+
+    <owl:Class rdf:about="https://cwrusdle.bitbucket.io/mds/Sensor"/>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity">
+        <rdfs:comment xml:lang="en">An entity associated with or representing an administrative area such as a U.S. county, state, territory, or the District of Columbia.</rdfs:comment>
+        <rdfs:label xml:lang="en">Administrative area-scoped entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#AquaImage -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#AquaImage">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:comment xml:lang="en">A subclass of mds:Image representing NASA Aqua satellite images.</rdfs:comment>
+        <rdfs:label xml:lang="en">Aqua Image</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#County -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#County">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing"/>
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/GeospatialFeature"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity"/>
+        <rdfs:comment xml:lang="en">A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata.</rdfs:comment>
+        <rdfs:label xml:lang="en">County</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity">
+        <rdfs:comment xml:lang="en">An entity associated with or representing a county.</rdfs:comment>
+        <rdfs:label xml:lang="en">County-scoped entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">Numerical outage record per customer for county at date and time from Eagle-I dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">Customer Outage Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#GOESImage -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#GOESImage">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:comment xml:lang="en">A subclass of mds:Image representing NOAA GOES satellite images.</rdfs:comment>
+        <rdfs:label xml:lang="en">GOES Image</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">A hurricane event from the NOAA HURDAT Database.</rdfs:comment>
+        <rdfs:label xml:lang="en">Hurricane Event Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity">
+        <rdfs:comment xml:lang="en">A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier.</rdfs:comment>
+        <rdfs:label xml:lang="en">Hurricane observation entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">A specific 6-hourly position and intensity record for a hurricane event.</rdfs:comment>
+        <rdfs:label xml:lang="en">Hurricane Track Record</rdfs:label>
+    </owl:Class>
     
 
 
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#NTLImage -->
 
 
-    <Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ma-ont#Image"/>
-        <rdfs:comment xml:lang="en">A subclass of ma-ont:Image representing Nighttime Light images from Black Marble Dataset.</rdfs:comment>
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:comment xml:lang="en">A subclass of mds:Image representing Nighttime Light images from Black Marble Dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">NTL Image</rdfs:label>
-    </Class>
+    </owl:Class>
     
 
 
     <!-- https://ucf-henat.github.io/GeoOutageOnto/#OutageMap -->
 
 
-    <Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#OutageMap">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ma-ont#Image"/>
-        <rdfs:comment xml:lang="en">Power outage map of county generated using NTL Imagery and Multimodal Outage Detector.</rdfs:comment>
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#OutageMap">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/GeospatialRaster"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"/>
+        <rdfs:comment xml:lang="en">A geospatial raster map representing power outage severity, generated from NTL Imagery.</rdfs:comment>
         <rdfs:label xml:lang="en">Outage Map</rdfs:label>
-    </Class>
+    </owl:Class>
     
 
 
-    <!-- https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord -->
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord -->
 
 
-    <Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">
-        <rdfs:comment xml:lang="en">Numerical outage record for county at date and time from Eagle-I dataset.</rdfs:comment>
-        <rdfs:label xml:lang="en">Outage Record</rdfs:label>
-    </Class>
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">A record from the CDC Social Vulnerability Index dataset for a specific county and year.</rdfs:comment>
+        <rdfs:label xml:lang="en">SVI Record</rdfs:label>
+    </owl:Class>
     
 
 
-    <!-- https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A -->
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#Satellite -->
 
 
-    <Class rdf:about="https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A"/>
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#Satellite">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/Satellite"/>
+        <rdfs:comment xml:lang="en">A satellite in orbit used for collecting geospatial data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Satellite</rdfs:label>
+    </owl:Class>
     
 
 
-    <!-- https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b -->
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct -->
 
 
-    <Class rdf:about="https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b"/>
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/Dataset"/>
+        <rdfs:comment xml:lang="en">A named satellite data product or collection used to derive satellite imagery, such as a NASA Earthdata product.</rdfs:comment>
+        <rdfs:label xml:lang="en">Satellite Dataset Product</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/GeospatialRaster"/>
+        <rdfs:comment xml:lang="en">A source satellite granule, tile, or scene from which an image was produced.</rdfs:comment>
+        <rdfs:label xml:lang="en">Satellite Granule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/GeospatialRaster"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity"/>
+        <rdfs:comment xml:lang="en">A satellite image used in the GeoOutageKG.</rdfs:comment>
+        <rdfs:label xml:lang="en">Satellite Image</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit">
+        <rdfs:comment xml:lang="en">An orbital configuration or orbit classification associated with a satellite.</rdfs:comment>
+        <rdfs:label xml:lang="en">Satellite Orbit</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#Sensor -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#Sensor">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/Sensor"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity"/>
+        <rdfs:comment xml:lang="en">A sensor aboard a satellite used for collecting geospatial data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Satellite Sensor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem">
+        <rdfs:comment xml:lang="en">A coordinate reference system, projection, or grid used by a geospatial raster.</rdfs:comment>
+        <rdfs:label xml:lang="en">Spatial Reference System</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/Band"/>
+        <rdfs:comment xml:lang="en">A specific spectral band of a satellite sensor, characterized by its wavelength and type.</rdfs:comment>
+        <rdfs:label xml:lang="en">Spectral Band</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity">
+        <rdfs:comment xml:lang="en">An entity associated with one or more spectral bands, such as a satellite image or sensor.</rdfs:comment>
+        <rdfs:label xml:lang="en">Spectral band-scoped entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#State -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#State">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing"/>
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/GeospatialFeature"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity"/>
+        <rdfs:comment xml:lang="en">A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata.</rdfs:comment>
+        <rdfs:label xml:lang="en">U.S. State</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">A larger overarching weather episode that may contain multiple individual storm events.</rdfs:comment>
+        <rdfs:label xml:lang="en">Storm Episode Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">A storm event that from the NOAA Storm Events Database.</rdfs:comment>
+        <rdfs:label xml:lang="en">Storm Event Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#TabularData -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#TabularData">
+        <rdfs:subClassOf rdf:resource="https://cwrusdle.bitbucket.io/mds/Dataset"/>
+        <rdfs:comment xml:lang="en">A tabular dataset, such as numerical outage records or storm event records.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tabular Data</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#TerraImage -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#TerraImage">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"/>
+        <rdfs:comment xml:lang="en">A subclass of mds:Image representing NASA Terra satellite images.</rdfs:comment>
+        <rdfs:label xml:lang="en">Terra Image</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"/>
+        <rdfs:comment xml:lang="en">A specific type of storm event representing a tornado, containing specific track and intensity metadata.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tornado Event Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord -->
+
+
+    <owl:Class rdf:about="https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord">
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"/>
+        <rdfs:subClassOf rdf:resource="https://ucf-henat.github.io/GeoOutageOnto/#TabularData"/>
+        <rdfs:comment xml:lang="en">A record from the CDC WONDER database containing health indicators for a specific county and year.</rdfs:comment>
+        <rdfs:label xml:lang="en">CDC WONDER Record</rdfs:label>
+    </owl:Class>
 </rdf:RDF>
 
 

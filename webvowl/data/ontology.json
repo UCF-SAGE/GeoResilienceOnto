@@ -1,120 +1,950 @@
 {
   "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
   "header" : {
-    "languages" : [ "en" ],
-    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "https://www.eoknowledgehub.cn/eo/resource", "http://www.w3.org/ns/ma-ont", "http://www.w3.org/2000/01/rdf-schema", "https://dbpedia.org/ontology", "http://www.w3.org/2001/XMLSchema", "https://ucf-henat.github.io/GeoOutageOnto/" ],
-    "iri" : "No IRI set"
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2003/01/geo/wgs84_pos", "http://www.w3.org/2001/XMLSchema", "https://ucf-henat.github.io/GeoOutageOnto/", "https://cwrusdle.bitbucket.io/mds", "http://www.opengis.net/ont/geosparql" ],
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#Ontology",
+    "version" : "1.1.0",
+    "author" : [ "UCF HENAT & CWRU SDLE Research Center" ],
+    "description" : {
+      "en" : "An ontology for representing geospatial resilience data, including outage records, satellite imagery, outage maps, storm events, hurricanes, counties, sensors, and spectral bands."
+    },
+    "labels" : {
+      "en" : "GeoOutageOnto"
+    },
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "UCF HENAT & CWRU SDLE Research Center",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.1.0",
+        "type" : "label"
+      } ]
+    }
   },
   "namespace" : [ ],
   "class" : [ {
-    "id" : "0",
-    "type" : "owl:Class"
-  }, {
-    "id" : "7",
-    "type" : "owl:Class"
-  }, {
-    "id" : "8",
-    "type" : "owl:Class"
-  }, {
-    "id" : "9",
+    "id" : "3",
     "type" : "owl:Class"
   }, {
     "id" : "6",
     "type" : "owl:Class"
   }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "53",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "70",
+    "type" : "owl:Class"
+  }, {
+    "id" : "76",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "83",
+    "type" : "owl:Class"
+  }, {
     "id" : "1",
     "type" : "owl:Class"
   }, {
-    "id" : "15",
+    "id" : "71",
     "type" : "owl:Class"
   }, {
-    "id" : "13",
+    "id" : "92",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "100",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "103",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "107",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "108",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "109",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "89",
+    "type" : "owl:Class"
+  }, {
+    "id" : "117",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "118",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "119",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "18",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "120",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "122",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "4",
     "type" : "owl:Class"
   }, {
-    "id" : "3",
+    "id" : "127",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "99",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "130",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "124",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "134",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "2",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "77",
+    "type" : "owl:Class"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "142",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "144",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "111",
+    "type" : "owl:Class"
+  }, {
+    "id" : "88",
+    "type" : "owl:Class"
+  }, {
+    "id" : "172",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "132",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "126",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "160",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "91",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "139",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "137",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "175",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageMap",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "OutageMap",
-      "en" : "Outage Map"
+      "IRI-based" : "AdministrativeAreaScopedEntity",
+      "en" : "Administrative area-scoped entity"
+    },
+    "subClasses" : [ "4", "5" ],
+    "comment" : {
+      "en" : "An entity associated with or representing an administrative area such as a U.S. county, state, territory, or the District of Columbia."
+    },
+    "attributes" : [ "external" ],
+    "id" : "3"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#GOESImage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GOESImage",
+      "en" : "GOES Image"
     },
     "comment" : {
-      "en" : "Power outage map of county generated using NTL Imagery and Multimodal Outage Detector."
+      "en" : "A subclass of mds:Image representing NOAA GOES satellite images."
     },
     "attributes" : [ "external" ],
-    "id" : "0",
+    "id" : "6",
     "superClasses" : [ "1" ]
   }, {
-    "iri" : "https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b",
-    "baseIri" : "https://www.eoknowledgehub.cn/eo/resource",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b"
+      "IRI-based" : "StormEventRecord",
+      "en" : "Storm Event Record"
+    },
+    "subClasses" : [ "16" ],
+    "comment" : {
+      "en" : "A storm event that from the NOAA Storm Events Database."
     },
     "attributes" : [ "external" ],
-    "id" : "7"
+    "id" : "13",
+    "superClasses" : [ "15" ]
   }, {
-    "instances" : 0,
-    "union" : [ "1", "3" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "8"
-  }, {
-    "iri" : "https://dbpedia.org/ontology/AdministrativeRegion",
-    "baseIri" : "https://dbpedia.org/ontology",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "AdministrativeRegion"
+      "IRI-based" : "SatelliteOrbit",
+      "en" : "Satellite Orbit"
+    },
+    "comment" : {
+      "en" : "An orbital configuration or orbit classification associated with a satellite."
     },
     "attributes" : [ "external" ],
-    "id" : "9"
+    "id" : "19"
   }, {
-    "instances" : 0,
-    "union" : [ "4", "3" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "6"
-  }, {
-    "iri" : "http://www.w3.org/ns/ma-ont#Image",
-    "baseIri" : "http://www.w3.org/ns/ma-ont",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Image"
-    },
-    "subClasses" : [ "0", "4" ],
-    "attributes" : [ "external" ],
-    "id" : "1"
-  }, {
-    "iri" : "https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A",
-    "baseIri" : "https://www.eoknowledgehub.cn/eo/resource",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "satellite.2011-061A"
+      "IRI-based" : "SpectralBandScopedEntity",
+      "en" : "Spectral band-scoped entity"
+    },
+    "subClasses" : [ "1", "20" ],
+    "comment" : {
+      "en" : "An entity associated with one or more spectral bands, such as a satellite image or sensor."
     },
     "attributes" : [ "external" ],
-    "id" : "15"
+    "id" : "10"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CustomerOutageRecord",
+      "en" : "Customer Outage Record"
+    },
+    "comment" : {
+      "en" : "Numerical outage record per customer for county at date and time from Eagle-I dataset."
+    },
+    "attributes" : [ "external" ],
+    "id" : "23",
+    "superClasses" : [ "24", "15" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CountyScopedEntity",
+      "en" : "County-scoped entity"
+    },
+    "subClasses" : [ "28", "29", "1", "23", "30" ],
+    "comment" : {
+      "en" : "An entity associated with or representing a county."
+    },
+    "attributes" : [ "external" ],
+    "id" : "24"
+  }, {
+    "iri" : "http://www.opengis.net/ont/geosparql#Feature",
+    "baseIri" : "http://www.opengis.net/ont/geosparql",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Feature"
+    },
+    "subClasses" : [ "4", "5" ],
+    "attributes" : [ "external" ],
+    "id" : "31"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpatialThing"
+    },
+    "subClasses" : [ "4", "5" ],
+    "attributes" : [ "external" ],
+    "id" : "41"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#TerraImage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TerraImage",
+      "en" : "Terra Image"
+    },
+    "comment" : {
+      "en" : "A subclass of mds:Image representing NASA Terra satellite images."
+    },
+    "attributes" : [ "external" ],
+    "id" : "48",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HurricaneObservationEntity",
+      "en" : "Hurricane observation entity"
+    },
+    "subClasses" : [ "26", "27" ],
+    "comment" : {
+      "en" : "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."
+    },
+    "attributes" : [ "external" ],
+    "id" : "53"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpectralBand",
+      "en" : "Spectral Band"
+    },
+    "comment" : {
+      "en" : "A specific spectral band of a satellite sensor, characterized by its wavelength and type."
+    },
+    "attributes" : [ "external" ],
+    "id" : "11",
+    "superClasses" : [ "58" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HurricaneTrackRecord",
+      "en" : "Hurricane Track Record"
+    },
+    "comment" : {
+      "en" : "A specific 6-hourly position and intensity record for a hurricane event."
+    },
+    "attributes" : [ "external" ],
+    "id" : "27",
+    "superClasses" : [ "15", "53" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Satellite",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Satellite"
+    },
+    "subClasses" : [ "71" ],
+    "attributes" : [ "external" ],
+    "id" : "70"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteGranule",
+      "en" : "Satellite Granule"
+    },
+    "comment" : {
+      "en" : "A source satellite granule, tile, or scene from which an image was produced."
+    },
+    "attributes" : [ "external" ],
+    "id" : "76",
+    "superClasses" : [ "77" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Band",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Band"
+    },
+    "subClasses" : [ "11" ],
+    "attributes" : [ "external" ],
+    "id" : "58"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/GeospatialFeature",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GeospatialFeature"
+    },
+    "subClasses" : [ "4", "5" ],
+    "attributes" : [ "external" ],
+    "id" : "83"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteImage",
+      "en" : "Satellite Image"
+    },
+    "subClasses" : [ "6", "88", "48", "89" ],
+    "comment" : {
+      "en" : "A satellite image used in the GeoOutageKG."
+    },
+    "attributes" : [ "external" ],
+    "id" : "1",
+    "superClasses" : [ "24", "77", "10" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#Satellite",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Satellite",
+      "en" : "Satellite"
+    },
+    "comment" : {
+      "en" : "A satellite in orbit used for collecting geospatial data."
+    },
+    "attributes" : [ "external" ],
+    "id" : "71",
+    "superClasses" : [ "70" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Sensor",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Sensor"
+    },
+    "subClasses" : [ "20" ],
+    "attributes" : [ "external" ],
+    "id" : "92"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SVIRecord",
+      "en" : "SVI Record"
+    },
+    "comment" : {
+      "en" : "A record from the CDC Social Vulnerability Index dataset for a specific county and year."
+    },
+    "attributes" : [ "external" ],
+    "id" : "29",
+    "superClasses" : [ "24", "15" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "93",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "100",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "103",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "104",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "13",
+    "id" : "105",
     "label" : {
       "IRI-based" : "integer"
     }
   }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "106",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "97",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "107",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "66",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "108",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "109",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#AquaImage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AquaImage",
+      "en" : "Aqua Image"
+    },
+    "comment" : {
+      "en" : "A subclass of mds:Image representing NASA Aqua satellite images."
+    },
+    "attributes" : [ "external" ],
+    "id" : "89",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "117",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "85",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HurricaneEventRecord",
+      "en" : "Hurricane Event Record"
+    },
+    "comment" : {
+      "en" : "A hurricane event from the NOAA HURDAT Database."
+    },
+    "attributes" : [ "external" ],
+    "id" : "26",
+    "superClasses" : [ "15", "53" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "64",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "18",
+    "id" : "22",
     "label" : {
       "IRI-based" : "dateTime"
     }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "118",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "119",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "18",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "120",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "57",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "75",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "122",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#County",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "County",
+      "en" : "County"
+    },
+    "comment" : {
+      "en" : "A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."
+    },
+    "attributes" : [ "external" ],
+    "id" : "4",
+    "superClasses" : [ "31", "3", "83", "41" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "127",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "99",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "68",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "129",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "130",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "95",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "124",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "55",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "134",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "2",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/GeospatialRaster",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GeospatialRaster"
+    },
+    "subClasses" : [ "28", "1", "76" ],
+    "attributes" : [ "external" ],
+    "id" : "77"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "102",
+    "label" : {
+      "IRI-based" : "anyURI"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "115",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "50",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "73",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "142",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "144",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpatialReferenceSystem",
+      "en" : "Spatial Reference System"
+    },
+    "comment" : {
+      "en" : "A coordinate reference system, projection, or grid used by a geospatial raster."
+    },
+    "attributes" : [ "external" ],
+    "id" : "111"
   }, {
     "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#NTLImage",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
@@ -124,160 +954,1889 @@
       "en" : "NTL Image"
     },
     "comment" : {
-      "en" : "A subclass of ma-ont:Image representing Nighttime Light images from Black Marble Dataset."
+      "en" : "A subclass of mds:Image representing Nighttime Light images from Black Marble Dataset."
     },
     "attributes" : [ "external" ],
-    "id" : "4",
+    "id" : "88",
     "superClasses" : [ "1" ]
   }, {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord",
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Dataset",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Dataset"
+    },
+    "subClasses" : [ "15", "81" ],
+    "attributes" : [ "external" ],
+    "id" : "172"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#Sensor",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "OutageRecord",
-      "en" : "Outage Record"
+      "IRI-based" : "Sensor",
+      "en" : "Satellite Sensor"
     },
     "comment" : {
-      "en" : "Numerical outage record for county at date and time from Eagle-I dataset."
+      "en" : "A sensor aboard a satellite used for collecting geospatial data."
     },
     "attributes" : [ "external" ],
-    "id" : "3"
+    "id" : "20",
+    "superClasses" : [ "92", "10" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#State",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "State",
+      "en" : "U.S. State"
+    },
+    "comment" : {
+      "en" : "A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."
+    },
+    "attributes" : [ "external" ],
+    "id" : "5",
+    "superClasses" : [ "31", "3", "83", "41" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "35",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "87",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "132",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "126",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageMap",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "OutageMap",
+      "en" : "Outage Map"
+    },
+    "comment" : {
+      "en" : "A geospatial raster map representing power outage severity, generated from NTL Imagery."
+    },
+    "attributes" : [ "external" ],
+    "id" : "28",
+    "superClasses" : [ "24", "77" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "160",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "91",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TornadoEventRecord",
+      "en" : "Tornado Event Record"
+    },
+    "comment" : {
+      "en" : "A specific type of storm event representing a tornado, containing specific track and intensity metadata."
+    },
+    "attributes" : [ "external" ],
+    "id" : "16",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "139",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "137",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "79",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "14",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "175",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TabularData",
+      "en" : "Tabular Data"
+    },
+    "subClasses" : [ "29", "26", "44", "13", "23", "27", "30" ],
+    "comment" : {
+      "en" : "A tabular dataset, such as numerical outage records or storm event records."
+    },
+    "attributes" : [ "external" ],
+    "id" : "15",
+    "superClasses" : [ "172" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "8",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StormEpisodeRecord",
+      "en" : "Storm Episode Record"
+    },
+    "comment" : {
+      "en" : "A larger overarching weather episode that may contain multiple individual storm events."
+    },
+    "attributes" : [ "external" ],
+    "id" : "44",
+    "superClasses" : [ "15" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "47",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "WONDERRecord",
+      "en" : "CDC WONDER Record"
+    },
+    "comment" : {
+      "en" : "A record from the CDC WONDER database containing health indicators for a specific county and year."
+    },
+    "attributes" : [ "external" ],
+    "id" : "30",
+    "superClasses" : [ "24", "15" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteDatasetProduct",
+      "en" : "Satellite Dataset Product"
+    },
+    "comment" : {
+      "en" : "A named satellite data product or collection used to derive satellite imagery, such as a NASA Earthdata product."
+    },
+    "attributes" : [ "external" ],
+    "id" : "81",
+    "superClasses" : [ "172" ]
   } ],
   "property" : [ {
-    "id" : "2",
+    "id" : "0",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "7",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "9",
     "type" : "owl:objectProperty"
-  }, {
-    "id" : "5",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "10",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "11",
-    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "12",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "14",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "16",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "17",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "21",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "25",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "19",
+    "id" : "32",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "37",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "36",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "39",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "42",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "43",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "46",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "49",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "51",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "54",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "56",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "59",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "65",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "67",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "69",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "74",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "82",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "86",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "90",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "94",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "98",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "101",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "114",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "116",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "121",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "123",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "125",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "131",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "133",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "135",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "136",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "138",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "140",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "141",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "143",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "145",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "146",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "147",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "148",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "149",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "150",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "151",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "152",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "153",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "154",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "155",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "156",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "158",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "159",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "161",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "162",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "163",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "164",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "165",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "166",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "167",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "168",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "169",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "170",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "171",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "113",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "173",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "174",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "176",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "177",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "178",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "179",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "180",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "181",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "182",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "183",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "184",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "185",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "186",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "187",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "188",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "189",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "190",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "191",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "192",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "193",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "194",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "195",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "196",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "197",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "198",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "199",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "200",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "157",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "201",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "202",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "203",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "204",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "205",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "206",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "207",
+    "type" : "rdfs:SubClassOf"
   } ],
   "propertyAttribute" : [ {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "4",
+    "range" : "2",
     "label" : {
-      "IRI-based" : "hasNTLImage",
-      "en" : "has NTL image"
+      "IRI-based" : "spatialResolution",
+      "en" : "Spatial Resolution"
     },
-    "domain" : "3",
+    "domain" : "1",
     "comment" : {
-      "en" : "Associates numerical outage record with NTL image from same day as recorded outage record."
+      "en" : "The native or nominal spatial resolution of the satellite image, including units when available."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "0"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "acquisitionDateTime",
+      "en" : "Acquisition DateTime"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The date and time when the satellite observation was acquired."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "11",
+    "label" : {
+      "IRI-based" : "hasSpectralBand",
+      "en" : "has spectral band"
+    },
+    "domain" : "10",
+    "comment" : {
+      "en" : "Links a satellite image or sensor to a spectral band it represents, captures, or supports."
     },
     "attributes" : [ "external", "object" ],
-    "id" : "2"
+    "id" : "9"
   }, {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#damageCrops",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "0",
+    "range" : "14",
     "label" : {
-      "IRI-based" : "hasOutageMap",
-      "en" : "has outage map"
+      "IRI-based" : "damageCrops",
+      "en" : "Crop Damage"
     },
-    "domain" : "6",
+    "domain" : "13",
     "comment" : {
-      "en" : "Associates numerical NTL image or outage record with power outage severity map generated from NTL image."
+      "en" : "Estimated crop damage formatted as a string."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "5"
-  }, {
-    "range" : "1",
-    "domain" : "0",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "10"
-  }, {
-    "range" : "1",
-    "domain" : "4",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "11"
-  }, {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages",
-    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "13",
-    "label" : {
-      "IRI-based" : "numberOfOutages",
-      "en" : "Number of Outages"
-    },
-    "domain" : "3",
-    "comment" : {
-      "en" : "Numerical outage record for county at date and time from Eagle-I dataset."
-    },
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "12"
   }, {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#representsCounty",
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "9",
+    "range" : "18",
     "label" : {
-      "IRI-based" : "representsCounty",
-      "en" : "represents county"
+      "IRI-based" : "deathsDirect",
+      "en" : "Direct Deaths"
     },
-    "domain" : "8",
+    "domain" : "13",
     "comment" : {
-      "en" : "Links an NTL image, outage map, or outage record to U.S. county (instance of dbo:AdministrativeRegion) that it depicts."
+      "en" : "Number of direct deaths attributed to the storm event."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "17"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "eventEndTime",
+      "en" : "Event End Time"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "Event end date and time for tabular data."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "21"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "hasTrackRecord",
+      "en" : "has track record"
+    },
+    "domain" : "26",
+    "comment" : {
+      "en" : "Associates a hurricane event record with its individual 6-hourly position and intensity track records."
     },
     "attributes" : [ "external", "object" ],
-    "id" : "14"
+    "id" : "25"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "dayNightFlag",
+      "en" : "Day/Night Flag"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "A flag indicating whether the observation was acquired during daytime, nighttime, or both."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "32"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/generatedBySensor",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "generatedBySensor"
+    },
+    "domain" : "35",
+    "subproperty" : [ "36" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "34"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#torFScale",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "torFScale",
+      "en" : "Tornado F-Scale"
+    },
+    "domain" : "16",
+    "comment" : {
+      "en" : "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "37"
   }, {
     "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#fromSensor",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "7",
+    "range" : "20",
     "label" : {
       "IRI-based" : "fromSensor",
       "en" : "from sensor"
     },
-    "domain" : "4",
+    "superproperty" : [ "34" ],
+    "domain" : "1",
     "comment" : {
       "en" : "Indicates which sensor (instrument) on the satellite captured the image."
     },
     "attributes" : [ "external", "object" ],
-    "id" : "16"
+    "id" : "36"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "injuriesDirect",
+      "en" : "Direct Injuries"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Number of direct injuries attributed to the storm event."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "39"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#occurredInState",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "occurredInState",
+      "en" : "occurred in state"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "42"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#episodeId",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "episodeId",
+      "en" : "Episode ID"
+    },
+    "domain" : "44",
+    "comment" : {
+      "en" : "The unique identifier for a storm episode."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "43"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "allCauseMortalityRate",
+      "en" : "All-Cause Mortality Rate"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Age-adjusted all-cause mortality rate per 100,000 population."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "46"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "50",
+    "label" : {
+      "IRI-based" : "statePostalCode",
+      "en" : "State Postal Code"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "49"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/containsSensor",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "containsSensor"
+    },
+    "domain" : "35",
+    "subproperty" : [ "52" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "51"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#stormEventType",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "stormEventType",
+      "en" : "Storm Type"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Type of storm event from the NOAA Storm Events Database."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "54"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#torLength",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "57",
+    "label" : {
+      "IRI-based" : "torLength",
+      "en" : "Tornado Length (miles)"
+    },
+    "domain" : "16",
+    "comment" : {
+      "en" : "The length of the tornado track measured in miles."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "56"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#tileId",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "tileId",
+      "en" : "Tile ID"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The spatial tile identifier associated with a gridded satellite image product."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "59"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "62",
+    "label" : {
+      "IRI-based" : "recordDateTime",
+      "en" : "Record DateTime"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "Date and time for tabular data, if only one time point provided."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "61"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "eventNarrative",
+      "en" : "Event Narrative"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "A descriptive narrative detailing the storm event's progression and impacts."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "63"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "66",
+    "label" : {
+      "IRI-based" : "instrumentMode",
+      "en" : "Instrument Mode"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The instrument or acquisition mode used to capture the satellite image."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "65"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "sviMinorityStatusLanguageTheme",
+      "en" : "SVI Minority Status and Language Theme Score"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "67"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "44",
+    "label" : {
+      "IRI-based" : "partOfEpisode",
+      "en" : "part of episode"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Links an individual storm event record to its broader storm episode record."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "69"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "73",
+    "label" : {
+      "IRI-based" : "productionDateTime",
+      "en" : "Production DateTime"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The date and time when the source image product or granule was produced or processed."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "75",
+    "label" : {
+      "IRI-based" : "totalPopulation",
+      "en" : "Total Population"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The estimated total population of the county from CDC SVI (E_TOTPOP)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "74"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "79",
+    "label" : {
+      "IRI-based" : "collectionVersion",
+      "en" : "Collection Version"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The collection or processing version of the source satellite dataset."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "78"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "derivedFromSatelliteDataset",
+      "en" : "derived from satellite dataset"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Links a satellite image to the broader satellite dataset product used as its source."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "80"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "76",
+    "label" : {
+      "IRI-based" : "hasSourceGranule",
+      "en" : "has source granule"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Links a satellite image to its source granule, tile, or scene."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "82"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#granuleId",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "85",
+    "label" : {
+      "IRI-based" : "granuleId",
+      "en" : "Granule ID"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The source granule, scene, or file identifier for a satellite image."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "84"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "87",
+    "label" : {
+      "IRI-based" : "unemploymentRate",
+      "en" : "Unemployment Rate"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Percentage of civilian labor force that is unemployed."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "86"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "91",
+    "label" : {
+      "IRI-based" : "cancerMortalityRate",
+      "en" : "Cancer Mortality Rate"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Age-adjusted cancer mortality rate per 100,000 population."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "90"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "95",
+    "label" : {
+      "IRI-based" : "sviOverallScore",
+      "en" : "SVI Overall Score"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "94"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "97",
+    "label" : {
+      "IRI-based" : "numberOfOutages",
+      "en" : "Number of Outages"
+    },
+    "domain" : "23",
+    "comment" : {
+      "en" : "Numerical outage record per customer for county at date and time from Eagle-I dataset."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "96"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sviYear",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "99",
+    "label" : {
+      "IRI-based" : "sviYear",
+      "en" : "SVI Year"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The year of the SVI data record."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "98"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "102",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/FileURI",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "sourceDownloadUrl",
+      "en" : "Source Download URL"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "A URL where the source satellite image, granule, or product metadata can be accessed."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "101"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "111",
+    "label" : {
+      "IRI-based" : "hasSpatialReferenceSystem",
+      "en" : "has spatial reference system"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Links a satellite image to its coordinate reference system, projection, or spatial grid."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "110"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage",
+    "inverse" : "113",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "88",
+    "label" : {
+      "IRI-based" : "generatedFromNTLImage",
+      "en" : "generated from NTL image"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Associates a power outage severity map with the NTL image from which it was generated."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "112"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#status",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "115",
+    "label" : {
+      "IRI-based" : "status",
+      "en" : "Storm Status"
+    },
+    "domain" : "27",
+    "comment" : {
+      "en" : "The phase or status of the storm at a given time (e.g., TD, TS, HU)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "114"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#representsCounty",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "representsCounty",
+      "en" : "represents county"
+    },
+    "domain" : "24",
+    "comment" : {
+      "en" : "Links an NTL image, outage map, or outage record to U.S. county that it depicts."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "116"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#torWidth",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "122",
+    "label" : {
+      "IRI-based" : "torWidth",
+      "en" : "Tornado Width (yards)"
+    },
+    "domain" : "16",
+    "comment" : {
+      "en" : "The maximum width of the tornado measured in yards."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "121"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "124",
+    "label" : {
+      "IRI-based" : "sviHouseholdCompositionDisabilityTheme",
+      "en" : "SVI Household Composition and Disability Theme Score"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The household composition and disability theme score from the SVI, including age, disability, and household structure."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "123"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#long",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "range" : "126",
+    "label" : {
+      "IRI-based" : "long"
+    },
+    "domain" : "35",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "125"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#fipsCode",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "118",
+    "label" : {
+      "IRI-based" : "fipsCode",
+      "en" : "FIPS Code"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "128"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#lat",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "range" : "132",
+    "label" : {
+      "IRI-based" : "lat"
+    },
+    "domain" : "35",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "131"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#stormEventId",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "134",
+    "label" : {
+      "IRI-based" : "stormEventId",
+      "en" : "Event ID"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The unique identifier for a specific storm event."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "133"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#povertyRate",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "100",
+    "label" : {
+      "IRI-based" : "povertyRate",
+      "en" : "Poverty Rate"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Percentage of population below poverty level."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "135"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "137",
+    "label" : {
+      "IRI-based" : "cloudCoverPercentage",
+      "en" : "Cloud Cover Percentage"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The estimated percentage of cloud cover in the satellite image or source granule."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "136"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "139",
+    "label" : {
+      "IRI-based" : "cardiovascularDiseaseMortalityRate",
+      "en" : "Cardiovascular Disease Mortality Rate"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Age-adjusted cardiovascular disease mortality rate per 100,000 population."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "138"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "minorityPercentage",
+      "en" : "Minority Percentage"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Percentage of population that identifies as racial/ethnic minority."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "140"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "119",
+    "label" : {
+      "IRI-based" : "eventStartTime",
+      "en" : "Event Start Time"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "Event start date and time for tabular data."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "141"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "hasDatasetProduct",
+      "en" : "has dataset product"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Links a satellite image to the dataset product or collection from which it was derived."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "143"
+  }, {
+    "range" : "77",
+    "domain" : "28",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "145"
+  }, {
+    "range" : "41",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "146"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#processingLevel",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "93",
+    "label" : {
+      "IRI-based" : "processingLevel",
+      "en" : "Processing Level"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The processing level of the satellite image product, such as L1B, L2, or L3."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "147"
+  }, {
+    "range" : "77",
+    "domain" : "76",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "148"
+  }, {
+    "range" : "77",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "149"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "108",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/WindSpeed",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/hasWindSpeed",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "maxSustainedWindSpeed",
+      "en" : "Maximum Sustained Wind Speed (knots)"
+    },
+    "domain" : "53",
+    "comment" : {
+      "en" : "The maximum sustained wind speed as a literal value in knots."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "150"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "neighboringCounties",
+      "en" : "neighboring counties"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Links a county to the counties that share a border with it."
+    },
+    "attributes" : [ "external", "object", "symmetric" ],
+    "id" : "151"
+  }, {
+    "range" : "41",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "152"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "130",
+    "label" : {
+      "IRI-based" : "sviSocioeconomicTheme",
+      "en" : "SVI Socioeconomic Theme Score"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "153"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#locatedInState",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "locatedInState",
+      "en" : "located in state"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "154"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#productShortName",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "142",
+    "label" : {
+      "IRI-based" : "productShortName",
+      "en" : "Product Short Name"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "155"
   }, {
     "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "15",
+    "range" : "71",
     "label" : {
       "IRI-based" : "fromSatellite",
       "en" : "from satellite"
     },
-    "domain" : "4",
+    "superproperty" : [ "157" ],
+    "domain" : "1",
     "comment" : {
       "en" : "Indicates which satellite captured the image."
     },
     "attributes" : [ "external", "object" ],
-    "id" : "17"
+    "id" : "156"
   }, {
-    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime",
+    "range" : "31",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "158"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#basin",
     "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
-    "range" : "18",
+    "range" : "160",
     "label" : {
-      "IRI-based" : "recordDateTime",
-      "en" : "Outage Record DateTime"
+      "IRI-based" : "basin",
+      "en" : "Basin"
     },
-    "domain" : "3",
+    "domain" : "26",
     "comment" : {
-      "en" : "Date and time for numerical outage record for county from Eagle-I dataset."
+      "en" : "The ocean basin where the storm occurred (e.g., ATL, EPAC)."
     },
-    "attributes" : [ "external", "datatype" ],
-    "id" : "19"
+    "attributes" : [ "datatype", "external" ],
+    "id" : "159"
+  }, {
+    "range" : "31",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "161"
+  }, {
+    "range" : "24",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "162"
+  }, {
+    "range" : "24",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "163"
+  }, {
+    "range" : "24",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "164"
+  }, {
+    "range" : "24",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "165"
+  }, {
+    "range" : "10",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "166"
+  }, {
+    "range" : "13",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "167"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "144",
+    "label" : {
+      "IRI-based" : "qualityFlag",
+      "en" : "Quality Flag"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "A quality assurance flag or summary value associated with the satellite image."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "168"
+  }, {
+    "range" : "24",
+    "domain" : "28",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "169"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "117",
+    "label" : {
+      "IRI-based" : "hurricaneId",
+      "en" : "Storm ID"
+    },
+    "domain" : "26",
+    "comment" : {
+      "en" : "The official NHC storm identifier (e.g., AL092021)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "170"
+  }, {
+    "range" : "10",
+    "domain" : "20",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "171"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#containsSensor",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "20",
+    "label" : {
+      "IRI-based" : "containsSensor",
+      "en" : "contains sensor"
+    },
+    "superproperty" : [ "51" ],
+    "domain" : "71",
+    "comment" : {
+      "en" : "Links a satellite directly to a sensor instrument that is equipped on board."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "52"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "hasOutageMap",
+      "en" : "has outage map"
+    },
+    "domain" : "88",
+    "comment" : {
+      "en" : "Associates an NTL image with a power outage severity map generated from that image."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "113"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#lat",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "107",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/hasLat",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/Latitude",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "lat",
+      "en" : "Latitude"
+    },
+    "domain" : "35",
+    "comment" : {
+      "en" : "Latitude as a decimal literal."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "173"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#damageProperty",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "175",
+    "label" : {
+      "IRI-based" : "damageProperty",
+      "en" : "Property Damage"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "174"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "106",
+    "label" : {
+      "IRI-based" : "obesityPrevalence",
+      "en" : "Obesity Prevalence"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Percentage of adults with obesity (BMI >= 30)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "176"
+  }, {
+    "range" : "3",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "177"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "103",
+    "label" : {
+      "IRI-based" : "orbitNumber",
+      "en" : "Orbit Number"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The orbit number or pass identifier associated with the satellite image acquisition."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "178"
+  }, {
+    "range" : "92",
+    "domain" : "20",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "179"
+  }, {
+    "range" : "3",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "180"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "hasOrbit",
+      "en" : "has orbit"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Links a satellite to its orbital configuration or orbit classification."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "181"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "neighboringStates",
+      "en" : "neighboring states"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."
+    },
+    "attributes" : [ "external", "object", "symmetric" ],
+    "id" : "182"
+  }, {
+    "range" : "1",
+    "domain" : "89",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "183"
+  }, {
+    "range" : "1",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "184"
+  }, {
+    "range" : "1",
+    "domain" : "48",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "185"
+  }, {
+    "range" : "1",
+    "domain" : "88",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "186"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "129",
+    "label" : {
+      "IRI-based" : "sviHousingTransportationTheme",
+      "en" : "SVI Housing and Transportation Theme Score"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "The housing and transportation theme score from the SVI, including housing type and vehicle access."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "187"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#lon",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "109",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/Longitude",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/hasLong",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "lon",
+      "en" : "Longitude"
+    },
+    "domain" : "35",
+    "comment" : {
+      "en" : "Longitude as a decimal literal."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "188"
+  }, {
+    "range" : "15",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "189"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "occurredInCounty",
+      "en" : "occurred in county"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Links a storm event to the county (via CZ_FIPS) where it took place."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "190"
+  }, {
+    "range" : "15",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "191"
+  }, {
+    "range" : "83",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "192"
+  }, {
+    "range" : "83",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "193"
+  }, {
+    "range" : "15",
+    "domain" : "44",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "194"
+  }, {
+    "range" : "15",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "195"
+  }, {
+    "range" : "15",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "196"
+  }, {
+    "range" : "15",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "197"
+  }, {
+    "range" : "15",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "198"
+  }, {
+    "range" : "58",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "199"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "120",
+    "label" : {
+      "IRI-based" : "diabetesPrevalence",
+      "en" : "Diabetes Prevalence"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Percentage of adults with diagnosed diabetes."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "200"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/generatedBySatellite",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "generatedBySatellite"
+    },
+    "domain" : "35",
+    "subproperty" : [ "156" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "157"
+  }, {
+    "range" : "70",
+    "domain" : "71",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "201"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#minPressure",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "105",
+    "label" : {
+      "IRI-based" : "minPressure",
+      "en" : "Minimum Central Pressure (mb)"
+    },
+    "domain" : "53",
+    "comment" : {
+      "en" : "The minimum central pressure of the storm in millibars."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "202"
+  }, {
+    "range" : "53",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "203"
+  }, {
+    "range" : "53",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "204"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "127",
+    "label" : {
+      "IRI-based" : "temporalResolution",
+      "en" : "Temporal Resolution"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "The temporal compositing or revisit interval represented by the satellite image product."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "205"
+  }, {
+    "range" : "172",
+    "domain" : "81",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "206"
+  }, {
+    "range" : "172",
+    "domain" : "15",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "207"
   } ]
 }
