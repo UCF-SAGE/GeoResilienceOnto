@@ -27,5 +27,5 @@
 	 prov:wasAttributedTo <mailto:mengjie.li@ucf.edu>;
 	 dc:creator <mailto:mengjie.li@ucf.edu>;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
-	 prov:specializationOf <https://ucf-henat.github.io/GeoOutageOnto/#>;
+	 prov:specializationOf <https://ucf-sage.github.io/GeoOutageOnto/#>;
 .

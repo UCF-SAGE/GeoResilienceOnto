@@ -1,9 +1,9 @@
-<https://ucf-henat.github.io/GeoOutageOnto/#Ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Ontology> <http://www.w3.org/2002/07/owl#imports> <https://cwrusdle.bitbucket.io/mds/Ontology> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Ontology> <http://purl.org/dc/terms/creator> "UCF HENAT & CWRU SDLE Research Center" .
-<https://ucf-henat.github.io/GeoOutageOnto/#Ontology> <http://purl.org/dc/terms/description> "An ontology for representing geospatial resilience data, including outage records, satellite imagery, outage maps, storm events, hurricanes, counties, sensors, and spectral bands."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#Ontology> <http://www.w3.org/2000/01/rdf-schema#label> "GeoOutageOnto"@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#Ontology> <http://www.w3.org/2002/07/owl#versionInfo> "1.1.0" .
+<https://purl.archive.org/geooutageonto/#Ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://purl.archive.org/geooutageonto/#Ontology> <http://www.w3.org/2002/07/owl#imports> <https://cwrusdle.bitbucket.io/mds/Ontology> .
+<https://purl.archive.org/geooutageonto/#Ontology> <http://purl.org/dc/terms/creator> "UCF SAGE & CWRU SDLE Research Center" .
+<https://purl.archive.org/geooutageonto/#Ontology> <http://purl.org/dc/terms/description> "An ontology for representing geospatial resilience data, including outage records, satellite imagery, outage maps, storm events, hurricanes, counties, sensors, and spectral bands."@en .
+<https://purl.archive.org/geooutageonto/#Ontology> <http://www.w3.org/2000/01/rdf-schema#label> "GeoOutageOnto"@en .
+<https://purl.archive.org/geooutageonto/#Ontology> <http://www.w3.org/2002/07/owl#versionInfo> "1.1.0" .
 # 
 # 
 # #################################################################
@@ -37,144 +37,144 @@
 # https://cwrusdle.bitbucket.io/mds/generatedBySensor
 <https://cwrusdle.bitbucket.io/mds/generatedBySensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#containsSensor
-<https://ucf-henat.github.io/GeoOutageOnto/#containsSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://cwrusdle.bitbucket.io/mds/containsSensor> .
-<https://ucf-henat.github.io/GeoOutageOnto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#Satellite> .
-<https://ucf-henat.github.io/GeoOutageOnto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#Sensor> .
-<https://ucf-henat.github.io/GeoOutageOnto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite directly to a sensor instrument that is equipped on board."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#label> "contains sensor"@en .
+# https://purl.archive.org/geooutageonto/#containsSensor
+<https://purl.archive.org/geooutageonto/#containsSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://cwrusdle.bitbucket.io/mds/containsSensor> .
+<https://purl.archive.org/geooutageonto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#Satellite> .
+<https://purl.archive.org/geooutageonto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#Sensor> .
+<https://purl.archive.org/geooutageonto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite directly to a sensor instrument that is equipped on board."@en .
+<https://purl.archive.org/geooutageonto/#containsSensor> <http://www.w3.org/2000/01/rdf-schema#label> "contains sensor"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset
-<https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct> .
-<https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to the broader satellite dataset product used as its source."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#label> "derived from satellite dataset"@en .
+# https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset
+<https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct> .
+<https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to the broader satellite dataset product used as its source."@en .
+<https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset> <http://www.w3.org/2000/01/rdf-schema#label> "derived from satellite dataset"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://cwrusdle.bitbucket.io/mds/generatedBySatellite> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#Satellite> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates which satellite captured the image."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#label> "from satellite"@en .
+# https://purl.archive.org/geooutageonto/#fromSatellite
+<https://purl.archive.org/geooutageonto/#fromSatellite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://cwrusdle.bitbucket.io/mds/generatedBySatellite> .
+<https://purl.archive.org/geooutageonto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#Satellite> .
+<https://purl.archive.org/geooutageonto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates which satellite captured the image."@en .
+<https://purl.archive.org/geooutageonto/#fromSatellite> <http://www.w3.org/2000/01/rdf-schema#label> "from satellite"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#fromSensor
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://cwrusdle.bitbucket.io/mds/generatedBySensor> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#Sensor> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates which sensor (instrument) on the satellite captured the image."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#label> "from sensor"@en .
+# https://purl.archive.org/geooutageonto/#fromSensor
+<https://purl.archive.org/geooutageonto/#fromSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://cwrusdle.bitbucket.io/mds/generatedBySensor> .
+<https://purl.archive.org/geooutageonto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#Sensor> .
+<https://purl.archive.org/geooutageonto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates which sensor (instrument) on the satellite captured the image."@en .
+<https://purl.archive.org/geooutageonto/#fromSensor> <http://www.w3.org/2000/01/rdf-schema#label> "from sensor"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage
-<https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage> <http://www.w3.org/2002/07/owl#inverseOf> <https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap> .
-<https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> .
-<https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#NTLImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a power outage severity map with the NTL image from which it was generated."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#label> "generated from NTL image"@en .
+# https://purl.archive.org/geooutageonto/#generatedFromNTLImage
+<https://purl.archive.org/geooutageonto/#generatedFromNTLImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#generatedFromNTLImage> <http://www.w3.org/2002/07/owl#inverseOf> <https://purl.archive.org/geooutageonto/#hasOutageMap> .
+<https://purl.archive.org/geooutageonto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#OutageMap> .
+<https://purl.archive.org/geooutageonto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#NTLImage> .
+<https://purl.archive.org/geooutageonto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a power outage severity map with the NTL image from which it was generated."@en .
+<https://purl.archive.org/geooutageonto/#generatedFromNTLImage> <http://www.w3.org/2000/01/rdf-schema#label> "generated from NTL image"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct
-<https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to the dataset product or collection from which it was derived."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#label> "has dataset product"@en .
+# https://purl.archive.org/geooutageonto/#hasDatasetProduct
+<https://purl.archive.org/geooutageonto/#hasDatasetProduct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct> .
+<https://purl.archive.org/geooutageonto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to the dataset product or collection from which it was derived."@en .
+<https://purl.archive.org/geooutageonto/#hasDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#label> "has dataset product"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite to its orbital configuration or orbit classification."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#label> "has orbit"@en .
+# https://purl.archive.org/geooutageonto/#hasOrbit
+<https://purl.archive.org/geooutageonto/#hasOrbit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#SatelliteOrbit> .
+<https://purl.archive.org/geooutageonto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite to its orbital configuration or orbit classification."@en .
+<https://purl.archive.org/geooutageonto/#hasOrbit> <http://www.w3.org/2000/01/rdf-schema#label> "has orbit"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#NTLImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates an NTL image with a power outage severity map generated from that image."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#label> "has outage map"@en .
+# https://purl.archive.org/geooutageonto/#hasOutageMap
+<https://purl.archive.org/geooutageonto/#hasOutageMap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#NTLImage> .
+<https://purl.archive.org/geooutageonto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#OutageMap> .
+<https://purl.archive.org/geooutageonto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates an NTL image with a power outage severity map generated from that image."@en .
+<https://purl.archive.org/geooutageonto/#hasOutageMap> <http://www.w3.org/2000/01/rdf-schema#label> "has outage map"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to its source granule, tile, or scene."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#label> "has source granule"@en .
+# https://purl.archive.org/geooutageonto/#hasSourceGranule
+<https://purl.archive.org/geooutageonto/#hasSourceGranule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#SatelliteGranule> .
+<https://purl.archive.org/geooutageonto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to its source granule, tile, or scene."@en .
+<https://purl.archive.org/geooutageonto/#hasSourceGranule> <http://www.w3.org/2000/01/rdf-schema#label> "has source granule"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to its coordinate reference system, projection, or spatial grid."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#label> "has spatial reference system"@en .
+# https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem
+<https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#SpatialReferenceSystem> .
+<https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image to its coordinate reference system, projection, or spatial grid."@en .
+<https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#label> "has spatial reference system"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image or sensor to a spectral band it represents, captures, or supports."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#label> "has spectral band"@en .
+# https://purl.archive.org/geooutageonto/#hasSpectralBand
+<https://purl.archive.org/geooutageonto/#hasSpectralBand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity> .
+<https://purl.archive.org/geooutageonto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#SpectralBand> .
+<https://purl.archive.org/geooutageonto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a satellite image or sensor to a spectral band it represents, captures, or supports."@en .
+<https://purl.archive.org/geooutageonto/#hasSpectralBand> <http://www.w3.org/2000/01/rdf-schema#label> "has spectral band"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a hurricane event record with its individual 6-hourly position and intensity track records."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#label> "has track record"@en .
+# https://purl.archive.org/geooutageonto/#hasTrackRecord
+<https://purl.archive.org/geooutageonto/#hasTrackRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneEventRecord> .
+<https://purl.archive.org/geooutageonto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> .
+<https://purl.archive.org/geooutageonto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates a hurricane event record with its individual 6-hourly position and intensity track records."@en .
+<https://purl.archive.org/geooutageonto/#hasTrackRecord> <http://www.w3.org/2000/01/rdf-schema#label> "has track record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#locatedInState
-<https://ucf-henat.github.io/GeoOutageOnto/#locatedInState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#County> .
-<https://ucf-henat.github.io/GeoOutageOnto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#State> .
-<https://ucf-henat.github.io/GeoOutageOnto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#label> "located in state"@en .
+# https://purl.archive.org/geooutageonto/#locatedInState
+<https://purl.archive.org/geooutageonto/#locatedInState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#County> .
+<https://purl.archive.org/geooutageonto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#State> .
+<https://purl.archive.org/geooutageonto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."@en .
+<https://purl.archive.org/geooutageonto/#locatedInState> <http://www.w3.org/2000/01/rdf-schema#label> "located in state"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#SymmetricProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#County> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#County> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a county to the counties that share a border with it."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#label> "neighboring counties"@en .
+# https://purl.archive.org/geooutageonto/#neighboringCounties
+<https://purl.archive.org/geooutageonto/#neighboringCounties> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#neighboringCounties> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#SymmetricProperty> .
+<https://purl.archive.org/geooutageonto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#County> .
+<https://purl.archive.org/geooutageonto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#County> .
+<https://purl.archive.org/geooutageonto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a county to the counties that share a border with it."@en .
+<https://purl.archive.org/geooutageonto/#neighboringCounties> <http://www.w3.org/2000/01/rdf-schema#label> "neighboring counties"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#SymmetricProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#State> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#State> .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#label> "neighboring states"@en .
+# https://purl.archive.org/geooutageonto/#neighboringStates
+<https://purl.archive.org/geooutageonto/#neighboringStates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#neighboringStates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#SymmetricProperty> .
+<https://purl.archive.org/geooutageonto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#State> .
+<https://purl.archive.org/geooutageonto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#State> .
+<https://purl.archive.org/geooutageonto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."@en .
+<https://purl.archive.org/geooutageonto/#neighboringStates> <http://www.w3.org/2000/01/rdf-schema#label> "neighboring states"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#County> .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a storm event to the county (via CZ_FIPS) where it took place."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#label> "occurred in county"@en .
+# https://purl.archive.org/geooutageonto/#occurredInCounty
+<https://purl.archive.org/geooutageonto/#occurredInCounty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#County> .
+<https://purl.archive.org/geooutageonto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a storm event to the county (via CZ_FIPS) where it took place."@en .
+<https://purl.archive.org/geooutageonto/#occurredInCounty> <http://www.w3.org/2000/01/rdf-schema#label> "occurred in county"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#occurredInState
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#State> .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#label> "occurred in state"@en .
+# https://purl.archive.org/geooutageonto/#occurredInState
+<https://purl.archive.org/geooutageonto/#occurredInState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#State> .
+<https://purl.archive.org/geooutageonto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."@en .
+<https://purl.archive.org/geooutageonto/#occurredInState> <http://www.w3.org/2000/01/rdf-schema#label> "occurred in state"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode
-<https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an individual storm event record to its broader storm episode record."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#label> "part of episode"@en .
+# https://purl.archive.org/geooutageonto/#partOfEpisode
+<https://purl.archive.org/geooutageonto/#partOfEpisode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#StormEpisodeRecord> .
+<https://purl.archive.org/geooutageonto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an individual storm event record to its broader storm episode record."@en .
+<https://purl.archive.org/geooutageonto/#partOfEpisode> <http://www.w3.org/2000/01/rdf-schema#label> "part of episode"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#representsCounty
-<https://ucf-henat.github.io/GeoOutageOnto/#representsCounty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#range> <https://ucf-henat.github.io/GeoOutageOnto/#County> .
-<https://ucf-henat.github.io/GeoOutageOnto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an NTL image, outage map, or outage record to U.S. county that it depicts."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#label> "represents county"@en .
+# https://purl.archive.org/geooutageonto/#representsCounty
+<https://purl.archive.org/geooutageonto/#representsCounty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#CountyScopedEntity> .
+<https://purl.archive.org/geooutageonto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#County> .
+<https://purl.archive.org/geooutageonto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#comment> "Links an NTL image, outage map, or outage record to U.S. county that it depicts."@en .
+<https://purl.archive.org/geooutageonto/#representsCounty> <http://www.w3.org/2000/01/rdf-schema#label> "represents county"@en .
 # 
 # 
 # 
@@ -191,390 +191,390 @@
 # http://www.w3.org/2003/01/geo/wgs84_pos#long
 <http://www.w3.org/2003/01/geo/wgs84_pos#long> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime
-<https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "The date and time when the satellite observation was acquired."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Acquisition DateTime"@en .
+# https://purl.archive.org/geooutageonto/#acquisitionDateTime
+<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "The date and time when the satellite observation was acquired."@en .
+<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Acquisition DateTime"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate
-<https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Age-adjusted all-cause mortality rate per 100,000 population."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#label> "All-Cause Mortality Rate"@en .
+# https://purl.archive.org/geooutageonto/#allCauseMortalityRate
+<https://purl.archive.org/geooutageonto/#allCauseMortalityRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#WONDERRecord> .
+<https://purl.archive.org/geooutageonto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Age-adjusted all-cause mortality rate per 100,000 population."@en .
+<https://purl.archive.org/geooutageonto/#allCauseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#label> "All-Cause Mortality Rate"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#basin
-<https://ucf-henat.github.io/GeoOutageOnto/#basin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#basin> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#basin> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#basin> <http://www.w3.org/2000/01/rdf-schema#comment> "The ocean basin where the storm occurred (e.g., ATL, EPAC)."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#basin> <http://www.w3.org/2000/01/rdf-schema#label> "Basin"@en .
+# https://purl.archive.org/geooutageonto/#basin
+<https://purl.archive.org/geooutageonto/#basin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#basin> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneEventRecord> .
+<https://purl.archive.org/geooutageonto/#basin> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#basin> <http://www.w3.org/2000/01/rdf-schema#comment> "The ocean basin where the storm occurred (e.g., ATL, EPAC)."@en .
+<https://purl.archive.org/geooutageonto/#basin> <http://www.w3.org/2000/01/rdf-schema#label> "Basin"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate
-<https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Age-adjusted cancer mortality rate per 100,000 population."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#label> "Cancer Mortality Rate"@en .
+# https://purl.archive.org/geooutageonto/#cancerMortalityRate
+<https://purl.archive.org/geooutageonto/#cancerMortalityRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#WONDERRecord> .
+<https://purl.archive.org/geooutageonto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Age-adjusted cancer mortality rate per 100,000 population."@en .
+<https://purl.archive.org/geooutageonto/#cancerMortalityRate> <http://www.w3.org/2000/01/rdf-schema#label> "Cancer Mortality Rate"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate
-<https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Age-adjusted cardiovascular disease mortality rate per 100,000 population."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#label> "Cardiovascular Disease Mortality Rate"@en .
+# https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate
+<https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#WONDERRecord> .
+<https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Age-adjusted cardiovascular disease mortality rate per 100,000 population."@en .
+<https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate> <http://www.w3.org/2000/01/rdf-schema#label> "Cardiovascular Disease Mortality Rate"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage
-<https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#comment> "The estimated percentage of cloud cover in the satellite image or source granule."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#label> "Cloud Cover Percentage"@en .
+# https://purl.archive.org/geooutageonto/#cloudCoverPercentage
+<https://purl.archive.org/geooutageonto/#cloudCoverPercentage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#comment> "The estimated percentage of cloud cover in the satellite image or source granule."@en .
+<https://purl.archive.org/geooutageonto/#cloudCoverPercentage> <http://www.w3.org/2000/01/rdf-schema#label> "Cloud Cover Percentage"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion
-<https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#comment> "The collection or processing version of the source satellite dataset."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#label> "Collection Version"@en .
+# https://purl.archive.org/geooutageonto/#collectionVersion
+<https://purl.archive.org/geooutageonto/#collectionVersion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#comment> "The collection or processing version of the source satellite dataset."@en .
+<https://purl.archive.org/geooutageonto/#collectionVersion> <http://www.w3.org/2000/01/rdf-schema#label> "Collection Version"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#damageCrops
-<https://ucf-henat.github.io/GeoOutageOnto/#damageCrops> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#comment> "Estimated crop damage formatted as a string."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#label> "Crop Damage"@en .
+# https://purl.archive.org/geooutageonto/#damageCrops
+<https://purl.archive.org/geooutageonto/#damageCrops> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#comment> "Estimated crop damage formatted as a string."@en .
+<https://purl.archive.org/geooutageonto/#damageCrops> <http://www.w3.org/2000/01/rdf-schema#label> "Crop Damage"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#damageProperty
-<https://ucf-henat.github.io/GeoOutageOnto/#damageProperty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#comment> "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#label> "Property Damage"@en .
+# https://purl.archive.org/geooutageonto/#damageProperty
+<https://purl.archive.org/geooutageonto/#damageProperty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#comment> "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."@en .
+<https://purl.archive.org/geooutageonto/#damageProperty> <http://www.w3.org/2000/01/rdf-schema#label> "Property Damage"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag
-<https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#comment> "A flag indicating whether the observation was acquired during daytime, nighttime, or both."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#label> "Day/Night Flag"@en .
+# https://purl.archive.org/geooutageonto/#dayNightFlag
+<https://purl.archive.org/geooutageonto/#dayNightFlag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#comment> "A flag indicating whether the observation was acquired during daytime, nighttime, or both."@en .
+<https://purl.archive.org/geooutageonto/#dayNightFlag> <http://www.w3.org/2000/01/rdf-schema#label> "Day/Night Flag"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect
-<https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of direct deaths attributed to the storm event."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#label> "Direct Deaths"@en .
+# https://purl.archive.org/geooutageonto/#deathsDirect
+<https://purl.archive.org/geooutageonto/#deathsDirect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of direct deaths attributed to the storm event."@en .
+<https://purl.archive.org/geooutageonto/#deathsDirect> <http://www.w3.org/2000/01/rdf-schema#label> "Direct Deaths"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence
-<https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of adults with diagnosed diabetes."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#label> "Diabetes Prevalence"@en .
+# https://purl.archive.org/geooutageonto/#diabetesPrevalence
+<https://purl.archive.org/geooutageonto/#diabetesPrevalence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#WONDERRecord> .
+<https://purl.archive.org/geooutageonto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of adults with diagnosed diabetes."@en .
+<https://purl.archive.org/geooutageonto/#diabetesPrevalence> <http://www.w3.org/2000/01/rdf-schema#label> "Diabetes Prevalence"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#episodeId
-<https://ucf-henat.github.io/GeoOutageOnto/#episodeId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for a storm episode."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#label> "Episode ID"@en .
+# https://purl.archive.org/geooutageonto/#episodeId
+<https://purl.archive.org/geooutageonto/#episodeId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEpisodeRecord> .
+<https://purl.archive.org/geooutageonto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for a storm episode."@en .
+<https://purl.archive.org/geooutageonto/#episodeId> <http://www.w3.org/2000/01/rdf-schema#label> "Episode ID"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime
-<https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Event end date and time for tabular data."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#label> "Event End Time"@en .
+# https://purl.archive.org/geooutageonto/#eventEndTime
+<https://purl.archive.org/geooutageonto/#eventEndTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.archive.org/geooutageonto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Event end date and time for tabular data."@en .
+<https://purl.archive.org/geooutageonto/#eventEndTime> <http://www.w3.org/2000/01/rdf-schema#label> "Event End Time"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative
-<https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#comment> "A descriptive narrative detailing the storm event's progression and impacts."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#label> "Event Narrative"@en .
+# https://purl.archive.org/geooutageonto/#eventNarrative
+<https://purl.archive.org/geooutageonto/#eventNarrative> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#comment> "A descriptive narrative detailing the storm event's progression and impacts."@en .
+<https://purl.archive.org/geooutageonto/#eventNarrative> <http://www.w3.org/2000/01/rdf-schema#label> "Event Narrative"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime
-<https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Event start date and time for tabular data."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#label> "Event Start Time"@en .
+# https://purl.archive.org/geooutageonto/#eventStartTime
+<https://purl.archive.org/geooutageonto/#eventStartTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.archive.org/geooutageonto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Event start date and time for tabular data."@en .
+<https://purl.archive.org/geooutageonto/#eventStartTime> <http://www.w3.org/2000/01/rdf-schema#label> "Event Start Time"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#fipsCode
-<https://ucf-henat.github.io/GeoOutageOnto/#fipsCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#comment> "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#label> "FIPS Code"@en .
+# https://purl.archive.org/geooutageonto/#fipsCode
+<https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity> .
+<https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#comment> "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."@en .
+<https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#label> "FIPS Code"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#granuleId
-<https://ucf-henat.github.io/GeoOutageOnto/#granuleId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#comment> "The source granule, scene, or file identifier for a satellite image."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#label> "Granule ID"@en .
+# https://purl.archive.org/geooutageonto/#granuleId
+<https://purl.archive.org/geooutageonto/#granuleId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#comment> "The source granule, scene, or file identifier for a satellite image."@en .
+<https://purl.archive.org/geooutageonto/#granuleId> <http://www.w3.org/2000/01/rdf-schema#label> "Granule ID"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId
-<https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#comment> "The official NHC storm identifier (e.g., AL092021)."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#label> "Storm ID"@en .
+# https://purl.archive.org/geooutageonto/#hurricaneId
+<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneEventRecord> .
+<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#comment> "The official NHC storm identifier (e.g., AL092021)."@en .
+<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#label> "Storm ID"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect
-<https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of direct injuries attributed to the storm event."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#label> "Direct Injuries"@en .
+# https://purl.archive.org/geooutageonto/#injuriesDirect
+<https://purl.archive.org/geooutageonto/#injuriesDirect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of direct injuries attributed to the storm event."@en .
+<https://purl.archive.org/geooutageonto/#injuriesDirect> <http://www.w3.org/2000/01/rdf-schema#label> "Direct Injuries"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode
-<https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#comment> "The instrument or acquisition mode used to capture the satellite image."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#label> "Instrument Mode"@en .
+# https://purl.archive.org/geooutageonto/#instrumentMode
+<https://purl.archive.org/geooutageonto/#instrumentMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#comment> "The instrument or acquisition mode used to capture the satellite image."@en .
+<https://purl.archive.org/geooutageonto/#instrumentMode> <http://www.w3.org/2000/01/rdf-schema#label> "Instrument Mode"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#lat
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2003/01/geo/wgs84_pos#lat> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/2000/01/rdf-schema#comment> "Latitude as a decimal literal."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/2000/01/rdf-schema#label> "Latitude"@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/Latitude> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lat> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/hasLat> .
+# https://purl.archive.org/geooutageonto/#lat
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2003/01/geo/wgs84_pos#lat> .
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/2000/01/rdf-schema#comment> "Latitude as a decimal literal."@en .
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/2000/01/rdf-schema#label> "Latitude"@en .
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/Latitude> .
+<https://purl.archive.org/geooutageonto/#lat> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/hasLat> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#lon
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2003/01/geo/wgs84_pos#long> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/2000/01/rdf-schema#comment> "Longitude as a decimal literal."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/2000/01/rdf-schema#label> "Longitude"@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/Longitude> .
-<https://ucf-henat.github.io/GeoOutageOnto/#lon> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/hasLong> .
+# https://purl.archive.org/geooutageonto/#lon
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2003/01/geo/wgs84_pos#long> .
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/2000/01/rdf-schema#comment> "Longitude as a decimal literal."@en .
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/2000/01/rdf-schema#label> "Longitude"@en .
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/Longitude> .
+<https://purl.archive.org/geooutageonto/#lon> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/hasLong> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#comment> "The maximum sustained wind speed as a literal value in knots."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#label> "Maximum Sustained Wind Speed (knots)"@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/WindSpeed> .
-<https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/hasWindSpeed> .
+# https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> .
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#comment> "The maximum sustained wind speed as a literal value in knots."@en .
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#label> "Maximum Sustained Wind Speed (knots)"@en .
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/WindSpeed> .
+<https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/hasWindSpeed> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#minPressure
-<https://ucf-henat.github.io/GeoOutageOnto/#minPressure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#comment> "The minimum central pressure of the storm in millibars."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#label> "Minimum Central Pressure (mb)"@en .
+# https://purl.archive.org/geooutageonto/#minPressure
+<https://purl.archive.org/geooutageonto/#minPressure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> .
+<https://purl.archive.org/geooutageonto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#comment> "The minimum central pressure of the storm in millibars."@en .
+<https://purl.archive.org/geooutageonto/#minPressure> <http://www.w3.org/2000/01/rdf-schema#label> "Minimum Central Pressure (mb)"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage
-<https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of population that identifies as racial/ethnic minority."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#label> "Minority Percentage"@en .
+# https://purl.archive.org/geooutageonto/#minorityPercentage
+<https://purl.archive.org/geooutageonto/#minorityPercentage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of population that identifies as racial/ethnic minority."@en .
+<https://purl.archive.org/geooutageonto/#minorityPercentage> <http://www.w3.org/2000/01/rdf-schema#label> "Minority Percentage"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages
-<https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#comment> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#label> "Number of Outages"@en .
+# https://purl.archive.org/geooutageonto/#numberOfOutages
+<https://purl.archive.org/geooutageonto/#numberOfOutages> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#CustomerOutageRecord> .
+<https://purl.archive.org/geooutageonto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#comment> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en .
+<https://purl.archive.org/geooutageonto/#numberOfOutages> <http://www.w3.org/2000/01/rdf-schema#label> "Number of Outages"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence
-<https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of adults with obesity (BMI >= 30)."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#label> "Obesity Prevalence"@en .
+# https://purl.archive.org/geooutageonto/#obesityPrevalence
+<https://purl.archive.org/geooutageonto/#obesityPrevalence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#WONDERRecord> .
+<https://purl.archive.org/geooutageonto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of adults with obesity (BMI >= 30)."@en .
+<https://purl.archive.org/geooutageonto/#obesityPrevalence> <http://www.w3.org/2000/01/rdf-schema#label> "Obesity Prevalence"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber
-<https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "The orbit number or pass identifier associated with the satellite image acquisition."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#label> "Orbit Number"@en .
+# https://purl.archive.org/geooutageonto/#orbitNumber
+<https://purl.archive.org/geooutageonto/#orbitNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "The orbit number or pass identifier associated with the satellite image acquisition."@en .
+<https://purl.archive.org/geooutageonto/#orbitNumber> <http://www.w3.org/2000/01/rdf-schema#label> "Orbit Number"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#povertyRate
-<https://ucf-henat.github.io/GeoOutageOnto/#povertyRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of population below poverty level."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#label> "Poverty Rate"@en .
+# https://purl.archive.org/geooutageonto/#povertyRate
+<https://purl.archive.org/geooutageonto/#povertyRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of population below poverty level."@en .
+<https://purl.archive.org/geooutageonto/#povertyRate> <http://www.w3.org/2000/01/rdf-schema#label> "Poverty Rate"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#processingLevel
-<https://ucf-henat.github.io/GeoOutageOnto/#processingLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#comment> "The processing level of the satellite image product, such as L1B, L2, or L3."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#label> "Processing Level"@en .
+# https://purl.archive.org/geooutageonto/#processingLevel
+<https://purl.archive.org/geooutageonto/#processingLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#comment> "The processing level of the satellite image product, such as L1B, L2, or L3."@en .
+<https://purl.archive.org/geooutageonto/#processingLevel> <http://www.w3.org/2000/01/rdf-schema#label> "Processing Level"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#productShortName
-<https://ucf-henat.github.io/GeoOutageOnto/#productShortName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#comment> "The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#label> "Product Short Name"@en .
+# https://purl.archive.org/geooutageonto/#productShortName
+<https://purl.archive.org/geooutageonto/#productShortName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#comment> "The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier."@en .
+<https://purl.archive.org/geooutageonto/#productShortName> <http://www.w3.org/2000/01/rdf-schema#label> "Product Short Name"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime
-<https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "The date and time when the source image product or granule was produced or processed."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Production DateTime"@en .
+# https://purl.archive.org/geooutageonto/#productionDateTime
+<https://purl.archive.org/geooutageonto/#productionDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.archive.org/geooutageonto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "The date and time when the source image product or granule was produced or processed."@en .
+<https://purl.archive.org/geooutageonto/#productionDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Production DateTime"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag
-<https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#comment> "A quality assurance flag or summary value associated with the satellite image."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#label> "Quality Flag"@en .
+# https://purl.archive.org/geooutageonto/#qualityFlag
+<https://purl.archive.org/geooutageonto/#qualityFlag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#comment> "A quality assurance flag or summary value associated with the satellite image."@en .
+<https://purl.archive.org/geooutageonto/#qualityFlag> <http://www.w3.org/2000/01/rdf-schema#label> "Quality Flag"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime
-<https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Date and time for tabular data, if only one time point provided."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Record DateTime"@en .
+# https://purl.archive.org/geooutageonto/#recordDateTime
+<https://purl.archive.org/geooutageonto/#recordDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.archive.org/geooutageonto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Date and time for tabular data, if only one time point provided."@en .
+<https://purl.archive.org/geooutageonto/#recordDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Record DateTime"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl
-<https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#comment> "A URL where the source satellite image, granule, or product metadata can be accessed."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#label> "Source Download URL"@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/FileURI> .
+# https://purl.archive.org/geooutageonto/#sourceDownloadUrl
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#comment> "A URL where the source satellite image, granule, or product metadata can be accessed."@en .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#label> "Source Download URL"@en .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://cwrusdle.bitbucket.io/mds/FileURI> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution
-<https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The native or nominal spatial resolution of the satellite image, including units when available."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Resolution"@en .
+# https://purl.archive.org/geooutageonto/#spatialResolution
+<https://purl.archive.org/geooutageonto/#spatialResolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The native or nominal spatial resolution of the satellite image, including units when available."@en .
+<https://purl.archive.org/geooutageonto/#spatialResolution> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Resolution"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode
-<https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#State> .
-<https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#comment> "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#label> "State Postal Code"@en .
+# https://purl.archive.org/geooutageonto/#statePostalCode
+<https://purl.archive.org/geooutageonto/#statePostalCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#State> .
+<https://purl.archive.org/geooutageonto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#comment> "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."@en .
+<https://purl.archive.org/geooutageonto/#statePostalCode> <http://www.w3.org/2000/01/rdf-schema#label> "State Postal Code"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#status
-<https://ucf-henat.github.io/GeoOutageOnto/#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#status> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#status> <http://www.w3.org/2000/01/rdf-schema#comment> "The phase or status of the storm at a given time (e.g., TD, TS, HU)."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#status> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Status"@en .
+# https://purl.archive.org/geooutageonto/#status
+<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> .
+<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#comment> "The phase or status of the storm at a given time (e.g., TD, TS, HU)."@en .
+<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Status"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#stormEventId
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for a specific storm event."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#label> "Event ID"@en .
+# https://purl.archive.org/geooutageonto/#stormEventId
+<https://purl.archive.org/geooutageonto/#stormEventId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for a specific storm event."@en .
+<https://purl.archive.org/geooutageonto/#stormEventId> <http://www.w3.org/2000/01/rdf-schema#label> "Event ID"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#stormEventType
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of storm event from the NOAA Storm Events Database."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Type"@en .
+# https://purl.archive.org/geooutageonto/#stormEventType
+<https://purl.archive.org/geooutageonto/#stormEventType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of storm event from the NOAA Storm Events Database."@en .
+<https://purl.archive.org/geooutageonto/#stormEventType> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Type"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The household composition and disability theme score from the SVI, including age, disability, and household structure."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Household Composition and Disability Theme Score"@en .
+# https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme
+<https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The household composition and disability theme score from the SVI, including age, disability, and household structure."@en .
+<https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Household Composition and Disability Theme Score"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The housing and transportation theme score from the SVI, including housing type and vehicle access."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Housing and Transportation Theme Score"@en .
+# https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme
+<https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The housing and transportation theme score from the SVI, including housing type and vehicle access."@en .
+<https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Housing and Transportation Theme Score"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme
-<https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Minority Status and Language Theme Score"@en .
+# https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme
+<https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."@en .
+<https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Minority Status and Language Theme Score"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore
-<https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#comment> "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Overall Score"@en .
+# https://purl.archive.org/geooutageonto/#sviOverallScore
+<https://purl.archive.org/geooutageonto/#sviOverallScore> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#comment> "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."@en .
+<https://purl.archive.org/geooutageonto/#sviOverallScore> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Overall Score"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme
-<https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Socioeconomic Theme Score"@en .
+# https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme
+<https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#comment> "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."@en .
+<https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Socioeconomic Theme Score"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#sviYear
-<https://ucf-henat.github.io/GeoOutageOnto/#sviYear> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#comment> "The year of the SVI data record."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Year"@en .
+# https://purl.archive.org/geooutageonto/#sviYear
+<https://purl.archive.org/geooutageonto/#sviYear> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#comment> "The year of the SVI data record."@en .
+<https://purl.archive.org/geooutageonto/#sviYear> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Year"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution
-<https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The temporal compositing or revisit interval represented by the satellite image product."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#label> "Temporal Resolution"@en .
+# https://purl.archive.org/geooutageonto/#temporalResolution
+<https://purl.archive.org/geooutageonto/#temporalResolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#comment> "The temporal compositing or revisit interval represented by the satellite image product."@en .
+<https://purl.archive.org/geooutageonto/#temporalResolution> <http://www.w3.org/2000/01/rdf-schema#label> "Temporal Resolution"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#tileId
-<https://ucf-henat.github.io/GeoOutageOnto/#tileId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#tileId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#tileId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#tileId> <http://www.w3.org/2000/01/rdf-schema#comment> "The spatial tile identifier associated with a gridded satellite image product."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#tileId> <http://www.w3.org/2000/01/rdf-schema#label> "Tile ID"@en .
+# https://purl.archive.org/geooutageonto/#tileId
+<https://purl.archive.org/geooutageonto/#tileId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#tileId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#tileId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#tileId> <http://www.w3.org/2000/01/rdf-schema#comment> "The spatial tile identifier associated with a gridded satellite image product."@en .
+<https://purl.archive.org/geooutageonto/#tileId> <http://www.w3.org/2000/01/rdf-schema#label> "Tile ID"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#torFScale
-<https://ucf-henat.github.io/GeoOutageOnto/#torFScale> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#comment> "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado F-Scale"@en .
+# https://purl.archive.org/geooutageonto/#torFScale
+<https://purl.archive.org/geooutageonto/#torFScale> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#TornadoEventRecord> .
+<https://purl.archive.org/geooutageonto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#comment> "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."@en .
+<https://purl.archive.org/geooutageonto/#torFScale> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado F-Scale"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#torLength
-<https://ucf-henat.github.io/GeoOutageOnto/#torLength> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torLength> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torLength> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torLength> <http://www.w3.org/2000/01/rdf-schema#comment> "The length of the tornado track measured in miles."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#torLength> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado Length (miles)"@en .
+# https://purl.archive.org/geooutageonto/#torLength
+<https://purl.archive.org/geooutageonto/#torLength> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#torLength> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#TornadoEventRecord> .
+<https://purl.archive.org/geooutageonto/#torLength> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#torLength> <http://www.w3.org/2000/01/rdf-schema#comment> "The length of the tornado track measured in miles."@en .
+<https://purl.archive.org/geooutageonto/#torLength> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado Length (miles)"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#torWidth
-<https://ucf-henat.github.io/GeoOutageOnto/#torWidth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#comment> "The maximum width of the tornado measured in yards."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado Width (yards)"@en .
+# https://purl.archive.org/geooutageonto/#torWidth
+<https://purl.archive.org/geooutageonto/#torWidth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#TornadoEventRecord> .
+<https://purl.archive.org/geooutageonto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#comment> "The maximum width of the tornado measured in yards."@en .
+<https://purl.archive.org/geooutageonto/#torWidth> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado Width (yards)"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation
-<https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
-<https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#comment> "The estimated total population of the county from CDC SVI (E_TOTPOP)."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#label> "Total Population"@en .
+# https://purl.archive.org/geooutageonto/#totalPopulation
+<https://purl.archive.org/geooutageonto/#totalPopulation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#comment> "The estimated total population of the county from CDC SVI (E_TOTPOP)."@en .
+<https://purl.archive.org/geooutageonto/#totalPopulation> <http://www.w3.org/2000/01/rdf-schema#label> "Total Population"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate
-<https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
-<https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of civilian labor force that is unemployed."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#label> "Unemployment Rate"@en .
+# https://purl.archive.org/geooutageonto/#unemploymentRate
+<https://purl.archive.org/geooutageonto/#unemploymentRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#SVIRecord> .
+<https://purl.archive.org/geooutageonto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://purl.archive.org/geooutageonto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#comment> "Percentage of civilian labor force that is unemployed."@en .
+<https://purl.archive.org/geooutageonto/#unemploymentRate> <http://www.w3.org/2000/01/rdf-schema#label> "Unemployment Rate"@en .
 # 
 # 
 # 
@@ -609,181 +609,181 @@
 # https://cwrusdle.bitbucket.io/mds/Sensor
 <https://cwrusdle.bitbucket.io/mds/Sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity
-<https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity associated with or representing an administrative area such as a U.S. county, state, territory, or the District of Columbia."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Administrative area-scoped entity"@en .
+# https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity
+<https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity associated with or representing an administrative area such as a U.S. county, state, territory, or the District of Columbia."@en .
+<https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Administrative area-scoped entity"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#AquaImage
-<https://ucf-henat.github.io/GeoOutageOnto/#AquaImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#AquaImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#AquaImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing NASA Aqua satellite images."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#AquaImage> <http://www.w3.org/2000/01/rdf-schema#label> "Aqua Image"@en .
+# https://purl.archive.org/geooutageonto/#AquaImage
+<https://purl.archive.org/geooutageonto/#AquaImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#AquaImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#AquaImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing NASA Aqua satellite images."@en .
+<https://purl.archive.org/geooutageonto/#AquaImage> <http://www.w3.org/2000/01/rdf-schema#label> "Aqua Image"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#County
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialFeature> .
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/2000/01/rdf-schema#comment> "A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#County> <http://www.w3.org/2000/01/rdf-schema#label> "County"@en .
+# https://purl.archive.org/geooutageonto/#County
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialFeature> .
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity> .
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/2000/01/rdf-schema#comment> "A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en .
+<https://purl.archive.org/geooutageonto/#County> <http://www.w3.org/2000/01/rdf-schema#label> "County"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity
-<https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity associated with or representing a county."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> <http://www.w3.org/2000/01/rdf-schema#label> "County-scoped entity"@en .
+# https://purl.archive.org/geooutageonto/#CountyScopedEntity
+<https://purl.archive.org/geooutageonto/#CountyScopedEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#CountyScopedEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity associated with or representing a county."@en .
+<https://purl.archive.org/geooutageonto/#CountyScopedEntity> <http://www.w3.org/2000/01/rdf-schema#label> "County-scoped entity"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Customer Outage Record"@en .
+# https://purl.archive.org/geooutageonto/#CustomerOutageRecord
+<https://purl.archive.org/geooutageonto/#CustomerOutageRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#CountyScopedEntity> .
+<https://purl.archive.org/geooutageonto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en .
+<https://purl.archive.org/geooutageonto/#CustomerOutageRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Customer Outage Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#GOESImage
-<https://ucf-henat.github.io/GeoOutageOnto/#GOESImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#GOESImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#GOESImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing NOAA GOES satellite images."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#GOESImage> <http://www.w3.org/2000/01/rdf-schema#label> "GOES Image"@en .
+# https://purl.archive.org/geooutageonto/#GOESImage
+<https://purl.archive.org/geooutageonto/#GOESImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#GOESImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#GOESImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing NOAA GOES satellite images."@en .
+<https://purl.archive.org/geooutageonto/#GOESImage> <http://www.w3.org/2000/01/rdf-schema#label> "GOES Image"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A hurricane event from the NOAA HURDAT Database."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane Event Record"@en .
+# https://purl.archive.org/geooutageonto/#HurricaneEventRecord
+<https://purl.archive.org/geooutageonto/#HurricaneEventRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> .
+<https://purl.archive.org/geooutageonto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A hurricane event from the NOAA HURDAT Database."@en .
+<https://purl.archive.org/geooutageonto/#HurricaneEventRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane Event Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane observation entity"@en .
+# https://purl.archive.org/geooutageonto/#HurricaneObservationEntity
+<https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."@en .
+<https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane observation entity"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific 6-hourly position and intensity record for a hurricane event."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane Track Record"@en .
+# https://purl.archive.org/geooutageonto/#HurricaneTrackRecord
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> .
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific 6-hourly position and intensity record for a hurricane event."@en .
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane Track Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#NTLImage
-<https://ucf-henat.github.io/GeoOutageOnto/#NTLImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#NTLImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#NTLImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing Nighttime Light images from Black Marble Dataset."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#NTLImage> <http://www.w3.org/2000/01/rdf-schema#label> "NTL Image"@en .
+# https://purl.archive.org/geooutageonto/#NTLImage
+<https://purl.archive.org/geooutageonto/#NTLImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#NTLImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#NTLImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing Nighttime Light images from Black Marble Dataset."@en .
+<https://purl.archive.org/geooutageonto/#NTLImage> <http://www.w3.org/2000/01/rdf-schema#label> "NTL Image"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#OutageMap
-<https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialRaster> .
-<https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#comment> "A geospatial raster map representing power outage severity, generated from NTL Imagery."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#label> "Outage Map"@en .
+# https://purl.archive.org/geooutageonto/#OutageMap
+<https://purl.archive.org/geooutageonto/#OutageMap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialRaster> .
+<https://purl.archive.org/geooutageonto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#CountyScopedEntity> .
+<https://purl.archive.org/geooutageonto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#comment> "A geospatial raster map representing power outage severity, generated from NTL Imagery."@en .
+<https://purl.archive.org/geooutageonto/#OutageMap> <http://www.w3.org/2000/01/rdf-schema#label> "Outage Map"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A record from the CDC Social Vulnerability Index dataset for a specific county and year."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Record"@en .
+# https://purl.archive.org/geooutageonto/#SVIRecord
+<https://purl.archive.org/geooutageonto/#SVIRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#CountyScopedEntity> .
+<https://purl.archive.org/geooutageonto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A record from the CDC Social Vulnerability Index dataset for a specific county and year."@en .
+<https://purl.archive.org/geooutageonto/#SVIRecord> <http://www.w3.org/2000/01/rdf-schema#label> "SVI Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#Satellite
-<https://ucf-henat.github.io/GeoOutageOnto/#Satellite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Satellite> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Satellite> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Satellite> <http://www.w3.org/2000/01/rdf-schema#comment> "A satellite in orbit used for collecting geospatial data."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#Satellite> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite"@en .
+# https://purl.archive.org/geooutageonto/#Satellite
+<https://purl.archive.org/geooutageonto/#Satellite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#Satellite> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Satellite> .
+<https://purl.archive.org/geooutageonto/#Satellite> <http://www.w3.org/2000/01/rdf-schema#comment> "A satellite in orbit used for collecting geospatial data."@en .
+<https://purl.archive.org/geooutageonto/#Satellite> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Dataset> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#comment> "A named satellite data product or collection used to derive satellite imagery, such as a NASA Earthdata product."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Dataset Product"@en .
+# https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct
+<https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Dataset> .
+<https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#comment> "A named satellite data product or collection used to derive satellite imagery, such as a NASA Earthdata product."@en .
+<https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Dataset Product"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialRaster> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule> <http://www.w3.org/2000/01/rdf-schema#comment> "A source satellite granule, tile, or scene from which an image was produced."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Granule"@en .
+# https://purl.archive.org/geooutageonto/#SatelliteGranule
+<https://purl.archive.org/geooutageonto/#SatelliteGranule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SatelliteGranule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialRaster> .
+<https://purl.archive.org/geooutageonto/#SatelliteGranule> <http://www.w3.org/2000/01/rdf-schema#comment> "A source satellite granule, tile, or scene from which an image was produced."@en .
+<https://purl.archive.org/geooutageonto/#SatelliteGranule> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Granule"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialRaster> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A satellite image used in the GeoOutageKG."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Image"@en .
+# https://purl.archive.org/geooutageonto/#SatelliteImage
+<https://purl.archive.org/geooutageonto/#SatelliteImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialRaster> .
+<https://purl.archive.org/geooutageonto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#CountyScopedEntity> .
+<https://purl.archive.org/geooutageonto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity> .
+<https://purl.archive.org/geooutageonto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A satellite image used in the GeoOutageKG."@en .
+<https://purl.archive.org/geooutageonto/#SatelliteImage> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Image"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit> <http://www.w3.org/2000/01/rdf-schema#comment> "An orbital configuration or orbit classification associated with a satellite."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Orbit"@en .
+# https://purl.archive.org/geooutageonto/#SatelliteOrbit
+<https://purl.archive.org/geooutageonto/#SatelliteOrbit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SatelliteOrbit> <http://www.w3.org/2000/01/rdf-schema#comment> "An orbital configuration or orbit classification associated with a satellite."@en .
+<https://purl.archive.org/geooutageonto/#SatelliteOrbit> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Orbit"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#Sensor
-<https://ucf-henat.github.io/GeoOutageOnto/#Sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Sensor> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A sensor aboard a satellite used for collecting geospatial data."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Sensor"@en .
+# https://purl.archive.org/geooutageonto/#Sensor
+<https://purl.archive.org/geooutageonto/#Sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Sensor> .
+<https://purl.archive.org/geooutageonto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity> .
+<https://purl.archive.org/geooutageonto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A sensor aboard a satellite used for collecting geospatial data."@en .
+<https://purl.archive.org/geooutageonto/#Sensor> <http://www.w3.org/2000/01/rdf-schema#label> "Satellite Sensor"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem
-<https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A coordinate reference system, projection, or grid used by a geospatial raster."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Reference System"@en .
+# https://purl.archive.org/geooutageonto/#SpatialReferenceSystem
+<https://purl.archive.org/geooutageonto/#SpatialReferenceSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A coordinate reference system, projection, or grid used by a geospatial raster."@en .
+<https://purl.archive.org/geooutageonto/#SpatialReferenceSystem> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Reference System"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Band> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific spectral band of a satellite sensor, characterized by its wavelength and type."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand> <http://www.w3.org/2000/01/rdf-schema#label> "Spectral Band"@en .
+# https://purl.archive.org/geooutageonto/#SpectralBand
+<https://purl.archive.org/geooutageonto/#SpectralBand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SpectralBand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Band> .
+<https://purl.archive.org/geooutageonto/#SpectralBand> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific spectral band of a satellite sensor, characterized by its wavelength and type."@en .
+<https://purl.archive.org/geooutageonto/#SpectralBand> <http://www.w3.org/2000/01/rdf-schema#label> "Spectral Band"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity associated with one or more spectral bands, such as a satellite image or sensor."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Spectral band-scoped entity"@en .
+# https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity
+<https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity associated with one or more spectral bands, such as a satellite image or sensor."@en .
+<https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Spectral band-scoped entity"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#State
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialFeature> .
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/2000/01/rdf-schema#comment> "A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#State> <http://www.w3.org/2000/01/rdf-schema#label> "U.S. State"@en .
+# https://purl.archive.org/geooutageonto/#State
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/GeospatialFeature> .
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity> .
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/2000/01/rdf-schema#comment> "A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en .
+<https://purl.archive.org/geooutageonto/#State> <http://www.w3.org/2000/01/rdf-schema#label> "U.S. State"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A larger overarching weather episode that may contain multiple individual storm events."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Episode Record"@en .
+# https://purl.archive.org/geooutageonto/#StormEpisodeRecord
+<https://purl.archive.org/geooutageonto/#StormEpisodeRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#StormEpisodeRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#StormEpisodeRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A larger overarching weather episode that may contain multiple individual storm events."@en .
+<https://purl.archive.org/geooutageonto/#StormEpisodeRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Episode Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A storm event that from the NOAA Storm Events Database."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Event Record"@en .
+# https://purl.archive.org/geooutageonto/#StormEventRecord
+<https://purl.archive.org/geooutageonto/#StormEventRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#StormEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#StormEventRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A storm event that from the NOAA Storm Events Database."@en .
+<https://purl.archive.org/geooutageonto/#StormEventRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Event Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#TabularData
-<https://ucf-henat.github.io/GeoOutageOnto/#TabularData> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#TabularData> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Dataset> .
-<https://ucf-henat.github.io/GeoOutageOnto/#TabularData> <http://www.w3.org/2000/01/rdf-schema#comment> "A tabular dataset, such as numerical outage records or storm event records."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#TabularData> <http://www.w3.org/2000/01/rdf-schema#label> "Tabular Data"@en .
+# https://purl.archive.org/geooutageonto/#TabularData
+<https://purl.archive.org/geooutageonto/#TabularData> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#TabularData> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://cwrusdle.bitbucket.io/mds/Dataset> .
+<https://purl.archive.org/geooutageonto/#TabularData> <http://www.w3.org/2000/01/rdf-schema#comment> "A tabular dataset, such as numerical outage records or storm event records."@en .
+<https://purl.archive.org/geooutageonto/#TabularData> <http://www.w3.org/2000/01/rdf-schema#label> "Tabular Data"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#TerraImage
-<https://ucf-henat.github.io/GeoOutageOnto/#TerraImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#TerraImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage> .
-<https://ucf-henat.github.io/GeoOutageOnto/#TerraImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing NASA Terra satellite images."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#TerraImage> <http://www.w3.org/2000/01/rdf-schema#label> "Terra Image"@en .
+# https://purl.archive.org/geooutageonto/#TerraImage
+<https://purl.archive.org/geooutageonto/#TerraImage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#TerraImage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+<https://purl.archive.org/geooutageonto/#TerraImage> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of mds:Image representing NASA Terra satellite images."@en .
+<https://purl.archive.org/geooutageonto/#TerraImage> <http://www.w3.org/2000/01/rdf-schema#label> "Terra Image"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord> .
-<https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific type of storm event representing a tornado, containing specific track and intensity metadata."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado Event Record"@en .
+# https://purl.archive.org/geooutageonto/#TornadoEventRecord
+<https://purl.archive.org/geooutageonto/#TornadoEventRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#TornadoEventRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#StormEventRecord> .
+<https://purl.archive.org/geooutageonto/#TornadoEventRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific type of storm event representing a tornado, containing specific track and intensity metadata."@en .
+<https://purl.archive.org/geooutageonto/#TornadoEventRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Tornado Event Record"@en .
 # 
-# https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord
-<https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity> .
-<https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ucf-henat.github.io/GeoOutageOnto/#TabularData> .
-<https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A record from the CDC WONDER database containing health indicators for a specific county and year."@en .
-<https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#label> "CDC WONDER Record"@en .
+# https://purl.archive.org/geooutageonto/#WONDERRecord
+<https://purl.archive.org/geooutageonto/#WONDERRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#CountyScopedEntity> .
+<https://purl.archive.org/geooutageonto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
+<https://purl.archive.org/geooutageonto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#comment> "A record from the CDC WONDER database containing health indicators for a specific county and year."@en .
+<https://purl.archive.org/geooutageonto/#WONDERRecord> <http://www.w3.org/2000/01/rdf-schema#label> "CDC WONDER Record"@en .
 # 
 # Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

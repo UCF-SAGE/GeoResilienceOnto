@@ -44,7 +44,7 @@
   "@id" : "https://cwrusdle.bitbucket.io/mds/generatedBySensor",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity",
+  "@id" : "https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -55,7 +55,7 @@
     "@value" : "Administrative area-scoped entity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#AquaImage",
+  "@id" : "https://purl.archive.org/geooutageonto/#AquaImage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -66,10 +66,10 @@
     "@value" : "Aqua Image"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#County",
+  "@id" : "https://purl.archive.org/geooutageonto/#County",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -86,10 +86,10 @@
   }, {
     "@id" : "https://cwrusdle.bitbucket.io/mds/GeospatialFeature"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity",
+  "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -100,7 +100,7 @@
     "@value" : "County-scoped entity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#CustomerOutageRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -111,12 +111,12 @@
     "@value" : "Customer Outage Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#GOESImage",
+  "@id" : "https://purl.archive.org/geooutageonto/#GOESImage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -127,10 +127,10 @@
     "@value" : "GOES Image"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#HurricaneEventRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -141,12 +141,12 @@
     "@value" : "Hurricane Event Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity",
+  "@id" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -157,7 +157,7 @@
     "@value" : "Hurricane observation entity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#HurricaneTrackRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -168,12 +168,12 @@
     "@value" : "Hurricane Track Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#NTLImage",
+  "@id" : "https://purl.archive.org/geooutageonto/#NTLImage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -184,13 +184,13 @@
     "@value" : "NTL Image"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Ontology",
+  "@id" : "https://purl.archive.org/geooutageonto/#Ontology",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/creator" : [ {
-    "@value" : "UCF HENAT & CWRU SDLE Research Center"
+    "@value" : "UCF SAGE & CWRU SDLE Research Center"
   } ],
   "http://purl.org/dc/terms/description" : [ {
     "@language" : "en",
@@ -207,7 +207,7 @@
     "@value" : "1.1.0"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageMap",
+  "@id" : "https://purl.archive.org/geooutageonto/#OutageMap",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -220,10 +220,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mds/GeospatialRaster"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -234,12 +234,12 @@
     "@value" : "SVI Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Satellite",
+  "@id" : "https://purl.archive.org/geooutageonto/#Satellite",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -253,7 +253,7 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/Satellite"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct",
+  "@id" : "https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -267,7 +267,7 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/Dataset"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule",
+  "@id" : "https://purl.archive.org/geooutageonto/#SatelliteGranule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -281,7 +281,7 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/GeospatialRaster"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage",
+  "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -294,12 +294,12 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mds/GeospatialRaster"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit",
+  "@id" : "https://purl.archive.org/geooutageonto/#SatelliteOrbit",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -310,7 +310,7 @@
     "@value" : "Satellite Orbit"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Sensor",
+  "@id" : "https://purl.archive.org/geooutageonto/#Sensor",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -323,10 +323,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mds/Sensor"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem",
+  "@id" : "https://purl.archive.org/geooutageonto/#SpatialReferenceSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -337,7 +337,7 @@
     "@value" : "Spatial Reference System"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand",
+  "@id" : "https://purl.archive.org/geooutageonto/#SpectralBand",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -351,7 +351,7 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/Band"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity",
+  "@id" : "https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -362,7 +362,7 @@
     "@value" : "Spectral band-scoped entity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#State",
+  "@id" : "https://purl.archive.org/geooutageonto/#State",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -379,10 +379,10 @@
   }, {
     "@id" : "https://cwrusdle.bitbucket.io/mds/GeospatialFeature"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#StormEpisodeRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -393,10 +393,10 @@
     "@value" : "Storm Episode Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -407,10 +407,10 @@
     "@value" : "Storm Event Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData",
+  "@id" : "https://purl.archive.org/geooutageonto/#TabularData",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -424,7 +424,7 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/Dataset"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TerraImage",
+  "@id" : "https://purl.archive.org/geooutageonto/#TerraImage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -435,10 +435,10 @@
     "@value" : "Terra Image"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#TornadoEventRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -449,10 +449,10 @@
     "@value" : "Tornado Event Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#WONDERRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -463,19 +463,19 @@
     "@value" : "CDC WONDER Record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity"
   }, {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#acquisitionDateTime",
+  "@id" : "https://purl.archive.org/geooutageonto/#acquisitionDateTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The date and time when the satellite observation was acquired."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -485,14 +485,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#allCauseMortalityRate",
+  "@id" : "https://purl.archive.org/geooutageonto/#allCauseMortalityRate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Age-adjusted all-cause mortality rate per 100,000 population."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#WONDERRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -502,14 +502,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#basin",
+  "@id" : "https://purl.archive.org/geooutageonto/#basin",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The ocean basin where the storm occurred (e.g., ATL, EPAC)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -519,14 +519,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#cancerMortalityRate",
+  "@id" : "https://purl.archive.org/geooutageonto/#cancerMortalityRate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Age-adjusted cancer mortality rate per 100,000 population."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#WONDERRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -536,14 +536,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#cardiovascularDiseaseMortalityRate",
+  "@id" : "https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Age-adjusted cardiovascular disease mortality rate per 100,000 population."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#WONDERRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -553,14 +553,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#cloudCoverPercentage",
+  "@id" : "https://purl.archive.org/geooutageonto/#cloudCoverPercentage",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The estimated percentage of cloud cover in the satellite image or source granule."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -570,14 +570,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#collectionVersion",
+  "@id" : "https://purl.archive.org/geooutageonto/#collectionVersion",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The collection or processing version of the source satellite dataset."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -587,34 +587,34 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#containsSensor",
+  "@id" : "https://purl.archive.org/geooutageonto/#containsSensor",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite directly to a sensor instrument that is equipped on board."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Satellite"
+    "@id" : "https://purl.archive.org/geooutageonto/#Satellite"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "contains sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Sensor"
+    "@id" : "https://purl.archive.org/geooutageonto/#Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mds/containsSensor"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#damageCrops",
+  "@id" : "https://purl.archive.org/geooutageonto/#damageCrops",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Estimated crop damage formatted as a string."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -624,14 +624,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#damageProperty",
+  "@id" : "https://purl.archive.org/geooutageonto/#damageProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -641,14 +641,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#dayNightFlag",
+  "@id" : "https://purl.archive.org/geooutageonto/#dayNightFlag",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "A flag indicating whether the observation was acquired during daytime, nighttime, or both."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -658,14 +658,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#deathsDirect",
+  "@id" : "https://purl.archive.org/geooutageonto/#deathsDirect",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Number of direct deaths attributed to the storm event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -675,31 +675,31 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#derivedFromSatelliteDataset",
+  "@id" : "https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite image to the broader satellite dataset product used as its source."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "derived from satellite dataset"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#diabetesPrevalence",
+  "@id" : "https://purl.archive.org/geooutageonto/#diabetesPrevalence",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Percentage of adults with diagnosed diabetes."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#WONDERRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -709,14 +709,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#episodeId",
+  "@id" : "https://purl.archive.org/geooutageonto/#episodeId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The unique identifier for a storm episode."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEpisodeRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -726,14 +726,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#eventEndTime",
+  "@id" : "https://purl.archive.org/geooutageonto/#eventEndTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Event end date and time for tabular data."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -743,14 +743,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#eventNarrative",
+  "@id" : "https://purl.archive.org/geooutageonto/#eventNarrative",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "A descriptive narrative detailing the storm event's progression and impacts."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -760,14 +760,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#eventStartTime",
+  "@id" : "https://purl.archive.org/geooutageonto/#eventStartTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Event start date and time for tabular data."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -777,14 +777,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#fipsCode",
+  "@id" : "https://purl.archive.org/geooutageonto/#fipsCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#AdministrativeAreaScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -794,74 +794,74 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite",
+  "@id" : "https://purl.archive.org/geooutageonto/#fromSatellite",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Indicates which satellite captured the image."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "from satellite"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Satellite"
+    "@id" : "https://purl.archive.org/geooutageonto/#Satellite"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mds/generatedBySatellite"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#fromSensor",
+  "@id" : "https://purl.archive.org/geooutageonto/#fromSensor",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Indicates which sensor (instrument) on the satellite captured the image."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "from sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#Sensor"
+    "@id" : "https://purl.archive.org/geooutageonto/#Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mds/generatedBySensor"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#generatedFromNTLImage",
+  "@id" : "https://purl.archive.org/geooutageonto/#generatedFromNTLImage",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Associates a power outage severity map with the NTL image from which it was generated."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageMap"
+    "@id" : "https://purl.archive.org/geooutageonto/#OutageMap"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "generated from NTL image"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#NTLImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#NTLImage"
   } ],
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap"
+    "@id" : "https://purl.archive.org/geooutageonto/#hasOutageMap"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#granuleId",
+  "@id" : "https://purl.archive.org/geooutageonto/#granuleId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The source granule, scene, or file identifier for a satellite image."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -871,133 +871,133 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasDatasetProduct",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasDatasetProduct",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite image to the dataset product or collection from which it was derived."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has dataset product"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteDatasetProduct"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOrbit",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasOrbit",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite to its orbital configuration or orbit classification."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has orbit"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteOrbit"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteOrbit"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasOutageMap",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Associates an NTL image with a power outage severity map generated from that image."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#NTLImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#NTLImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has outage map"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageMap"
+    "@id" : "https://purl.archive.org/geooutageonto/#OutageMap"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasSourceGranule",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasSourceGranule",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite image to its source granule, tile, or scene."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has source granule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteGranule"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteGranule"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasSpatialReferenceSystem",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite image to its coordinate reference system, projection, or spatial grid."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has spatial reference system"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpatialReferenceSystem"
+    "@id" : "https://purl.archive.org/geooutageonto/#SpatialReferenceSystem"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasSpectralBand",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasSpectralBand",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a satellite image or sensor to a spectral band it represents, captures, or supports."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBandScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has spectral band"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SpectralBand"
+    "@id" : "https://purl.archive.org/geooutageonto/#SpectralBand"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hasTrackRecord",
+  "@id" : "https://purl.archive.org/geooutageonto/#hasTrackRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Associates a hurricane event record with its individual 6-hourly position and intensity track records."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has track record"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneTrackRecord"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#hurricaneId",
+  "@id" : "https://purl.archive.org/geooutageonto/#hurricaneId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The official NHC storm identifier (e.g., AL092021)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1007,14 +1007,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#injuriesDirect",
+  "@id" : "https://purl.archive.org/geooutageonto/#injuriesDirect",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Number of direct injuries attributed to the storm event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1024,14 +1024,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#instrumentMode",
+  "@id" : "https://purl.archive.org/geooutageonto/#instrumentMode",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The instrument or acquisition mode used to capture the satellite image."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1041,7 +1041,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#lat",
+  "@id" : "https://purl.archive.org/geooutageonto/#lat",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1063,24 +1063,24 @@
     "@id" : "http://www.w3.org/2003/01/geo/wgs84_pos#lat"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#locatedInState",
+  "@id" : "https://purl.archive.org/geooutageonto/#locatedInState",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#County"
+    "@id" : "https://purl.archive.org/geooutageonto/#County"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "located in state"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#State"
+    "@id" : "https://purl.archive.org/geooutageonto/#State"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#lon",
+  "@id" : "https://purl.archive.org/geooutageonto/#lon",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1102,14 +1102,14 @@
     "@id" : "http://www.w3.org/2003/01/geo/wgs84_pos#long"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#maxSustainedWindSpeed",
+  "@id" : "https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The maximum sustained wind speed as a literal value in knots."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1124,14 +1124,14 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/hasWindSpeed"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#minPressure",
+  "@id" : "https://purl.archive.org/geooutageonto/#minPressure",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The minimum central pressure of the storm in millibars."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneObservationEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1141,14 +1141,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#minorityPercentage",
+  "@id" : "https://purl.archive.org/geooutageonto/#minorityPercentage",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Percentage of population that identifies as racial/ethnic minority."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1158,48 +1158,48 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#neighboringCounties",
+  "@id" : "https://purl.archive.org/geooutageonto/#neighboringCounties",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#SymmetricProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a county to the counties that share a border with it."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#County"
+    "@id" : "https://purl.archive.org/geooutageonto/#County"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "neighboring counties"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#County"
+    "@id" : "https://purl.archive.org/geooutageonto/#County"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#neighboringStates",
+  "@id" : "https://purl.archive.org/geooutageonto/#neighboringStates",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#SymmetricProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#State"
+    "@id" : "https://purl.archive.org/geooutageonto/#State"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "neighboring states"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#State"
+    "@id" : "https://purl.archive.org/geooutageonto/#State"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages",
+  "@id" : "https://purl.archive.org/geooutageonto/#numberOfOutages",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Numerical outage record per customer for county at date and time from Eagle-I dataset."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CustomerOutageRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#CustomerOutageRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1209,14 +1209,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#obesityPrevalence",
+  "@id" : "https://purl.archive.org/geooutageonto/#obesityPrevalence",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Percentage of adults with obesity (BMI >= 30)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#WONDERRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#WONDERRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1226,48 +1226,48 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#occurredInCounty",
+  "@id" : "https://purl.archive.org/geooutageonto/#occurredInCounty",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a storm event to the county (via CZ_FIPS) where it took place."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "occurred in county"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#County"
+    "@id" : "https://purl.archive.org/geooutageonto/#County"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#occurredInState",
+  "@id" : "https://purl.archive.org/geooutageonto/#occurredInState",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "occurred in state"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#State"
+    "@id" : "https://purl.archive.org/geooutageonto/#State"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#orbitNumber",
+  "@id" : "https://purl.archive.org/geooutageonto/#orbitNumber",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The orbit number or pass identifier associated with the satellite image acquisition."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1277,31 +1277,31 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#partOfEpisode",
+  "@id" : "https://purl.archive.org/geooutageonto/#partOfEpisode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an individual storm event record to its broader storm episode record."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "part of episode"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEpisodeRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEpisodeRecord"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#povertyRate",
+  "@id" : "https://purl.archive.org/geooutageonto/#povertyRate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Percentage of population below poverty level."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1311,14 +1311,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#processingLevel",
+  "@id" : "https://purl.archive.org/geooutageonto/#processingLevel",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The processing level of the satellite image product, such as L1B, L2, or L3."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1328,14 +1328,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#productShortName",
+  "@id" : "https://purl.archive.org/geooutageonto/#productShortName",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1345,14 +1345,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#productionDateTime",
+  "@id" : "https://purl.archive.org/geooutageonto/#productionDateTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The date and time when the source image product or granule was produced or processed."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1362,14 +1362,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#qualityFlag",
+  "@id" : "https://purl.archive.org/geooutageonto/#qualityFlag",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "A quality assurance flag or summary value associated with the satellite image."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1379,14 +1379,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime",
+  "@id" : "https://purl.archive.org/geooutageonto/#recordDateTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Date and time for tabular data, if only one time point provided."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TabularData"
+    "@id" : "https://purl.archive.org/geooutageonto/#TabularData"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1396,31 +1396,31 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#representsCounty",
+  "@id" : "https://purl.archive.org/geooutageonto/#representsCounty",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Links an NTL image, outage map, or outage record to U.S. county that it depicts."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#CountyScopedEntity"
+    "@id" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "represents county"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#County"
+    "@id" : "https://purl.archive.org/geooutageonto/#County"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sourceDownloadUrl",
+  "@id" : "https://purl.archive.org/geooutageonto/#sourceDownloadUrl",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "A URL where the source satellite image, granule, or product metadata can be accessed."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1433,14 +1433,14 @@
     "@id" : "https://cwrusdle.bitbucket.io/mds/FileURI"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#spatialResolution",
+  "@id" : "https://purl.archive.org/geooutageonto/#spatialResolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The native or nominal spatial resolution of the satellite image, including units when available."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1450,14 +1450,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#statePostalCode",
+  "@id" : "https://purl.archive.org/geooutageonto/#statePostalCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#State"
+    "@id" : "https://purl.archive.org/geooutageonto/#State"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1467,14 +1467,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#status",
+  "@id" : "https://purl.archive.org/geooutageonto/#status",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The phase or status of the storm at a given time (e.g., TD, TS, HU)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#HurricaneTrackRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneTrackRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1484,14 +1484,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#stormEventId",
+  "@id" : "https://purl.archive.org/geooutageonto/#stormEventId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The unique identifier for a specific storm event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1501,14 +1501,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#stormEventType",
+  "@id" : "https://purl.archive.org/geooutageonto/#stormEventType",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Type of storm event from the NOAA Storm Events Database."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#StormEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#StormEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1518,14 +1518,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sviHouseholdCompositionDisabilityTheme",
+  "@id" : "https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The household composition and disability theme score from the SVI, including age, disability, and household structure."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1535,14 +1535,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sviHousingTransportationTheme",
+  "@id" : "https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The housing and transportation theme score from the SVI, including housing type and vehicle access."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1552,14 +1552,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sviMinorityStatusLanguageTheme",
+  "@id" : "https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1569,14 +1569,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sviOverallScore",
+  "@id" : "https://purl.archive.org/geooutageonto/#sviOverallScore",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1586,14 +1586,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sviSocioeconomicTheme",
+  "@id" : "https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1603,14 +1603,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#sviYear",
+  "@id" : "https://purl.archive.org/geooutageonto/#sviYear",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The year of the SVI data record."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1620,14 +1620,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#temporalResolution",
+  "@id" : "https://purl.archive.org/geooutageonto/#temporalResolution",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The temporal compositing or revisit interval represented by the satellite image product."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1637,14 +1637,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#tileId",
+  "@id" : "https://purl.archive.org/geooutageonto/#tileId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The spatial tile identifier associated with a gridded satellite image product."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SatelliteImage"
+    "@id" : "https://purl.archive.org/geooutageonto/#SatelliteImage"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1654,14 +1654,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#torFScale",
+  "@id" : "https://purl.archive.org/geooutageonto/#torFScale",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#TornadoEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1671,14 +1671,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#torLength",
+  "@id" : "https://purl.archive.org/geooutageonto/#torLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The length of the tornado track measured in miles."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#TornadoEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1688,14 +1688,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#torWidth",
+  "@id" : "https://purl.archive.org/geooutageonto/#torWidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The maximum width of the tornado measured in yards."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#TornadoEventRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#TornadoEventRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1705,14 +1705,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#totalPopulation",
+  "@id" : "https://purl.archive.org/geooutageonto/#totalPopulation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The estimated total population of the county from CDC SVI (E_TOTPOP)."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1722,14 +1722,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
-  "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#unemploymentRate",
+  "@id" : "https://purl.archive.org/geooutageonto/#unemploymentRate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "Percentage of civilian labor force that is unemployed."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://ucf-henat.github.io/GeoOutageOnto/#SVIRecord"
+    "@id" : "https://purl.archive.org/geooutageonto/#SVIRecord"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
