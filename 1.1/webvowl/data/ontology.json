@@ -1,0 +1,2842 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "https://purl.archive.org/geooutageonto/", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2003/01/geo/wgs84_pos", "http://www.w3.org/2001/XMLSchema", "https://cwrusdle.bitbucket.io/mds", "http://www.opengis.net/ont/geosparql" ],
+    "iri" : "https://purl.archive.org/geooutageonto/#Ontology",
+    "version" : "1.1.0",
+    "author" : [ "UCF SAGE & CWRU SDLE Research Center" ],
+    "description" : {
+      "en" : "An ontology for representing geospatial resilience data, including outage records, satellite imagery, outage maps, storm events, hurricanes, counties, sensors, and spectral bands."
+    },
+    "labels" : {
+      "en" : "GeoOutageOnto"
+    },
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "UCF SAGE & CWRU SDLE Research Center",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.1.0",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "46",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "92",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "87",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "111",
+    "type" : "owl:Class"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "114",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "110",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "118",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "96",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "6",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "119",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "120",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "108",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "123",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "132",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "80",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "133",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "122",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "134",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "113",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "93",
+    "type" : "owl:Class"
+  }, {
+    "id" : "148",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "142",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "98",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "82",
+    "type" : "owl:Class"
+  }, {
+    "id" : "171",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "178",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "138",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "127",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "147",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "88",
+    "type" : "owl:Class"
+  }, {
+    "id" : "184",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "136",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "140",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "185",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "173",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://purl.archive.org/geooutageonto/#Satellite",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Satellite",
+      "en" : "Satellite"
+    },
+    "comment" : {
+      "en" : "A satellite in orbit used for collecting geospatial data."
+    },
+    "attributes" : [ "external" ],
+    "id" : "1",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#TerraImage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TerraImage",
+      "en" : "Terra Image"
+    },
+    "comment" : {
+      "en" : "A subclass of mds:Image representing NASA Terra satellite images."
+    },
+    "attributes" : [ "external" ],
+    "id" : "8",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#State",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "State",
+      "en" : "U.S. State"
+    },
+    "comment" : {
+      "en" : "A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."
+    },
+    "attributes" : [ "external" ],
+    "id" : "15",
+    "superClasses" : [ "16", "17", "18", "19" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SpectralBand",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpectralBand",
+      "en" : "Spectral Band"
+    },
+    "comment" : {
+      "en" : "A specific spectral band of a satellite sensor, characterized by its wavelength and type."
+    },
+    "attributes" : [ "external" ],
+    "id" : "22",
+    "superClasses" : [ "23" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#CustomerOutageRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CustomerOutageRecord",
+      "en" : "Customer Outage Record"
+    },
+    "comment" : {
+      "en" : "Numerical outage record per customer for county at date and time from Eagle-I dataset."
+    },
+    "attributes" : [ "external" ],
+    "id" : "27",
+    "superClasses" : [ "28", "29" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#StormEventRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StormEventRecord",
+      "en" : "Storm Event Record"
+    },
+    "subClasses" : [ "39" ],
+    "comment" : {
+      "en" : "A storm event that from the NOAA Storm Events Database."
+    },
+    "attributes" : [ "external" ],
+    "id" : "25",
+    "superClasses" : [ "29" ]
+  }, {
+    "iri" : "http://www.opengis.net/ont/geosparql#Feature",
+    "baseIri" : "http://www.opengis.net/ont/geosparql",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Feature"
+    },
+    "subClasses" : [ "15", "43" ],
+    "attributes" : [ "external" ],
+    "id" : "16"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#GOESImage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GOESImage",
+      "en" : "GOES Image"
+    },
+    "comment" : {
+      "en" : "A subclass of mds:Image representing NOAA GOES satellite images."
+    },
+    "attributes" : [ "external" ],
+    "id" : "46",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpatialThing"
+    },
+    "subClasses" : [ "15", "43" ],
+    "attributes" : [ "external" ],
+    "id" : "18"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HurricaneObservationEntity",
+      "en" : "Hurricane observation entity"
+    },
+    "subClasses" : [ "59", "54" ],
+    "comment" : {
+      "en" : "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."
+    },
+    "attributes" : [ "external" ],
+    "id" : "58"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#NTLImage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NTLImage",
+      "en" : "NTL Image"
+    },
+    "comment" : {
+      "en" : "A subclass of mds:Image representing Nighttime Light images from Black Marble Dataset."
+    },
+    "attributes" : [ "external" ],
+    "id" : "65",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SatelliteOrbit",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteOrbit",
+      "en" : "Satellite Orbit"
+    },
+    "comment" : {
+      "en" : "An orbital configuration or orbit classification associated with a satellite."
+    },
+    "attributes" : [ "external" ],
+    "id" : "68"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#StormEpisodeRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StormEpisodeRecord",
+      "en" : "Storm Episode Record"
+    },
+    "comment" : {
+      "en" : "A larger overarching weather episode that may contain multiple individual storm events."
+    },
+    "attributes" : [ "external" ],
+    "id" : "41",
+    "superClasses" : [ "29" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteDatasetProduct",
+      "en" : "Satellite Dataset Product"
+    },
+    "comment" : {
+      "en" : "A named satellite data product or collection used to derive satellite imagery, such as a NASA Earthdata product."
+    },
+    "attributes" : [ "external" ],
+    "id" : "81",
+    "superClasses" : [ "82" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Satellite",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Satellite"
+    },
+    "subClasses" : [ "1" ],
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#WONDERRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "WONDERRecord",
+      "en" : "CDC WONDER Record"
+    },
+    "comment" : {
+      "en" : "A record from the CDC WONDER database containing health indicators for a specific county and year."
+    },
+    "attributes" : [ "external" ],
+    "id" : "10",
+    "superClasses" : [ "28", "29" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Band",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Band"
+    },
+    "subClasses" : [ "22" ],
+    "attributes" : [ "external" ],
+    "id" : "23"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#Sensor",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Sensor",
+      "en" : "Satellite Sensor"
+    },
+    "comment" : {
+      "en" : "A sensor aboard a satellite used for collecting geospatial data."
+    },
+    "attributes" : [ "external" ],
+    "id" : "2",
+    "superClasses" : [ "87", "88" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/GeospatialFeature",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GeospatialFeature"
+    },
+    "subClasses" : [ "15", "43" ],
+    "attributes" : [ "external" ],
+    "id" : "19"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#OutageMap",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "OutageMap",
+      "en" : "Outage Map"
+    },
+    "comment" : {
+      "en" : "A geospatial raster map representing power outage severity, generated from NTL Imagery."
+    },
+    "attributes" : [ "external" ],
+    "id" : "92",
+    "superClasses" : [ "28", "93" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SVIRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SVIRecord",
+      "en" : "SVI Record"
+    },
+    "comment" : {
+      "en" : "A record from the CDC Social Vulnerability Index dataset for a specific county and year."
+    },
+    "attributes" : [ "external" ],
+    "id" : "13",
+    "superClasses" : [ "28", "29" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#TabularData",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TabularData",
+      "en" : "Tabular Data"
+    },
+    "subClasses" : [ "59", "27", "25", "10", "54", "13", "41" ],
+    "comment" : {
+      "en" : "A tabular dataset, such as numerical outage records or storm event records."
+    },
+    "attributes" : [ "external" ],
+    "id" : "29",
+    "superClasses" : [ "82" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#TornadoEventRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TornadoEventRecord",
+      "en" : "Tornado Event Record"
+    },
+    "comment" : {
+      "en" : "A specific type of storm event representing a tornado, containing specific track and intensity metadata."
+    },
+    "attributes" : [ "external" ],
+    "id" : "39",
+    "superClasses" : [ "25" ]
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Sensor",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Sensor"
+    },
+    "subClasses" : [ "2" ],
+    "attributes" : [ "external" ],
+    "id" : "87"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "100",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SatelliteGranule",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteGranule",
+      "en" : "Satellite Granule"
+    },
+    "comment" : {
+      "en" : "A source satellite granule, tile, or scene from which an image was produced."
+    },
+    "attributes" : [ "external" ],
+    "id" : "111",
+    "superClasses" : [ "93" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "106",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "114",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "110",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "90",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "50",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "115",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "34",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "67",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "118",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "96",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#HurricaneTrackRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HurricaneTrackRecord",
+      "en" : "Hurricane Track Record"
+    },
+    "comment" : {
+      "en" : "A specific 6-hourly position and intensity record for a hurricane event."
+    },
+    "attributes" : [ "external" ],
+    "id" : "59",
+    "superClasses" : [ "29", "58" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "55",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "6",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "71",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "119",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "52",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SpatialReferenceSystem",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpatialReferenceSystem",
+      "en" : "Spatial Reference System"
+    },
+    "comment" : {
+      "en" : "A coordinate reference system, projection, or grid used by a geospatial raster."
+    },
+    "attributes" : [ "external" ],
+    "id" : "120"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "61",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "108",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "57",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#County",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "County",
+      "en" : "County"
+    },
+    "comment" : {
+      "en" : "A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."
+    },
+    "attributes" : [ "external" ],
+    "id" : "43",
+    "superClasses" : [ "16", "17", "18", "19" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "73",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "102",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "123",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#HurricaneEventRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HurricaneEventRecord",
+      "en" : "Hurricane Event Record"
+    },
+    "comment" : {
+      "en" : "A hurricane event from the NOAA HURDAT Database."
+    },
+    "attributes" : [ "external" ],
+    "id" : "54",
+    "superClasses" : [ "29", "58" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "132",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "80",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "133",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "122",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "14",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "125",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "134",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "113",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "78",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "84",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/GeospatialRaster",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GeospatialRaster"
+    },
+    "subClasses" : [ "111", "92", "5" ],
+    "attributes" : [ "external" ],
+    "id" : "93"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "148",
+    "label" : {
+      "IRI-based" : "anyURI"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "142",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "104",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "98",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "36",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "129",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#CountyScopedEntity",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CountyScopedEntity",
+      "en" : "County-scoped entity"
+    },
+    "subClasses" : [ "27", "10", "92", "13", "5" ],
+    "comment" : {
+      "en" : "An entity associated with or representing a county."
+    },
+    "attributes" : [ "external" ],
+    "id" : "28"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/Dataset",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Dataset"
+    },
+    "subClasses" : [ "81", "29" ],
+    "attributes" : [ "external" ],
+    "id" : "82"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#AquaImage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AquaImage",
+      "en" : "Aqua Image"
+    },
+    "comment" : {
+      "en" : "A subclass of mds:Image representing NASA Aqua satellite images."
+    },
+    "attributes" : [ "external" ],
+    "id" : "171",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "33",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "178",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "138",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "127",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "147",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SpectralBandScopedEntity",
+      "en" : "Spectral band-scoped entity"
+    },
+    "subClasses" : [ "2", "5" ],
+    "comment" : {
+      "en" : "An entity associated with one or more spectral bands, such as a satellite image or sensor."
+    },
+    "attributes" : [ "external" ],
+    "id" : "88"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "184",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "136",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "140",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "185",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "75",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "26",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "31",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "173",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "11",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#SatelliteImage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SatelliteImage",
+      "en" : "Satellite Image"
+    },
+    "subClasses" : [ "8", "171", "46", "65" ],
+    "comment" : {
+      "en" : "A satellite image used in the GeoOutageKG."
+    },
+    "attributes" : [ "external" ],
+    "id" : "5",
+    "superClasses" : [ "28", "88", "93" ]
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AdministrativeAreaScopedEntity",
+      "en" : "Administrative area-scoped entity"
+    },
+    "subClasses" : [ "15", "43" ],
+    "comment" : {
+      "en" : "An entity associated with or representing an administrative area such as a U.S. county, state, territory, or the District of Columbia."
+    },
+    "attributes" : [ "external" ],
+    "id" : "17"
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "4",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "9",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "12",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "20",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "24",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "30",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "32",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "35",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "37",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "40",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "47",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "49",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "51",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "53",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "56",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "60",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "62",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "66",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "3",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "69",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "70",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "74",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "76",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "77",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "79",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "85",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "91",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "94",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "95",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "97",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "99",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "101",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "103",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "116",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "117",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "121",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "124",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "126",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "130",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "131",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "135",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "137",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "139",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "141",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "143",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "144",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "145",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "146",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "149",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "150",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "151",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "152",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "153",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "154",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "155",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "156",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "157",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "158",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "159",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "160",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "161",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "162",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "163",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "164",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "165",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "166",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "167",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "168",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "169",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "170",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "172",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "174",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "175",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "176",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "177",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "179",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "180",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "181",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "182",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "183",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "186",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "187",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "188",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "189",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "190",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "191",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "192",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "193",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "194",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "195",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "196",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "197",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "198",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "199",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "200",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "64",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "201",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "202",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "203",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "204",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "205",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "206",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "207",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://purl.archive.org/geooutageonto/#containsSensor",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "containsSensor",
+      "en" : "contains sensor"
+    },
+    "superproperty" : [ "3" ],
+    "domain" : "1",
+    "comment" : {
+      "en" : "Links a satellite directly to a sensor instrument that is equipped on board."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "0"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#granuleId",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "granuleId",
+      "en" : "Granule ID"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The source granule, scene, or file identifier for a satellite image."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "4"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#allCauseMortalityRate",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "11",
+    "label" : {
+      "IRI-based" : "allCauseMortalityRate",
+      "en" : "All-Cause Mortality Rate"
+    },
+    "domain" : "10",
+    "comment" : {
+      "en" : "Age-adjusted all-cause mortality rate per 100,000 population."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "9"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "sviHousingTransportationTheme",
+      "en" : "SVI Housing and Transportation Theme Score"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The housing and transportation theme score from the SVI, including housing type and vehicle access."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "12"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#statePostalCode",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "statePostalCode",
+      "en" : "State Postal Code"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "20"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#damageProperty",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "damageProperty",
+      "en" : "Property Damage"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "24"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#dayNightFlag",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "dayNightFlag",
+      "en" : "Day/Night Flag"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "A flag indicating whether the observation was acquired during daytime, nighttime, or both."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "30"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#lat",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "34",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/Latitude",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/hasLat",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "lat",
+      "en" : "Latitude"
+    },
+    "domain" : "33",
+    "comment" : {
+      "en" : "Latitude as a decimal literal."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "32"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#recordDateTime",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "recordDateTime",
+      "en" : "Record DateTime"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Date and time for tabular data, if only one time point provided."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "35"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#stormEventType",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "stormEventType",
+      "en" : "Storm Type"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Type of storm event from the NOAA Storm Events Database."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "37"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#episodeId",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "episodeId",
+      "en" : "Episode ID"
+    },
+    "domain" : "41",
+    "comment" : {
+      "en" : "The unique identifier for a storm episode."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "40"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#torLength",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "torLength",
+      "en" : "Tornado Length (miles)"
+    },
+    "domain" : "39",
+    "comment" : {
+      "en" : "The length of the tornado track measured in miles."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "44"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/generatedBySensor",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "generatedBySensor"
+    },
+    "domain" : "33",
+    "subproperty" : [ "48" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "47"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#obesityPrevalence",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "50",
+    "label" : {
+      "IRI-based" : "obesityPrevalence",
+      "en" : "Obesity Prevalence"
+    },
+    "domain" : "10",
+    "comment" : {
+      "en" : "Percentage of adults with obesity (BMI >= 30)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "49"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#eventEndTime",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "52",
+    "label" : {
+      "IRI-based" : "eventEndTime",
+      "en" : "Event End Time"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Event end date and time for tabular data."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "51"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hurricaneId",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "hurricaneId",
+      "en" : "Storm ID"
+    },
+    "domain" : "54",
+    "comment" : {
+      "en" : "The official NHC storm identifier (e.g., AL092021)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "53"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#deathsDirect",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "57",
+    "label" : {
+      "IRI-based" : "deathsDirect",
+      "en" : "Direct Deaths"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Number of direct deaths attributed to the storm event."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "56"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#fipsCode",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "61",
+    "label" : {
+      "IRI-based" : "fipsCode",
+      "en" : "FIPS Code"
+    },
+    "domain" : "17",
+    "comment" : {
+      "en" : "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "60"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#locatedInState",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "locatedInState",
+      "en" : "located in state"
+    },
+    "domain" : "43",
+    "comment" : {
+      "en" : "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "62"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#fromSatellite",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "fromSatellite",
+      "en" : "from satellite"
+    },
+    "superproperty" : [ "64" ],
+    "domain" : "5",
+    "comment" : {
+      "en" : "Indicates which satellite captured the image."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "63"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#instrumentMode",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "67",
+    "label" : {
+      "IRI-based" : "instrumentMode",
+      "en" : "Instrument Mode"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The instrument or acquisition mode used to capture the satellite image."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "66"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/containsSensor",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "containsSensor"
+    },
+    "domain" : "33",
+    "subproperty" : [ "0" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "3"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#fromSensor",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "fromSensor",
+      "en" : "from sensor"
+    },
+    "superproperty" : [ "47" ],
+    "domain" : "5",
+    "comment" : {
+      "en" : "Indicates which sensor (instrument) on the satellite captured the image."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "48"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#representsCounty",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "representsCounty",
+      "en" : "represents county"
+    },
+    "domain" : "28",
+    "comment" : {
+      "en" : "Links an NTL image, outage map, or outage record to U.S. county that it depicts."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "69"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#injuriesDirect",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "71",
+    "label" : {
+      "IRI-based" : "injuriesDirect",
+      "en" : "Direct Injuries"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Number of direct injuries attributed to the storm event."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "70"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#diabetesPrevalence",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "73",
+    "label" : {
+      "IRI-based" : "diabetesPrevalence",
+      "en" : "Diabetes Prevalence"
+    },
+    "domain" : "10",
+    "comment" : {
+      "en" : "Percentage of adults with diagnosed diabetes."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#damageCrops",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "75",
+    "label" : {
+      "IRI-based" : "damageCrops",
+      "en" : "Crop Damage"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Estimated crop damage formatted as a string."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "74"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#occurredInState",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "occurredInState",
+      "en" : "occurred in state"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "76"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#stormEventId",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "78",
+    "label" : {
+      "IRI-based" : "stormEventId",
+      "en" : "Event ID"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "The unique identifier for a specific storm event."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "77"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#torFScale",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "80",
+    "label" : {
+      "IRI-based" : "torFScale",
+      "en" : "Tornado F-Scale"
+    },
+    "domain" : "39",
+    "comment" : {
+      "en" : "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "79"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#spatialResolution",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "84",
+    "label" : {
+      "IRI-based" : "spatialResolution",
+      "en" : "Spatial Resolution"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The native or nominal spatial resolution of the satellite image, including units when available."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "83"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#temporalResolution",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "86",
+    "label" : {
+      "IRI-based" : "temporalResolution",
+      "en" : "Temporal Resolution"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The temporal compositing or revisit interval represented by the satellite image product."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "85"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#minPressure",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "90",
+    "label" : {
+      "IRI-based" : "minPressure",
+      "en" : "Minimum Central Pressure (mb)"
+    },
+    "domain" : "58",
+    "comment" : {
+      "en" : "The minimum central pressure of the storm in millibars."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "89"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#occurredInCounty",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "occurredInCounty",
+      "en" : "occurred in county"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Links a storm event to the county (via CZ_FIPS) where it took place."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "91"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#neighboringStates",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "neighboringStates",
+      "en" : "neighboring states"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."
+    },
+    "attributes" : [ "symmetric", "object", "external" ],
+    "id" : "94"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#lon",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "96",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/hasLong",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/Longitude",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "lon",
+      "en" : "Longitude"
+    },
+    "domain" : "33",
+    "comment" : {
+      "en" : "Longitude as a decimal literal."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "95"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#productShortName",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "98",
+    "label" : {
+      "IRI-based" : "productShortName",
+      "en" : "Product Short Name"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "97"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasOrbit",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "hasOrbit",
+      "en" : "has orbit"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a satellite to its orbital configuration or orbit classification."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "99"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#totalPopulation",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "102",
+    "label" : {
+      "IRI-based" : "totalPopulation",
+      "en" : "Total Population"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The estimated total population of the county from CDC SVI (E_TOTPOP)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "101"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#productionDateTime",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "productionDateTime",
+      "en" : "Production DateTime"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The date and time when the source image product or granule was produced or processed."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "103"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#povertyRate",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "106",
+    "label" : {
+      "IRI-based" : "povertyRate",
+      "en" : "Poverty Rate"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Percentage of population below poverty level."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "105"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#eventStartTime",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "108",
+    "label" : {
+      "IRI-based" : "eventStartTime",
+      "en" : "Event Start Time"
+    },
+    "domain" : "29",
+    "comment" : {
+      "en" : "Event start date and time for tabular data."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "107"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#minorityPercentage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "110",
+    "label" : {
+      "IRI-based" : "minorityPercentage",
+      "en" : "Minority Percentage"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Percentage of population that identifies as racial/ethnic minority."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "109"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "113",
+    "label" : {
+      "IRI-based" : "sviHouseholdCompositionDisabilityTheme",
+      "en" : "SVI Household Composition and Disability Theme Score"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The household composition and disability theme score from the SVI, including age, disability, and household structure."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "112"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#partOfEpisode",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "partOfEpisode",
+      "en" : "part of episode"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "Links an individual storm event record to its broader storm episode record."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "116"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#orbitNumber",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "114",
+    "label" : {
+      "IRI-based" : "orbitNumber",
+      "en" : "Orbit Number"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The orbit number or pass identifier associated with the satellite image acquisition."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "117"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "122",
+    "label" : {
+      "IRI-based" : "sviMinorityStatusLanguageTheme",
+      "en" : "SVI Minority Status and Language Theme Score"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "121"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "125",
+    "label" : {
+      "IRI-based" : "sviSocioeconomicTheme",
+      "en" : "SVI Socioeconomic Theme Score"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "124"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#long",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "range" : "127",
+    "label" : {
+      "IRI-based" : "long"
+    },
+    "domain" : "33",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "126"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#qualityFlag",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "129",
+    "label" : {
+      "IRI-based" : "qualityFlag",
+      "en" : "Quality Flag"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "A quality assurance flag or summary value associated with the satellite image."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "128"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#numberOfOutages",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "115",
+    "label" : {
+      "IRI-based" : "numberOfOutages",
+      "en" : "Number of Outages"
+    },
+    "domain" : "27",
+    "comment" : {
+      "en" : "Numerical outage record per customer for county at date and time from Eagle-I dataset."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "130"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "118",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/WindSpeed",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/hasWindSpeed",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "maxSustainedWindSpeed",
+      "en" : "Maximum Sustained Wind Speed (knots)"
+    },
+    "domain" : "58",
+    "comment" : {
+      "en" : "The maximum sustained wind speed as a literal value in knots."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "131"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "136",
+    "label" : {
+      "IRI-based" : "cardiovascularDiseaseMortalityRate",
+      "en" : "Cardiovascular Disease Mortality Rate"
+    },
+    "domain" : "10",
+    "comment" : {
+      "en" : "Age-adjusted cardiovascular disease mortality rate per 100,000 population."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "135"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#lat",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "range" : "138",
+    "label" : {
+      "IRI-based" : "lat"
+    },
+    "domain" : "33",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "137"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#cloudCoverPercentage",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "140",
+    "label" : {
+      "IRI-based" : "cloudCoverPercentage",
+      "en" : "Cloud Cover Percentage"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The estimated percentage of cloud cover in the satellite image or source granule."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "139"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#status",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "142",
+    "label" : {
+      "IRI-based" : "status",
+      "en" : "Storm Status"
+    },
+    "domain" : "59",
+    "comment" : {
+      "en" : "The phase or status of the storm at a given time (e.g., TD, TS, HU)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "141"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasOutageMap",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "hasOutageMap",
+      "en" : "has outage map"
+    },
+    "domain" : "65",
+    "comment" : {
+      "en" : "Associates an NTL image with a power outage severity map generated from that image."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "143"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#neighboringCounties",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "neighboringCounties",
+      "en" : "neighboring counties"
+    },
+    "domain" : "43",
+    "comment" : {
+      "en" : "Links a county to the counties that share a border with it."
+    },
+    "attributes" : [ "symmetric", "object", "external" ],
+    "id" : "144"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#processingLevel",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "100",
+    "label" : {
+      "IRI-based" : "processingLevel",
+      "en" : "Processing Level"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The processing level of the satellite image product, such as L1B, L2, or L3."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "145"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#basin",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "147",
+    "label" : {
+      "IRI-based" : "basin",
+      "en" : "Basin"
+    },
+    "domain" : "54",
+    "comment" : {
+      "en" : "The ocean basin where the storm occurred (e.g., ATL, EPAC)."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "146"
+  }, {
+    "range" : "28",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "149"
+  }, {
+    "range" : "28",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "150"
+  }, {
+    "range" : "82",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "151"
+  }, {
+    "range" : "82",
+    "domain" : "81",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "152"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasDatasetProduct",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "hasDatasetProduct",
+      "en" : "has dataset product"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a satellite image to the dataset product or collection from which it was derived."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "153"
+  }, {
+    "range" : "28",
+    "domain" : "92",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "154"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasSourceGranule",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "111",
+    "label" : {
+      "IRI-based" : "hasSourceGranule",
+      "en" : "has source granule"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a satellite image to its source granule, tile, or scene."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "155"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasTrackRecord",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "59",
+    "label" : {
+      "IRI-based" : "hasTrackRecord",
+      "en" : "has track record"
+    },
+    "domain" : "54",
+    "comment" : {
+      "en" : "Associates a hurricane event record with its individual 6-hourly position and intensity track records."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "156"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasSpectralBand",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "hasSpectralBand",
+      "en" : "has spectral band"
+    },
+    "domain" : "88",
+    "comment" : {
+      "en" : "Links a satellite image or sensor to a spectral band it represents, captures, or supports."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "157"
+  }, {
+    "range" : "28",
+    "domain" : "10",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "158"
+  }, {
+    "range" : "28",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "159"
+  }, {
+    "range" : "93",
+    "domain" : "111",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "160"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "120",
+    "label" : {
+      "IRI-based" : "hasSpatialReferenceSystem",
+      "en" : "has spatial reference system"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a satellite image to its coordinate reference system, projection, or spatial grid."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "161"
+  }, {
+    "range" : "58",
+    "domain" : "54",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "162"
+  }, {
+    "range" : "93",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "163"
+  }, {
+    "range" : "93",
+    "domain" : "92",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "164"
+  }, {
+    "range" : "18",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "165"
+  }, {
+    "range" : "16",
+    "domain" : "43",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "166"
+  }, {
+    "range" : "58",
+    "domain" : "59",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "167"
+  }, {
+    "range" : "18",
+    "domain" : "43",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "168"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "derivedFromSatelliteDataset",
+      "en" : "derived from satellite dataset"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Links a satellite image to the broader satellite dataset product used as its source."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "169"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sviOverallScore",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "134",
+    "label" : {
+      "IRI-based" : "sviOverallScore",
+      "en" : "SVI Overall Score"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "170"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#acquisitionDateTime",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "173",
+    "label" : {
+      "IRI-based" : "acquisitionDateTime",
+      "en" : "Acquisition DateTime"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The date and time when the satellite observation was acquired."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "172"
+  }, {
+    "range" : "25",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "174"
+  }, {
+    "range" : "87",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "175"
+  }, {
+    "range" : "16",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "176"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#torWidth",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "123",
+    "label" : {
+      "IRI-based" : "torWidth",
+      "en" : "Tornado Width (yards)"
+    },
+    "domain" : "39",
+    "comment" : {
+      "en" : "The maximum width of the tornado measured in yards."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "177"
+  }, {
+    "range" : "17",
+    "domain" : "43",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "179"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#tileId",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "133",
+    "label" : {
+      "IRI-based" : "tileId",
+      "en" : "Tile ID"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The spatial tile identifier associated with a gridded satellite image product."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "180"
+  }, {
+    "range" : "29",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "181"
+  }, {
+    "range" : "17",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "182"
+  }, {
+    "range" : "29",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "183"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#generatedFromNTLImage",
+    "inverse" : "143",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "65",
+    "label" : {
+      "IRI-based" : "generatedFromNTLImage",
+      "en" : "generated from NTL image"
+    },
+    "domain" : "92",
+    "comment" : {
+      "en" : "Associates a power outage severity map with the NTL image from which it was generated."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "186"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sviYear",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "132",
+    "label" : {
+      "IRI-based" : "sviYear",
+      "en" : "SVI Year"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "The year of the SVI data record."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "187"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#collectionVersion",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "185",
+    "label" : {
+      "IRI-based" : "collectionVersion",
+      "en" : "Collection Version"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "The collection or processing version of the source satellite dataset."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "188"
+  }, {
+    "range" : "29",
+    "domain" : "25",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "189"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#cancerMortalityRate",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "184",
+    "label" : {
+      "IRI-based" : "cancerMortalityRate",
+      "en" : "Cancer Mortality Rate"
+    },
+    "domain" : "10",
+    "comment" : {
+      "en" : "Age-adjusted cancer mortality rate per 100,000 population."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "190"
+  }, {
+    "range" : "29",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "191"
+  }, {
+    "range" : "29",
+    "domain" : "54",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "192"
+  }, {
+    "range" : "29",
+    "domain" : "10",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "193"
+  }, {
+    "range" : "5",
+    "domain" : "46",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "194"
+  }, {
+    "range" : "5",
+    "domain" : "171",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "195"
+  }, {
+    "range" : "29",
+    "domain" : "59",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "196"
+  }, {
+    "range" : "5",
+    "domain" : "65",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "197"
+  }, {
+    "range" : "5",
+    "domain" : "8",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "198"
+  }, {
+    "range" : "19",
+    "domain" : "43",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "199"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#sourceDownloadUrl",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "148",
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/FileURI",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "sourceDownloadUrl",
+      "en" : "Source Download URL"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "A URL where the source satellite image, granule, or product metadata can be accessed."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "200"
+  }, {
+    "iri" : "https://cwrusdle.bitbucket.io/mds/generatedBySatellite",
+    "baseIri" : "https://cwrusdle.bitbucket.io/mds",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "generatedBySatellite"
+    },
+    "domain" : "33",
+    "subproperty" : [ "63" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "64"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#eventNarrative",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "119",
+    "label" : {
+      "IRI-based" : "eventNarrative",
+      "en" : "Event Narrative"
+    },
+    "domain" : "25",
+    "comment" : {
+      "en" : "A descriptive narrative detailing the storm event's progression and impacts."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "201"
+  }, {
+    "iri" : "https://purl.archive.org/geooutageonto/#unemploymentRate",
+    "baseIri" : "https://purl.archive.org/geooutageonto/",
+    "range" : "178",
+    "label" : {
+      "IRI-based" : "unemploymentRate",
+      "en" : "Unemployment Rate"
+    },
+    "domain" : "13",
+    "comment" : {
+      "en" : "Percentage of civilian labor force that is unemployed."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "202"
+  }, {
+    "range" : "19",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "203"
+  }, {
+    "range" : "23",
+    "domain" : "22",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "204"
+  }, {
+    "range" : "7",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "205"
+  }, {
+    "range" : "88",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "206"
+  }, {
+    "range" : "88",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "207"
+  } ]
+}

@@ -1,0 +1,425 @@
+<div id="changelog">
+<h2 id="changes" class="list">Changes from last version</h2>
+<h3 id="changeClass" class="list">Classes</h3>
+<details><summary><u>Modified classes</u></summary>
+<ul><li><a href="#CustomerOutageRecord">https://purl.archive.org/geooutageonto/#CustomerOutageRecord</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A snapshot of the number of customers without power in one county (gro:representsCounty, gro:numberOfOutages) at one time (gro:recordDateTime), from a county-level outage dataset such as the 15-minute EAGLE-I readings (gro:isMemberOfDataset names which)."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en</li>
+</ul>
+</li>
+<li><a href="#HurricaneEventRecord">https://purl.archive.org/geooutageonto/#HurricaneEventRecord</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A summary record of one tropical cyclone (gro:describesEvent, a gro:TropicalCyclone identified by gro:hurricaneId): its start and end (gro:eventStartTime, gro:eventEndTime), its highest wind speed and lowest pressure (gro:maxSustainedWindSpeed, gro:minPressure), its peak category (gro:peakHurricaneCategory), and its track records (gro:hasTrackRecord). Taken from the HURDAT2 best track once the storm has been analyzed after the season (finalized), or compiled by the knowledge graph from NHC advisories while the storm is active or recently ended (gro:lifecycleStage). Each compilation is a new record that supersedes the previous one (gro:supersedes), and the HURDAT2 record supersedes the last compiled one. Records without gro:lifecycleStage come from HURDAT2 and are finalized."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#describesEvent</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A hurricane event from the NOAA HURDAT Database."@en</li>
+</ul>
+</li>
+<li><a href="#HurricaneObservationEntity">https://purl.archive.org/geooutageonto/#HurricaneObservationEntity</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A grouping class for tabular records that contain tropical cyclone metadata, observed or forecast, such as wind speed, pressure, status, basin, storm name, or storm identifier."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."@en</li>
+</ul>
+</li>
+<li><a href="#HurricaneTrackRecord">https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#describesEvent</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#recordDateTime</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A specific 6-hourly position and intensity record for a hurricane event."@en</li>
+</ul>
+</li>
+<li><a href="#OutageEventRecord">https://purl.archive.org/geooutageonto/#OutageEventRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#describesEvent</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#isMemberOfDataset</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A record of one power outage event in one county (gro:representsCounty): a continuous period, from gro:eventStartTime to gro:eventEndTime, during which a significant number of the county's customers or normally lit areas were without power. Derived by the GeoResilienceKG pipeline from finer-grained outage data: from EAGLE-I customer outage records as a run of readings at or above a customer threshold (with gro:peakCustomersOut), or from NTL outage maps as a run of nights with high outage severity (with gro:peakSeverity, gro:meanSeverity, and gro:derivedFromOutageMap). The record is a member of the derived dataset that names its source (gro:isMemberOfDataset), and gro:detectionMethod states the thresholds used. Linked to the weather events it coincides with (gro:associatedWeatherEvent) and to evidence about individual grid assets (gro:AssetImpact, via gro:forEvent). Describes a gro:PowerOutageEvent (gro:describesEvent). While an outage is under way, live sources yield successive versions of its record, each superseding the last (gro:supersedes), and gro:lifecycleStage says whether the outage is forecast, active, concluded, or finalized."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A record of one power outage event in one county (gro:representsCounty): a continuous period, from gro:eventStartTime to gro:eventEndTime, during which a significant number of the county's customers or normally lit areas were without power. Derived by the GeoResilienceKG pipeline from finer-grained outage data: from EAGLE-I customer outage records as a run of readings at or above a customer threshold (with gro:peakCustomersOut), or from NTL outage maps as a run of nights with high outage severity (with gro:peakSeverity, gro:meanSeverity, and gro:derivedFromOutageMap). The record is a member of the derived dataset that names its source (gro:isMemberOfDataset), and gro:detectionMethod states the thresholds used. Linked to the weather events it coincides with (gro:associatedWeatherEvent) and to evidence about individual grid assets (gro:AssetImpact, via gro:forEvent)."@en</li>
+</ul>
+</li>
+<li><a href="#StormEventRecord">https://purl.archive.org/geooutageonto/#StormEventRecord</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A storm event from the NOAA Storm Events Database: one occurrence of a weather hazard of one type (gro:stormEventType) in one county or forecast zone (gro:occurredInCounty), with its start and end (gro:eventStartTime, gro:eventEndTime), usually part of a larger storm episode (gro:partOfEpisode)."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A storm event from the NOAA Storm Events Database."@en</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Added classes</u></summary>
+<ul><li><a href="#http://purl.obolibrary.org/obo/BFO_0000015">http://purl.obolibrary.org/obo/BFO_0000015</a>
+</li>
+<li><a href="#http://www.w3.org/ns/prov#Entity">http://www.w3.org/ns/prov#Entity</a>
+</li>
+<li><a href="#EstimatedRestorationRecord">https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+</ul>
+</li>
+<li><a href="#EventLifecycleStage">https://purl.archive.org/geooutageonto/#EventLifecycleStage</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#ForecastRecord">https://purl.archive.org/geooutageonto/#ForecastRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#HurricaneAdvisoryRecord">https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#HurricaneObservationEntity</li>
+</ul>
+</li>
+<li><a href="#HurricaneForecastRecord">https://purl.archive.org/geooutageonto/#HurricaneForecastRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#HurricaneObservationEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+</ul>
+</li>
+<li><a href="#OutageForecastRecord">https://purl.archive.org/geooutageonto/#OutageForecastRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#PowerOutageEvent">https://purl.archive.org/geooutageonto/#PowerOutageEvent</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#ResilienceEvent</li>
+</ul>
+</li>
+<li><a href="#ResilienceEvent">https://purl.archive.org/geooutageonto/#ResilienceEvent</a>
+<ul>
+<li>Added: SubClass of http://purl.obolibrary.org/obo/BFO_0000015</li>
+</ul>
+</li>
+<li><a href="#RestorationEvent">https://purl.archive.org/geooutageonto/#RestorationEvent</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#ResilienceEvent</li>
+</ul>
+</li>
+<li><a href="#RestorationEventRecord">https://purl.archive.org/geooutageonto/#RestorationEventRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#RestorationStatus">https://purl.archive.org/geooutageonto/#RestorationStatus</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#TropicalCyclone">https://purl.archive.org/geooutageonto/#TropicalCyclone</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#WeatherEvent</li>
+</ul>
+</li>
+<li><a href="#TrustTier">https://purl.archive.org/geooutageonto/#TrustTier</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#WeatherEvent">https://purl.archive.org/geooutageonto/#WeatherEvent</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#ResilienceEvent</li>
+</ul>
+</li>
+</ul></details><h3 id="changeProp" class="list">Object Properties</h3>
+<details><summary><u>Modified object properties</u></summary>
+<ul><li><a href="#hasTrackRecord">https://purl.archive.org/geooutageonto/#hasTrackRecord</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Associates a hurricane event record with its individual 6-hourly position and intensity track records, or an advisory with the operational track record of the storm's position and intensity at the advisory time."@en</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord, https://purl.archive.org/geooutageonto/#HurricaneEventRecord)</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Associates a hurricane event record with its individual 6-hourly position and intensity track records."@en</li>
+<li>Deleted: domain https://purl.archive.org/geooutageonto/#HurricaneEventRecord</li>
+</ul>
+</li>
+<li><a href="#hurricaneCategory">https://purl.archive.org/geooutageonto/#hurricaneCategory</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The intensity category of a storm at the time of one track record or forecast point (tropical depression, tropical storm, or Saffir-Simpson Category 1-5), determined by its gro:maxSustainedWindSpeed. Present only when the record's gro:status is TD, TS, or HU and its wind speed is known; absent for every other record, including extratropical or subtropical systems with hurricane-force winds. Categories 1-5 require status HU, so a TD or TS record is at most a tropical storm even when HURDAT2 gives it hurricane-force winds (a few such inconsistent records exist)."@en</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#HurricaneForecastRecord, https://purl.archive.org/geooutageonto/#HurricaneTrackRecord)</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "The intensity category of a storm at the time of one track record (tropical depression, tropical storm, or Saffir-Simpson Category 1-5), determined by its gro:maxSustainedWindSpeed. Present only when the record's gro:status is TD, TS, or HU and its wind speed is known; absent for every other record, including extratropical or subtropical systems with hurricane-force winds. Categories 1-5 require status HU, so a TD or TS record is at most a tropical storm even when HURDAT2 gives it hurricane-force winds (a few such inconsistent records exist)."@en</li>
+<li>Deleted: domain https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</li>
+</ul>
+</li>
+<li><a href="#reportedByUtility">https://purl.archive.org/geooutageonto/#reportedByUtility</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links an EIA-861 service territory or reliability record to the electric utility that filed it (matched on Utility Number), or a utility outage report record to the utility whose outages it gives (matched on the utility's name), or an estimated restoration record to the utility whose estimate it is. Through gro:representsCounty on service territory records, this connects a utility's reliability to the counties it serves and to county-level outage records."@en</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord, https://purl.archive.org/geooutageonto/#ServiceTerritoryRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord, https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord)</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Links an EIA-861 service territory or reliability record to the electric utility that filed it (matched on Utility Number), or a utility outage report record to the utility whose outages it gives (matched on the utility's name). Through gro:representsCounty on service territory records, this connects a utility's reliability to the counties it serves and to county-level outage records."@en</li>
+<li>Deleted: domain Union of (https://purl.archive.org/geooutageonto/#ServiceTerritoryRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord, https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord)</li>
+</ul>
+</li>
+<li><a href="#sourceDownloadUrl">https://purl.archive.org/geooutageonto/#sourceDownloadUrl</a>
+<ul>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a raster artifact (satellite image, outage map, granule, or product), or a record such as a power outage report or an NHC advisory, to a URL where it or its source document can be accessed. Modeled as an object property so the value is dereferenceable IRI resource rather than a string literal."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Links a raster artifact (satellite image, outage map, granule, or product), or a power outage report, to a URL where it or its source document can be accessed. Modeled as an object property so the value is dereferenceable IRI resource rather than a string literal."@en</li>
+<li>Deleted: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#PowerOutageReport)</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Added object properties</u></summary>
+<ul><li><a href="#derivedFromRecord">https://purl.archive.org/geooutageonto/#derivedFromRecord</a>
+<ul>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+<li>Added: Range Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+</ul>
+</li>
+<li><a href="#describesEvent">https://purl.archive.org/geooutageonto/#describesEvent</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ResilienceEvent</li>
+<li>Added: SubProperty of https://www.commoncoreontologies.org/ont00001808</li>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+</ul>
+</li>
+<li><a href="#generatedByAgentStep">https://purl.archive.org/geooutageonto/#generatedByAgentStep</a>
+<ul>
+<li>Added: Range http://www.w3.org/ns/prov#Entity</li>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+</ul>
+</li>
+<li><a href="#hasForecastRecord">https://purl.archive.org/geooutageonto/#hasForecastRecord</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#HurricaneForecastRecord</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord</li>
+</ul>
+</li>
+<li><a href="#lifecycleStage">https://purl.archive.org/geooutageonto/#lifecycleStage</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord, https://purl.archive.org/geooutageonto/#HurricaneEventRecord, https://purl.archive.org/geooutageonto/#OutageEventRecord, https://purl.archive.org/geooutageonto/#RestorationEventRecord)</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#EventLifecycleStage</li>
+</ul>
+</li>
+<li><a href="#restorationOf">https://purl.archive.org/geooutageonto/#restorationOf</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#RestorationEvent</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#PowerOutageEvent</li>
+</ul>
+</li>
+<li><a href="#restorationStatus">https://purl.archive.org/geooutageonto/#restorationStatus</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord, https://purl.archive.org/geooutageonto/#RestorationEventRecord)</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#RestorationStatus</li>
+</ul>
+</li>
+<li><a href="#supersedes">https://purl.archive.org/geooutageonto/#supersedes</a>
+<ul>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+<li>Added: Range Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+</ul>
+</li>
+<li><a href="#trustTier">https://purl.archive.org/geooutageonto/#trustTier</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#TrustTier</li>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem, https://purl.archive.org/geooutageonto/#Dataset)</li>
+</ul>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00001808">https://www.commoncoreontologies.org/ont00001808</a>
+</li>
+</ul></details><h3 id="changeDataProp" class="list">Data Properties</h3>
+<details><summary><u>Modified data properties</u></summary>
+<ul><li><a href="#detectionMethod">https://purl.archive.org/geooutageonto/#detectionMethod</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#AssetImpact, https://purl.archive.org/geooutageonto/#OutageEventRecord, https://purl.archive.org/geooutageonto/#RestorationEventRecord)</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A short description of how a derived outage event, restoration event, or asset impact was computed: the source data and the thresholds, gap tolerances, buffers, or time windows applied (e.g., 'EAGLE-I readings with at least 1000 customers out; readings more than 3 hours apart start a new event'), so derived values can be interpreted and reproduced."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A short description of how a derived outage event or asset impact was computed: the source data and the thresholds, gap tolerances, buffers, or time windows applied (e.g., 'EAGLE-I readings with at least 1000 customers out; readings more than 3 hours apart start a new event'), so derived values can be interpreted and reproduced."@en</li>
+<li>Deleted: Domain Union of (https://purl.archive.org/geooutageonto/#AssetImpact, https://purl.archive.org/geooutageonto/#OutageEventRecord)</li>
+</ul>
+</li>
+<li><a href="#estimatedRestoration">https://purl.archive.org/geooutageonto/#estimatedRestoration</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#CountyOutageReportRecord, https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord)</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The restoration estimate a power outage report gives for a utility in a county (or for a county), verbatim: hours until service is restored (e.g., '24', '<24', '>72', '>5 days') or a status ('TBD', 'Restored', 'Assessing Damage', 'Not Significantly Impacted', 'Unsafe and/or Inaccessible', 'Rebuild'). Kept as text because the reports mix hour counts, ranges, and statuses, and use footnote marks (e.g., '24*'). An estimated restoration record parsed from the row keeps the same text next to the times and status parsed from it (gro:estimatedRestorationEarliest, gro:estimatedRestorationLatest, gro:restorationStatus)."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "The restoration estimate a power outage report gives for a utility in a county (or for a county), verbatim: hours until service is restored (e.g., '24', '<24', '>72', '>5 days') or a status ('TBD', 'Restored', 'Assessing Damage', 'Not Significantly Impacted', 'Unsafe and/or Inaccessible', 'Rebuild'). Kept as text because the reports mix hour counts, ranges, and statuses, and use footnote marks (e.g., '24*')."@en</li>
+<li>Deleted: Domain Union of (https://purl.archive.org/geooutageonto/#CountyOutageReportRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord)</li>
+</ul>
+</li>
+<li><a href="#eventEndTime">https://purl.archive.org/geooutageonto/#eventEndTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The end of the period a record describes, in UTC, such as when a storm event, tropical cyclone, or outage ended. Absent while the event is still under way; a later version of the record (gro:supersedes) adds it."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Event end date and time for tabular data."@en</li>
+</ul>
+</li>
+<li><a href="#eventStartTime">https://purl.archive.org/geooutageonto/#eventStartTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The start of the period a record describes, in UTC, such as when a storm event, tropical cyclone, or outage began. With gro:eventEndTime, the record's valid time (see gro:recordDateTime for records about a single time)."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Event start date and time for tabular data."@en</li>
+</ul>
+</li>
+<li><a href="#hurricaneId">https://purl.archive.org/geooutageonto/#hurricaneId</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord, https://purl.archive.org/geooutageonto/#HurricaneEventRecord, https://purl.archive.org/geooutageonto/#TropicalCyclone)</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The official NHC storm identifier, e.g. AL092021: a two-letter basin code (AL = Atlantic, EP = eastern Pacific, CP = central Pacific), the storm's sequence number within that season, and the four-digit year. NHC advisories (as the ATCF identifier) and HURDAT2 use the same identifier, so it joins a storm's live and finalized records and identifies the gro:TropicalCyclone they describe."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "The official NHC storm identifier, e.g. AL092021: a two-letter basin code (AL = Atlantic, EP = eastern Pacific, CP = central Pacific), the storm's sequence number within that season, and the four-digit year."@en</li>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#HurricaneEventRecord</li>
+</ul>
+</li>
+<li><a href="#numberOfOutages">https://purl.archive.org/geooutageonto/#numberOfOutages</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The number of customers without power in the county of a customer outage record at the record's time (gro:recordDateTime)."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en</li>
+</ul>
+</li>
+<li><a href="#peakCustomersOut">https://purl.archive.org/geooutageonto/#peakCustomersOut</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The largest number of customers without power in the county at any one time during the outage event: the maximum gro:numberOfOutages over the EAGLE-I customer outage records the event was derived from. Not a cumulative count of affected customers. On a restoration event record it is the same peak, from which the restoration percentages are measured."@en</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#OutageEventRecord, https://purl.archive.org/geooutageonto/#RestorationEventRecord)</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "The largest number of customers without power in the county at any one time during the outage event: the maximum gro:numberOfOutages over the EAGLE-I customer outage records the event was derived from. Not a cumulative count of affected customers."@en</li>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#OutageEventRecord</li>
+</ul>
+</li>
+<li><a href="#recordDateTime">https://purl.archive.org/geooutageonto/#recordDateTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The time a record's content refers to, in UTC, for a record about a single point in time: the time of a snapshot (e.g., an outage reading or a power outage report), of a track point, or the target time of a forecast. This is the record's valid time. When the source published the record and when the knowledge graph recorded it are gro:sourceIssuedAt and gro:recordedAt."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "Date and time for tabular data, if only one time point provided."@en</li>
+</ul>
+</li>
+<li><a href="#status">https://purl.archive.org/geooutageonto/#status</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "HURDAT2 system status at the time of a track record: TD = tropical depression, TS = tropical storm, HU = hurricane, EX = extratropical cyclone, SD = subtropical depression, SS = subtropical storm, LO = low that is none of the above, WV = tropical wave, DB = disturbance. This is the storm's type; its intensity class is given separately by gro:hurricaneCategory, which only TD, TS, and HU records can have, and Categories 1-5 only HU records. Operational track records and forecast records from NHC advisories use the same codes: a post-tropical point is EX (extratropical) or LO (remnant low)."@en</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#HurricaneForecastRecord, https://purl.archive.org/geooutageonto/#HurricaneTrackRecord)</li>
+</ul>
+<ul>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</li>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "HURDAT2 system status at the time of a track record: TD = tropical depression, TS = tropical storm, HU = hurricane, EX = extratropical cyclone, SD = subtropical depression, SS = subtropical storm, LO = low that is none of the above, WV = tropical wave, DB = disturbance. This is the storm's type; its intensity class is given separately by gro:hurricaneCategory, which only TD, TS, and HU records can have, and Categories 1-5 only HU records."@en</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Added data properties</u></summary>
+<ul><li><a href="#advisoryNumber">https://purl.archive.org/geooutageonto/#advisoryNumber</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#estimatedRestorationEarliest">https://purl.archive.org/geooutageonto/#estimatedRestorationEarliest</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#estimatedRestorationLatest">https://purl.archive.org/geooutageonto/#estimatedRestorationLatest</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#forecastLeadHours">https://purl.archive.org/geooutageonto/#forecastLeadHours</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#forecastMethod">https://purl.archive.org/geooutageonto/#forecastMethod</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#predictedCustomersOut">https://purl.archive.org/geooutageonto/#predictedCustomersOut</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageForecastRecord</li>
+</ul>
+</li>
+<li><a href="#predictedCustomersOutHigh">https://purl.archive.org/geooutageonto/#predictedCustomersOutHigh</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageForecastRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#predictedCustomersOutLow">https://purl.archive.org/geooutageonto/#predictedCustomersOutLow</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageForecastRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#predictionIntervalLevel">https://purl.archive.org/geooutageonto/#predictionIntervalLevel</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageForecastRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#recordedAt">https://purl.archive.org/geooutageonto/#recordedAt</a>
+<ul>
+<li>Added: Domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#restoration50PercentTime">https://purl.archive.org/geooutageonto/#restoration50PercentTime</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#RestorationEventRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#restoration90PercentTime">https://purl.archive.org/geooutageonto/#restoration90PercentTime</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#RestorationEventRecord</li>
+</ul>
+</li>
+<li><a href="#restoration95PercentTime">https://purl.archive.org/geooutageonto/#restoration95PercentTime</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#RestorationEventRecord</li>
+</ul>
+</li>
+<li><a href="#sourceIssuedAt">https://purl.archive.org/geooutageonto/#sourceIssuedAt</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+<li>Added: Domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+</ul>
+</li>
+<li><a href="#stormName">https://purl.archive.org/geooutageonto/#stormName</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#HurricaneObservationEntity</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#supersededAt">https://purl.archive.org/geooutageonto/#supersededAt</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+<li>Added: Domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+</ul>
+</li>
+<li><a href="#tierRank">https://purl.archive.org/geooutageonto/#tierRank</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TrustTier</li>
+</ul>
+</li>
+</ul></details></div>

@@ -1,0 +1,262 @@
+<h2 id="crossreference" class="list">Cross-reference for GeoOutageOnto classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by GeoOutageOnto.
+<div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#NTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">NTL Image</a></li>
+  <li><a href="#OutageMap" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageMap">Outage Map</a></li>
+  <li><a href="#OutageRecord" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">Outage Record</a></li>
+ </ul>
+ <div class="entity" id="NTLImage">
+  <h3>NTL Image<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#NTLImage</p>
+  <div class="comment">
+   <span class="markdown">A subclass of ma-ont:Image representing Nighttime Light images from Black Marble Dataset.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ma-ont#Image" target="_blank" title="http://www.w3.org/ns/ma-ont#Image">Image</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#fromSatellite" title="https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite">from satellite</a> <sup class="type-op" title="object property">op</sup>, <a href="#fromSensor" title="https://ucf-henat.github.io/GeoOutageOnto/#fromSensor">from sensor</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasOutageMap" title="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap">has outage map</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasNTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage">has NTL image</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="OutageMap">
+  <h3>Outage Map<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#OutageMap</p>
+  <div class="comment">
+   <span class="markdown">Power outage map of county generated using NTL Imagery and Multimodal Outage Detector.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/ns/ma-ont#Image" target="_blank" title="http://www.w3.org/ns/ma-ont#Image">Image</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasOutageMap" title="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap">has outage map</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="OutageRecord">
+  <h3>Outage Record<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord</p>
+  <div class="comment">
+   <span class="markdown">Numerical outage record for county at date and time from Eagle-I dataset.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#numberOfOutages" title="https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages">Number of Outages</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#recordDateTime" title="https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime">Outage Record DateTime</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasNTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage">has NTL image</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasOutageMap" title="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap">has outage map</a> <sup class="type-op" title="object property">op</sup>, <a href="#representsCounty" title="https://ucf-henat.github.io/GeoOutageOnto/#representsCounty">represents county</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#fromSatellite" title="https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite">from satellite</a></li>
+  <li><a href="#fromSensor" title="https://ucf-henat.github.io/GeoOutageOnto/#fromSensor">from sensor</a></li>
+  <li><a href="#hasNTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage">has NTL image</a></li>
+  <li><a href="#hasOutageMap" title="https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap">has outage map</a></li>
+  <li><a href="#representsCounty" title="https://ucf-henat.github.io/GeoOutageOnto/#representsCounty">represents county</a></li>
+ </ul>
+ <div class="entity" id="fromSatellite">
+  <h3>from satellite<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite</p>
+  <div class="comment">
+   <span class="markdown">Indicates which satellite captured the image.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#NTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">NTL Image</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A" target="_blank" title="https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A">satellite.2011 061 A</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="fromSensor">
+  <h3>from sensor<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#fromSensor</p>
+  <div class="comment">
+   <span class="markdown">Indicates which sensor (instrument) on the satellite captured the image.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#NTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">NTL Image</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b" target="_blank" title="https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b">sensor.1c58ddb9 2b4c 4fe0 9970 f5fdc7242f6b</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasNTLImage">
+  <h3>has NTL image<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage</p>
+  <div class="comment">
+   <span class="markdown">Associates numerical outage record with NTL image from same day as recorded outage record.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#OutageRecord" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">Outage Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#NTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">NTL Image</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasOutageMap">
+  <h3>has outage map<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap</p>
+  <div class="comment">
+   <span class="markdown">Associates numerical NTL image or outage record with power outage severity map generated from NTL image.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#NTLImage" title="https://ucf-henat.github.io/GeoOutageOnto/#NTLImage">NTL Image</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dd>
+     <a href="#OutageRecord" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">Outage Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#OutageMap" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageMap">Outage Map</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="representsCounty">
+  <h3>represents county<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#representsCounty</p>
+  <div class="comment">
+   <span class="markdown">Links an NTL image, outage map, or outage record to U.S. county (instance of dbo:AdministrativeRegion) that it depicts.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/ns/ma-ont#Image" target="_blank" title="http://www.w3.org/ns/ma-ont#Image">Image</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dd>
+     <a href="#OutageRecord" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">Outage Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="https://dbpedia.org/ontology/AdministrativeRegion" target="_blank" title="https://dbpedia.org/ontology/AdministrativeRegion">Administrative Region</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+ <ul class="hlist">
+  <li><a href="#numberOfOutages" title="https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages">Number of Outages</a></li>
+  <li><a href="#recordDateTime" title="https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime">Outage Record DateTime</a></li>
+ </ul>
+ <div class="entity" id="numberOfOutages">
+  <h3>Number of Outages<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages</p>
+  <div class="comment">
+   <span class="markdown">Numerical outage record for county at date and time from Eagle-I dataset.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#OutageRecord" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">Outage Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="recordDateTime">
+  <h3>Outage Record DateTime<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime</p>
+  <div class="comment">
+   <span class="markdown">Date and time for numerical outage record for county from Eagle-I dataset.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#OutageRecord" title="https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord">Outage Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+</div>
+</div>

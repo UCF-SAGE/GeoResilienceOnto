@@ -1,0 +1,283 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "https://www.eoknowledgehub.cn/eo/resource", "http://www.w3.org/ns/ma-ont", "http://www.w3.org/2000/01/rdf-schema", "https://dbpedia.org/ontology", "http://www.w3.org/2001/XMLSchema", "https://ucf-henat.github.io/GeoOutageOnto/" ],
+    "iri" : "No IRI set"
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageMap",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "OutageMap",
+      "en" : "Outage Map"
+    },
+    "comment" : {
+      "en" : "Power outage map of county generated using NTL Imagery and Multimodal Outage Detector."
+    },
+    "attributes" : [ "external" ],
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://www.eoknowledgehub.cn/eo/resource/sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b",
+    "baseIri" : "https://www.eoknowledgehub.cn/eo/resource",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "sensor.1c58ddb9-2b4c-4fe0-9970-f5fdc7242f6b"
+    },
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "instances" : 0,
+    "union" : [ "1", "3" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "8"
+  }, {
+    "iri" : "https://dbpedia.org/ontology/AdministrativeRegion",
+    "baseIri" : "https://dbpedia.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AdministrativeRegion"
+    },
+    "attributes" : [ "external" ],
+    "id" : "9"
+  }, {
+    "instances" : 0,
+    "union" : [ "4", "3" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "6"
+  }, {
+    "iri" : "http://www.w3.org/ns/ma-ont#Image",
+    "baseIri" : "http://www.w3.org/ns/ma-ont",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Image"
+    },
+    "subClasses" : [ "0", "4" ],
+    "attributes" : [ "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "https://www.eoknowledgehub.cn/eo/resource/satellite.2011-061A",
+    "baseIri" : "https://www.eoknowledgehub.cn/eo/resource",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "satellite.2011-061A"
+    },
+    "attributes" : [ "external" ],
+    "id" : "15"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "13",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "18",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#NTLImage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NTLImage",
+      "en" : "NTL Image"
+    },
+    "comment" : {
+      "en" : "A subclass of ma-ont:Image representing Nighttime Light images from Black Marble Dataset."
+    },
+    "attributes" : [ "external" ],
+    "id" : "4",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#OutageRecord",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "OutageRecord",
+      "en" : "Outage Record"
+    },
+    "comment" : {
+      "en" : "Numerical outage record for county at date and time from Eagle-I dataset."
+    },
+    "attributes" : [ "external" ],
+    "id" : "3"
+  } ],
+  "property" : [ {
+    "id" : "2",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "5",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "10",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "12",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "14",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "16",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "17",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "19",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasNTLImage",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "hasNTLImage",
+      "en" : "has NTL image"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "Associates numerical outage record with NTL image from same day as recorded outage record."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "2"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#hasOutageMap",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "0",
+    "label" : {
+      "IRI-based" : "hasOutageMap",
+      "en" : "has outage map"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Associates numerical NTL image or outage record with power outage severity map generated from NTL image."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "5"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "10"
+  }, {
+    "range" : "1",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "11"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#numberOfOutages",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "13",
+    "label" : {
+      "IRI-based" : "numberOfOutages",
+      "en" : "Number of Outages"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "Numerical outage record for county at date and time from Eagle-I dataset."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "12"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#representsCounty",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "representsCounty",
+      "en" : "represents county"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Links an NTL image, outage map, or outage record to U.S. county (instance of dbo:AdministrativeRegion) that it depicts."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "14"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#fromSensor",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "fromSensor",
+      "en" : "from sensor"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Indicates which sensor (instrument) on the satellite captured the image."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "16"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#fromSatellite",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "fromSatellite",
+      "en" : "from satellite"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Indicates which satellite captured the image."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "17"
+  }, {
+    "iri" : "https://ucf-henat.github.io/GeoOutageOnto/#recordDateTime",
+    "baseIri" : "https://ucf-henat.github.io/GeoOutageOnto/",
+    "range" : "18",
+    "label" : {
+      "IRI-based" : "recordDateTime",
+      "en" : "Outage Record DateTime"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "Date and time for numerical outage record for county from Eagle-I dataset."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "19"
+  } ]
+}

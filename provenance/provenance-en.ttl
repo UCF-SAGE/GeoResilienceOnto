@@ -2,8 +2,8 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
-<1.1.0> a prov:Entity;
-	 dc:title "GeoOutageOnto";
+<https://ontology.geo-resilience.com/1.2/> a prov:Entity;
+	 dc:title "GeoResilienceOnto";
 	 prov:wasAttributedTo <mailto:ethan.frakes@ucf.edu>;
 	 dc:creator <mailto:ethan.frakes@ucf.edu>;
 	 prov:wasAttributedTo <mailto:amy.kvien@ucf.edu>;
@@ -27,5 +27,6 @@
 	 prov:wasAttributedTo <mailto:mengjie.li@ucf.edu>;
 	 dc:creator <mailto:mengjie.li@ucf.edu>;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
-	 prov:specializationOf <https://ucf-sage.github.io/GeoOutageOnto/#>;
+	 prov:specializationOf <https://ontology.geo-resilience.com/>;
+	 prov:wasRevisionOf <https://ontology.geo-resilience.com/1.1/>;
 .

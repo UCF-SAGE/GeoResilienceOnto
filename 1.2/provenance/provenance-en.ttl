@@ -1,0 +1,32 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<https://ontology.geo-resilience.com/1.2/> a prov:Entity;
+	 dc:title "GeoResilienceOnto";
+	 prov:wasAttributedTo <mailto:ethan.frakes@ucf.edu>;
+	 dc:creator <mailto:ethan.frakes@ucf.edu>;
+	 prov:wasAttributedTo <mailto:amy.kvien@ucf.edu>;
+	 dc:creator <mailto:amy.kvien@ucf.edu>;
+	 prov:wasAttributedTo <mailto:rxk857@case.edu>;
+	 dc:creator <mailto:rxk857@case.edu>;
+	 prov:wasAttributedTo <mailto:mxm1684@case.edu>;
+	 dc:creator <mailto:mxm1684@case.edu>;
+	 prov:wasAttributedTo <mailto:vxt101@case.edu>;
+	 dc:creator <mailto:vxt101@case.edu>;
+	 prov:wasAttributedTo <mailto:vsm21@case.edu>;
+	 dc:creator <mailto:vsm21@case.edu>;
+	 prov:wasAttributedTo <mailto:kristopher.davis@ucf.edu>;
+	 dc:creator <mailto:kristopher.davis@ucf.edu>;
+	 prov:wasAttributedTo <mailto:eib14@case.edu>;
+	 dc:creator <mailto:eib14@case.edu>;
+	 prov:wasAttributedTo <mailto:roger.french@case.edu>;
+	 dc:creator <mailto:roger.french@case.edu>;
+	 prov:wasAttributedTo <mailto:yinghui.wu2@case.edu>;
+	 dc:creator <mailto:yinghui.wu2@case.edu>;
+	 prov:wasAttributedTo <mailto:mengjie.li@ucf.edu>;
+	 dc:creator <mailto:mengjie.li@ucf.edu>;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://ontology.geo-resilience.com/>;
+	 prov:wasRevisionOf <https://ontology.geo-resilience.com/1.1/>;
+.

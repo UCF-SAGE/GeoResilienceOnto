@@ -1,0 +1,2505 @@
+<div id="changelog">
+<h2 id="changes" class="list">Changes from last version</h2>
+<h3 id="changeClass" class="list">Classes</h3>
+<details><summary><u>Modified classes</u></summary>
+<ul><li><a href="#AquaImage">https://purl.archive.org/geooutageonto/#AquaImage</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Climatology</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A satellite image (gro:SatelliteImage) from the NASA Aqua satellite."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A subclass of mds:Image representing NASA Aqua satellite images."@en</li>
+</ul>
+</li>
+<li><a href="#County">https://purl.archive.org/geooutageonto/#County</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en</li>
+<li>Added: rdfs:seeAlso http://www.opengis.net/ont/geosparql#Feature</li>
+<li>Added: rdfs:label "U.S. County"@en</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#AdministrativeArea</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Geospatial</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A U.S. county with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en</li>
+<li>Deleted: SubClass of https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity</li>
+<li>Deleted: SubClass of http://www.opengis.net/ont/geosparql#Feature</li>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/GeospatialFeature</li>
+<li>Deleted: SubClass of http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing</li>
+<li>Deleted: rdfs:label "County"@en</li>
+</ul>
+</li>
+<li><a href="#CountyScopedEntity">https://purl.archive.org/geooutageonto/#CountyScopedEntity</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000958</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "An entity associated with or representing a county."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Geospatial</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "An entity associated with or representing a county."@en</li>
+</ul>
+</li>
+<li><a href="#CustomerOutageRecord">https://purl.archive.org/geooutageonto/#CustomerOutageRecord</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Outage</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en</li>
+</ul>
+</li>
+<li><a href="#GOESImage">https://purl.archive.org/geooutageonto/#GOESImage</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A satellite image (gro:SatelliteImage) from a NOAA GOES geostationary satellite."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A subclass of mds:Image representing NOAA GOES satellite images."@en</li>
+</ul>
+</li>
+<li><a href="#HurricaneEventRecord">https://purl.archive.org/geooutageonto/#HurricaneEventRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#WeatherEventRecord</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A hurricane event from the NOAA HURDAT Database."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A hurricane event from the NOAA HURDAT Database."@en</li>
+</ul>
+</li>
+<li><a href="#HurricaneObservationEntity">https://purl.archive.org/geooutageonto/#HurricaneObservationEntity</a>
+<ul>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000958</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A grouping class for tabular records that contain hurricane observation metadata, such as wind speed, pressure, status, basin, or storm identifier."@en</li>
+</ul>
+</li>
+<li><a href="#HurricaneTrackRecord">https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A specific 6-hourly position and intensity record for a hurricane event."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A specific 6-hourly position and intensity record for a hurricane event."@en</li>
+</ul>
+</li>
+<li><a href="#NTLImage">https://purl.archive.org/geooutageonto/#NTLImage</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Outage</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A satellite image (gro:SatelliteImage) representing a Nighttime Light (NTL) image from the NASA Black Marble dataset, cropped to a single county."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A subclass of mds:Image representing Nighttime Light images from Black Marble Dataset."@en</li>
+</ul>
+</li>
+<li><a href="#OutageMap">https://purl.archive.org/geooutageonto/#OutageMap</a>
+<ul>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A geospatial raster map representing power outage severity, generated from NTL Imagery."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Outage</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A geospatial raster map representing power outage severity, generated from NTL Imagery."@en</li>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/GeospatialRaster</li>
+</ul>
+</li>
+<li><a href="#SVIRecord">https://purl.archive.org/geooutageonto/#SVIRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#PublicHealth</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A record from the CDC Social Vulnerability Index dataset for a specific county and year."@en</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Social</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A record from the CDC Social Vulnerability Index dataset for a specific county and year."@en</li>
+</ul>
+</li>
+<li><a href="#Satellite">https://purl.archive.org/geooutageonto/#Satellite</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A satellite in orbit used for collecting geospatial data."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Instrument</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#exactMatch> https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Satellite</li>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Satellite</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+</ul>
+<ul>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/Satellite</li>
+<li>Deleted: rdfs:comment "A satellite in orbit used for collecting geospatial data."@en</li>
+</ul>
+</li>
+<li><a href="#SatelliteGranule">https://purl.archive.org/geooutageonto/#SatelliteGranule</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Instrument</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A source satellite granule, tile, or scene from which an image was produced."@en</li>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A source satellite granule, tile, or scene from which an image was produced."@en</li>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/GeospatialRaster</li>
+</ul>
+</li>
+<li><a href="#SatelliteImage">https://purl.archive.org/geooutageonto/#SatelliteImage</a>
+<ul>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A satellite image used in the GeoOutageKG. Not all satellite images are county-scoped: full-disk or swath scenes (e.g., GOES, Aqua, Terra) cover far more than a single county. County scoping is asserted only on the cropped, per-county products (see gro:NTLImage and gro:OutageMap)."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Instrument</li>
+</ul>
+<ul>
+<li>Deleted: SubClass of https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity</li>
+<li>Deleted: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/GeospatialRaster</li>
+<li>Deleted: rdfs:comment "A satellite image used in the GeoOutageKG."@en</li>
+</ul>
+</li>
+<li><a href="#Sensor">https://purl.archive.org/geooutageonto/#Sensor</a>
+<ul>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Sensor</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Instrument</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#exactMatch> https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Sensor</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A sensor aboard a satellite used for collecting geospatial data."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A sensor aboard a satellite used for collecting geospatial data."@en</li>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/Sensor</li>
+<li>Deleted: SubClass of https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity</li>
+</ul>
+</li>
+<li><a href="#State">https://purl.archive.org/geooutageonto/#State</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#AdministrativeArea</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Geospatial</li>
+<li>Added: rdfs:seeAlso http://www.opengis.net/ont/geosparql#Feature</li>
+</ul>
+<ul>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/GeospatialFeature</li>
+<li>Deleted: rdfs:comment "A U.S. state, territory, or the District of Columbia with geospatial coordinate metadata and links to external resources such as DBpedia and Wikidata."@en</li>
+<li>Deleted: SubClass of http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing</li>
+<li>Deleted: SubClass of http://www.opengis.net/ont/geosparql#Feature</li>
+<li>Deleted: SubClass of https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity</li>
+</ul>
+</li>
+<li><a href="#StormEpisodeRecord">https://purl.archive.org/geooutageonto/#StormEpisodeRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A larger overarching weather episode that may contain multiple individual storm events."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A larger overarching weather episode that may contain multiple individual storm events."@en</li>
+</ul>
+</li>
+<li><a href="#StormEventRecord">https://purl.archive.org/geooutageonto/#StormEventRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A storm event from the NOAA Storm Events Database."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#WeatherEventRecord</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A storm event that from the NOAA Storm Events Database."@en</li>
+</ul>
+</li>
+<li><a href="#TabularData">https://purl.archive.org/geooutageonto/#TabularData</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A single record (row) of tabular data, such as one customer outage record or one storm event record, that is a member of a broader tabular dataset."@en</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#DataItem</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Informatics</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A tabular dataset, such as numerical outage records or storm event records."@en</li>
+<li>Deleted: SubClass of https://cwrusdle.bitbucket.io/mds/Dataset</li>
+</ul>
+</li>
+<li><a href="#TerraImage">https://purl.archive.org/geooutageonto/#TerraImage</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Climatology</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A satellite image (gro:SatelliteImage) from the NASA Terra satellite."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A subclass of mds:Image representing NASA Terra satellite images."@en</li>
+</ul>
+</li>
+<li><a href="#TornadoEventRecord">https://purl.archive.org/geooutageonto/#TornadoEventRecord</a>
+<ul>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Environmental</li>
+<li>Added: <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inSubDomain> https://purl.archive.org/geooutageonto/#Meteorology</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A specific type of storm event representing a tornado, containing specific track and intensity metadata."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A specific type of storm event representing a tornado, containing specific track and intensity metadata."@en</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Added classes</u></summary>
+<ul><li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Band">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Band</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Dataset">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Dataset</a>
+<ul>
+<li>Added: DisjointClasses DisjointClasses(&lt;https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Dataset&gt; &lt;https://purl.archive.org/geooutageonto/#DataItem&gt;)</li>
+</ul>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#OrbitType">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#OrbitType</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Satellite">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Satellite</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Sensor">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Sensor</a>
+</li>
+<li><a href="#AdministrativeArea">https://purl.archive.org/geooutageonto/#AdministrativeArea</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000472</li>
+</ul>
+</li>
+<li><a href="#AdministrativeAreaGeometry">https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#AssetImpact">https://purl.archive.org/geooutageonto/#AssetImpact</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#BalancingAuthority">https://purl.archive.org/geooutageonto/#BalancingAuthority</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00001180</li>
+</ul>
+</li>
+<li><a href="#BalancingAuthorityHourlyRecord">https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GridMonitorRecord</li>
+</ul>
+</li>
+<li><a href="#BalancingAuthoritySubregion">https://purl.archive.org/geooutageonto/#BalancingAuthoritySubregion</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000472</li>
+</ul>
+</li>
+<li><a href="#Band">https://purl.archive.org/geooutageonto/#Band</a>
+<ul>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Band</li>
+</ul>
+</li>
+<li><a href="#ClimateClassCoverage">https://purl.archive.org/geooutageonto/#ClimateClassCoverage</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#Climatology">https://purl.archive.org/geooutageonto/#Climatology</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#Environmental</li>
+</ul>
+</li>
+<li><a href="#CountyGeometry">https://purl.archive.org/geooutageonto/#CountyGeometry</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry</li>
+</ul>
+</li>
+<li><a href="#CountyOutageReportRecord">https://purl.archive.org/geooutageonto/#CountyOutageReportRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#DataItem">https://purl.archive.org/geooutageonto/#DataItem</a>
+<ul>
+<li>Added: DisjointClasses DisjointClasses(&lt;https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Dataset&gt; &lt;https://purl.archive.org/geooutageonto/#DataItem&gt;)</li>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000958</li>
+</ul>
+</li>
+<li><a href="#Dataset">https://purl.archive.org/geooutageonto/#Dataset</a>
+<ul>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Dataset</li>
+</ul>
+</li>
+<li><a href="#ElectricUtility">https://purl.archive.org/geooutageonto/#ElectricUtility</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00001180</li>
+</ul>
+</li>
+<li><a href="#EnergyInfrastructure">https://purl.archive.org/geooutageonto/#EnergyInfrastructure</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#KnowledgeDomain</li>
+</ul>
+</li>
+<li><a href="#EnergyStorageRecord">https://purl.archive.org/geooutageonto/#EnergyStorageRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#Environmental">https://purl.archive.org/geooutageonto/#Environmental</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#KnowledgeDomain</li>
+</ul>
+</li>
+<li><a href="#EnvironmentalExposureRecord">https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#GenerationAndStorage">https://purl.archive.org/geooutageonto/#GenerationAndStorage</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+</ul>
+</li>
+<li><a href="#GenerationByEnergySourceRecord">https://purl.archive.org/geooutageonto/#GenerationByEnergySourceRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GridMonitorRecord</li>
+</ul>
+</li>
+<li><a href="#GeneratorInventoryRecord">https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#Geospatial">https://purl.archive.org/geooutageonto/#Geospatial</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#KnowledgeDomain</li>
+</ul>
+</li>
+<li><a href="#GridMonitorRecord">https://purl.archive.org/geooutageonto/#GridMonitorRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#GridOperations">https://purl.archive.org/geooutageonto/#GridOperations</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+</ul>
+</li>
+<li><a href="#GridRegion">https://purl.archive.org/geooutageonto/#GridRegion</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000472</li>
+</ul>
+</li>
+<li><a href="#GridReliability">https://purl.archive.org/geooutageonto/#GridReliability</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+</ul>
+</li>
+<li><a href="#Informatics">https://purl.archive.org/geooutageonto/#Informatics</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#KnowledgeDomain</li>
+</ul>
+</li>
+<li><a href="#Instrument">https://purl.archive.org/geooutageonto/#Instrument</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#KnowledgeDomain</li>
+</ul>
+</li>
+<li><a href="#InterchangeRecord">https://purl.archive.org/geooutageonto/#InterchangeRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GridMonitorRecord</li>
+</ul>
+</li>
+<li><a href="#KnowledgeDomain">https://purl.archive.org/geooutageonto/#KnowledgeDomain</a>
+</li>
+<li><a href="#KoppenClimateClass">https://purl.archive.org/geooutageonto/#KoppenClimateClass</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#KoppenClimateMap">https://purl.archive.org/geooutageonto/#KoppenClimateMap</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+</ul>
+</li>
+<li><a href="#MesocycloneSignatureRecord">https://purl.archive.org/geooutageonto/#MesocycloneSignatureRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#RadarSignatureRecord</li>
+</ul>
+</li>
+<li><a href="#Meteorology">https://purl.archive.org/geooutageonto/#Meteorology</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#Environmental</li>
+</ul>
+</li>
+<li><a href="#MultifuelGeneratorRecord">https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#OrbitType">https://purl.archive.org/geooutageonto/#OrbitType</a>
+<ul>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#OrbitType</li>
+</ul>
+</li>
+<li><a href="#Outage">https://purl.archive.org/geooutageonto/#Outage</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+</ul>
+</li>
+<li><a href="#OutageEventRecord">https://purl.archive.org/geooutageonto/#OutageEventRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#PowerOutageReport">https://purl.archive.org/geooutageonto/#PowerOutageReport</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#StateScopedEntity</li>
+</ul>
+</li>
+<li><a href="#PowerPlantRecord">https://purl.archive.org/geooutageonto/#PowerPlantRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#PublicHealth">https://purl.archive.org/geooutageonto/#PublicHealth</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#Social</li>
+</ul>
+</li>
+<li><a href="#RadarSignatureRecord">https://purl.archive.org/geooutageonto/#RadarSignatureRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#SaffirSimpsonCategory">https://purl.archive.org/geooutageonto/#SaffirSimpsonCategory</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#ServiceTerritoryRecord">https://purl.archive.org/geooutageonto/#ServiceTerritoryRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#Social">https://purl.archive.org/geooutageonto/#Social</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#KnowledgeDomain</li>
+</ul>
+</li>
+<li><a href="#SolarGeneratorRecord">https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#StateGeometry">https://purl.archive.org/geooutageonto/#StateGeometry</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry</li>
+</ul>
+</li>
+<li><a href="#StateScopedEntity">https://purl.archive.org/geooutageonto/#StateScopedEntity</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000958</li>
+</ul>
+</li>
+<li><a href="#StormEventLocationRecord">https://purl.archive.org/geooutageonto/#StormEventLocationRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#StormFatalityRecord">https://purl.archive.org/geooutageonto/#StormFatalityRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#SubregionDemandRecord">https://purl.archive.org/geooutageonto/#SubregionDemandRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GridMonitorRecord</li>
+</ul>
+</li>
+<li><a href="#SubstationRecord">https://purl.archive.org/geooutageonto/#SubstationRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#TopographicMap">https://purl.archive.org/geooutageonto/#TopographicMap</a>
+<ul>
+<li>Added: SubClass of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+</ul>
+</li>
+<li><a href="#Topography">https://purl.archive.org/geooutageonto/#Topography</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#Geospatial</li>
+</ul>
+</li>
+<li><a href="#TornadoSignatureRecord">https://purl.archive.org/geooutageonto/#TornadoSignatureRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#RadarSignatureRecord</li>
+</ul>
+</li>
+<li><a href="#TransmissionAndDistribution">https://purl.archive.org/geooutageonto/#TransmissionAndDistribution</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#EnergyInfrastructure</li>
+</ul>
+</li>
+<li><a href="#TransmissionLineGeometry">https://purl.archive.org/geooutageonto/#TransmissionLineGeometry</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#TransmissionLineRecord">https://purl.archive.org/geooutageonto/#TransmissionLineRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#UtilityOutageReportRecord">https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#CountyScopedEntity</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#UtilityReliabilityRecord">https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#StateScopedEntity</li>
+</ul>
+</li>
+<li><a href="#WeatherEventRecord">https://purl.archive.org/geooutageonto/#WeatherEventRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#WindGeneratorRecord">https://purl.archive.org/geooutageonto/#WindGeneratorRecord</a>
+<ul>
+<li>Added: SubClass of https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00000472">https://www.commoncoreontologies.org/ont00000472</a>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00000686">https://www.commoncoreontologies.org/ont00000686</a>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00000853">https://www.commoncoreontologies.org/ont00000853</a>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00000958">https://www.commoncoreontologies.org/ont00000958</a>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00001180">https://www.commoncoreontologies.org/ont00001180</a>
+</li>
+</ul></details><details><summary><u>Deleted classes</u></summary>
+<ul><li><a href="#http://www.opengis.net/ont/geosparql#Feature">http://www.opengis.net/ont/geosparql#Feature</a>
+</li>
+<li><a href="#http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing">http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/Band">https://cwrusdle.bitbucket.io/mds/Band</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/Dataset">https://cwrusdle.bitbucket.io/mds/Dataset</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/GeospatialFeature">https://cwrusdle.bitbucket.io/mds/GeospatialFeature</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/GeospatialRaster">https://cwrusdle.bitbucket.io/mds/GeospatialRaster</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/Satellite">https://cwrusdle.bitbucket.io/mds/Satellite</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/Sensor">https://cwrusdle.bitbucket.io/mds/Sensor</a>
+</li>
+<li><a href="#AdministrativeAreaScopedEntity">https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity</a>
+</li>
+<li><a href="#SatelliteDatasetProduct">https://purl.archive.org/geooutageonto/#SatelliteDatasetProduct</a>
+</li>
+<li><a href="#SatelliteOrbit">https://purl.archive.org/geooutageonto/#SatelliteOrbit</a>
+</li>
+<li><a href="#SpatialReferenceSystem">https://purl.archive.org/geooutageonto/#SpatialReferenceSystem</a>
+</li>
+<li><a href="#SpectralBand">https://purl.archive.org/geooutageonto/#SpectralBand</a>
+</li>
+<li><a href="#SpectralBandScopedEntity">https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity</a>
+</li>
+<li><a href="#WONDERRecord">https://purl.archive.org/geooutageonto/#WONDERRecord</a>
+</li>
+</ul></details><h3 id="changeProp" class="list">Object Properties</h3>
+<details><summary><u>Modified object properties</u></summary>
+<ul><li><a href="#containsSensor">https://purl.archive.org/geooutageonto/#containsSensor</a>
+<ul>
+<li>Added: SubProperty of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsSensor</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a satellite directly to a sensor instrument that is equipped on board."@en</li>
+</ul>
+<ul>
+<li>Deleted: SubProperty of https://cwrusdle.bitbucket.io/mds/containsSensor</li>
+<li>Deleted: rdfs:comment "Links a satellite directly to a sensor instrument that is equipped on board."@en</li>
+</ul>
+</li>
+<li><a href="#generatedFromNTLImage">https://purl.archive.org/geooutageonto/#generatedFromNTLImage</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Associates a power outage severity map with the NTL image from which it was generated."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Associates a power outage severity map with the NTL image from which it was generated."@en</li>
+</ul>
+</li>
+<li><a href="#hasOutageMap">https://purl.archive.org/geooutageonto/#hasOutageMap</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Associates an NTL image with a power outage severity map generated from that image."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Associates an NTL image with a power outage severity map generated from that image."@en</li>
+</ul>
+</li>
+<li><a href="#hasSourceGranule">https://purl.archive.org/geooutageonto/#hasSourceGranule</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a satellite image to its source granule, tile, or scene."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a satellite image to its source granule, tile, or scene."@en</li>
+</ul>
+</li>
+<li><a href="#hasSpectralBand">https://purl.archive.org/geooutageonto/#hasSpectralBand</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a satellite image to the spectral band(s) it represents or was rendered from, such as one of the 16 GOES ABI bands."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#inDomain> https://purl.archive.org/geooutageonto/#Instrument</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#Band</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a satellite image or sensor to a spectral band it represents, captures, or supports."@en</li>
+<li>Deleted: Range https://purl.archive.org/geooutageonto/#SpectralBand</li>
+<li>Deleted: domain https://purl.archive.org/geooutageonto/#SpectralBandScopedEntity</li>
+</ul>
+</li>
+<li><a href="#hasTrackRecord">https://purl.archive.org/geooutageonto/#hasTrackRecord</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Associates a hurricane event record with its individual 6-hourly position and intensity track records."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Associates a hurricane event record with its individual 6-hourly position and intensity track records."@en</li>
+</ul>
+</li>
+<li><a href="#locatedInState">https://purl.archive.org/geooutageonto/#locatedInState</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a U.S. county or equivalent county-level area to its state, territory, or District of Columbia instance."@en</li>
+</ul>
+</li>
+<li><a href="#neighboringCounties">https://purl.archive.org/geooutageonto/#neighboringCounties</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a county to the counties that share a border with it."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a county to the counties that share a border with it."@en</li>
+</ul>
+</li>
+<li><a href="#neighboringStates">https://purl.archive.org/geooutageonto/#neighboringStates</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a U.S. state, territory, or the District of Columbia to other state-level areas that share a border with it."@en</li>
+</ul>
+</li>
+<li><a href="#occurredInCounty">https://purl.archive.org/geooutageonto/#occurredInCounty</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a storm event to the county (via CZ_FIPS) where it took place."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a storm event to the county (via CZ_FIPS) where it took place."@en</li>
+</ul>
+</li>
+<li><a href="#occurredInState">https://purl.archive.org/geooutageonto/#occurredInState</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links a storm event to the state, territory, or District of Columbia (via STATE_FIPS) where it took place."@en</li>
+</ul>
+</li>
+<li><a href="#partOfEpisode">https://purl.archive.org/geooutageonto/#partOfEpisode</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#StormEventLocationRecord, https://purl.archive.org/geooutageonto/#StormEventRecord)</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links an individual storm event record, or a storm event location point, to its broader storm episode record."@en</li>
+</ul>
+<ul>
+<li>Deleted: domain https://purl.archive.org/geooutageonto/#StormEventRecord</li>
+<li>Deleted: rdfs:comment "Links an individual storm event record to its broader storm episode record."@en</li>
+</ul>
+</li>
+<li><a href="#representsCounty">https://purl.archive.org/geooutageonto/#representsCounty</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Links a county-scoped entity (e.g., an NTL image, outage map, topographic map, Köppen-Geiger climate map, outage record, service territory record, or generator record) to the U.S. county that it depicts or is located in. A transmission line record has one assertion for each county its route crosses."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Links an NTL image, outage map, or outage record to U.S. county that it depicts."@en</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Added object properties</u></summary>
+<ul><li><a href="#http://purl.obolibrary.org/obo/BFO_0000115">http://purl.obolibrary.org/obo/BFO_0000115</a>
+<ul>
+<li>Added: InverseObjectProperties InverseObjectProperties(&lt;https://purl.archive.org/geooutageonto/#isMemberOfDataset&gt; &lt;http://purl.obolibrary.org/obo/BFO_0000115&gt;)</li>
+</ul>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsBand">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsBand</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsSensor">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsSensor</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#generatedBySatellite">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#generatedBySatellite</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#generatedBySensor">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#generatedBySensor</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#hasOrbitalType">https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#hasOrbitalType</a>
+</li>
+<li><a href="#associatedWeatherEvent">https://purl.archive.org/geooutageonto/#associatedWeatherEvent</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#OutageEventRecord, https://purl.archive.org/geooutageonto/#PowerOutageReport)</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#WeatherEventRecord</li>
+</ul>
+</li>
+<li><a href="#atPowerPlant">https://purl.archive.org/geooutageonto/#atPowerPlant</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#climateClass">https://purl.archive.org/geooutageonto/#climateClass</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#ClimateClassCoverage</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#KoppenClimateClass</li>
+</ul>
+</li>
+<li><a href="#connectsSubstation">https://purl.archive.org/geooutageonto/#connectsSubstation</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+</ul>
+</li>
+<li><a href="#connectsToLine">https://purl.archive.org/geooutageonto/#connectsToLine</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: SymmetricObjectProperty SymmetricObjectProperty(&lt;https://purl.archive.org/geooutageonto/#connectsToLine&gt;)</li>
+</ul>
+</li>
+<li><a href="#containsBand">https://purl.archive.org/geooutageonto/#containsBand</a>
+<ul>
+<li>Added: SubProperty of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsBand</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#Band</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#Sensor</li>
+</ul>
+</li>
+<li><a href="#containsClimateClass">https://purl.archive.org/geooutageonto/#containsClimateClass</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#KoppenClimateMap</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#KoppenClimateClass</li>
+</ul>
+</li>
+<li><a href="#correspondsToTornadoEvent">https://purl.archive.org/geooutageonto/#correspondsToTornadoEvent</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#TornadoEventRecord</li>
+<li>Added: InverseObjectProperties InverseObjectProperties(&lt;https://purl.archive.org/geooutageonto/#hasRadarSignature&gt; &lt;https://purl.archive.org/geooutageonto/#correspondsToTornadoEvent&gt;)</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#RadarSignatureRecord</li>
+</ul>
+</li>
+<li><a href="#coversCounty">https://purl.archive.org/geooutageonto/#coversCounty</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#BalancingAuthority, https://purl.archive.org/geooutageonto/#BalancingAuthoritySubregion)</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#County</li>
+</ul>
+</li>
+<li><a href="#derivedFromOutageMap">https://purl.archive.org/geooutageonto/#derivedFromOutageMap</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#OutageMap</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#AssetImpact, https://purl.archive.org/geooutageonto/#OutageEventRecord)</li>
+</ul>
+</li>
+<li><a href="#externalReference">https://purl.archive.org/geooutageonto/#externalReference</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#AdministrativeArea</li>
+</ul>
+</li>
+<li><a href="#externalSatellite">https://purl.archive.org/geooutageonto/#externalSatellite</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#Satellite</li>
+</ul>
+</li>
+<li><a href="#externalSensor">https://purl.archive.org/geooutageonto/#externalSensor</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#Sensor</li>
+</ul>
+</li>
+<li><a href="#forAsset">https://purl.archive.org/geooutageonto/#forAsset</a>
+<ul>
+<li>Added: Range Union of (https://purl.archive.org/geooutageonto/#PowerPlantRecord, https://purl.archive.org/geooutageonto/#SubstationRecord, https://purl.archive.org/geooutageonto/#TransmissionLineRecord)</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#AssetImpact</li>
+</ul>
+</li>
+<li><a href="#forEvent">https://purl.archive.org/geooutageonto/#forEvent</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#OutageEventRecord</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#AssetImpact</li>
+</ul>
+</li>
+<li><a href="#generatedBySatellite">https://purl.archive.org/geooutageonto/#generatedBySatellite</a>
+<ul>
+<li>Added: SubProperty of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#generatedBySatellite</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#Satellite</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+</li>
+<li><a href="#generatedBySensor">https://purl.archive.org/geooutageonto/#generatedBySensor</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Added: SubProperty of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#generatedBySensor</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#Sensor</li>
+</ul>
+</li>
+<li><a href="#hasClimateClassCoverage">https://purl.archive.org/geooutageonto/#hasClimateClassCoverage</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#KoppenClimateMap</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ClimateClassCoverage</li>
+</ul>
+</li>
+<li><a href="#hasDominantClimateClass">https://purl.archive.org/geooutageonto/#hasDominantClimateClass</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#KoppenClimateClass</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#KoppenClimateMap</li>
+</ul>
+</li>
+<li><a href="#hasEventLocation">https://purl.archive.org/geooutageonto/#hasEventLocation</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#StormEventRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#StormEventLocationRecord</li>
+</ul>
+</li>
+<li><a href="#hasFatality">https://purl.archive.org/geooutageonto/#hasFatality</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#StormEventRecord</li>
+</ul>
+</li>
+<li><a href="#hasGeometry">https://purl.archive.org/geooutageonto/#hasGeometry</a>
+<ul>
+<li>Added: Range Union of (https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry, https://purl.archive.org/geooutageonto/#TransmissionLineGeometry)</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#AdministrativeArea, https://purl.archive.org/geooutageonto/#TransmissionLineRecord)</li>
+</ul>
+</li>
+<li><a href="#hasOrbitalType">https://purl.archive.org/geooutageonto/#hasOrbitalType</a>
+<ul>
+<li>Added: SubProperty of https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#hasOrbitalType</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#OrbitType</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#Satellite</li>
+</ul>
+</li>
+<li><a href="#hasRadarSignature">https://purl.archive.org/geooutageonto/#hasRadarSignature</a>
+<ul>
+<li>Added: InverseObjectProperties InverseObjectProperties(&lt;https://purl.archive.org/geooutageonto/#hasRadarSignature&gt; &lt;https://purl.archive.org/geooutageonto/#correspondsToTornadoEvent&gt;)</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#TornadoEventRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#RadarSignatureRecord</li>
+</ul>
+</li>
+<li><a href="#hurricaneCategory">https://purl.archive.org/geooutageonto/#hurricaneCategory</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#SaffirSimpsonCategory</li>
+</ul>
+</li>
+<li><a href="#inBalancingAuthority">https://purl.archive.org/geooutageonto/#inBalancingAuthority</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#BalancingAuthority</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord, https://purl.archive.org/geooutageonto/#PowerPlantRecord)</li>
+</ul>
+</li>
+<li><a href="#inGridRegion">https://purl.archive.org/geooutageonto/#inGridRegion</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#GridRegion</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#BalancingAuthority</li>
+</ul>
+</li>
+<li><a href="#interchangeFrom">https://purl.archive.org/geooutageonto/#interchangeFrom</a>
+<ul>
+<li>Added: Range Union of (https://purl.archive.org/geooutageonto/#BalancingAuthority, https://purl.archive.org/geooutageonto/#GridRegion)</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#InterchangeRecord</li>
+</ul>
+</li>
+<li><a href="#interchangeTo">https://purl.archive.org/geooutageonto/#interchangeTo</a>
+<ul>
+<li>Added: Range Union of (https://purl.archive.org/geooutageonto/#BalancingAuthority, https://purl.archive.org/geooutageonto/#GridRegion)</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#InterchangeRecord</li>
+</ul>
+</li>
+<li><a href="#interconnectedAtSubstation">https://purl.archive.org/geooutageonto/#interconnectedAtSubstation</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+</ul>
+</li>
+<li><a href="#interconnectedToUtility">https://purl.archive.org/geooutageonto/#interconnectedToUtility</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ElectricUtility</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#interconnectedViaLine">https://purl.archive.org/geooutageonto/#interconnectedViaLine</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+</ul>
+</li>
+<li><a href="#isMemberOfDataset">https://purl.archive.org/geooutageonto/#isMemberOfDataset</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#DataItem, https://purl.archive.org/geooutageonto/#KoppenClimateMap, https://purl.archive.org/geooutageonto/#OutageMap, https://purl.archive.org/geooutageonto/#SatelliteImage, https://purl.archive.org/geooutageonto/#TopographicMap)</li>
+<li>Added: InverseObjectProperties InverseObjectProperties(&lt;https://purl.archive.org/geooutageonto/#isMemberOfDataset&gt; &lt;http://purl.obolibrary.org/obo/BFO_0000115&gt;)</li>
+<li>Added: Range https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Dataset</li>
+</ul>
+</li>
+<li><a href="#operatedByUtility">https://purl.archive.org/geooutageonto/#operatedByUtility</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ElectricUtility</li>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord, https://purl.archive.org/geooutageonto/#PowerPlantRecord)</li>
+</ul>
+</li>
+<li><a href="#ownedByUtility">https://purl.archive.org/geooutageonto/#ownedByUtility</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ElectricUtility</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+</ul>
+</li>
+<li><a href="#partOfOutageReport">https://purl.archive.org/geooutageonto/#partOfOutageReport</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#CountyOutageReportRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord)</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#PowerOutageReport</li>
+</ul>
+</li>
+<li><a href="#peakHurricaneCategory">https://purl.archive.org/geooutageonto/#peakHurricaneCategory</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#HurricaneEventRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#SaffirSimpsonCategory</li>
+</ul>
+</li>
+<li><a href="#reportedByBalancingAuthority">https://purl.archive.org/geooutageonto/#reportedByBalancingAuthority</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord, https://purl.archive.org/geooutageonto/#GenerationByEnergySourceRecord)</li>
+<li>Added: Range Union of (https://purl.archive.org/geooutageonto/#BalancingAuthority, https://purl.archive.org/geooutageonto/#GridRegion)</li>
+</ul>
+</li>
+<li><a href="#reportedByUtility">https://purl.archive.org/geooutageonto/#reportedByUtility</a>
+<ul>
+<li>Added: domain Union of (https://purl.archive.org/geooutageonto/#ServiceTerritoryRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord, https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord)</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ElectricUtility</li>
+</ul>
+</li>
+<li><a href="#reportedForSubregion">https://purl.archive.org/geooutageonto/#reportedForSubregion</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#BalancingAuthoritySubregion</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#SubregionDemandRecord</li>
+</ul>
+</li>
+<li><a href="#representsState">https://purl.archive.org/geooutageonto/#representsState</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#State</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#StateScopedEntity</li>
+</ul>
+</li>
+<li><a href="#sourceDownloadUrl">https://purl.archive.org/geooutageonto/#sourceDownloadUrl</a>
+<ul>
+<li>Added: Range https://www.commoncoreontologies.org/ont00000686</li>
+<li>Added: SubProperty of https://www.commoncoreontologies.org/ont00001879</li>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#PowerOutageReport)</li>
+</ul>
+</li>
+<li><a href="#subregionOf">https://purl.archive.org/geooutageonto/#subregionOf</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#BalancingAuthoritySubregion</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#BalancingAuthority</li>
+</ul>
+</li>
+<li><a href="#https://www.commoncoreontologies.org/ont00001879">https://www.commoncoreontologies.org/ont00001879</a>
+</li>
+</ul></details><details><summary><u>Deleted object properties</u></summary>
+<ul><li><a href="#https://cwrusdle.bitbucket.io/mds/containsSensor">https://cwrusdle.bitbucket.io/mds/containsSensor</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/generatedBySatellite">https://cwrusdle.bitbucket.io/mds/generatedBySatellite</a>
+</li>
+<li><a href="#https://cwrusdle.bitbucket.io/mds/generatedBySensor">https://cwrusdle.bitbucket.io/mds/generatedBySensor</a>
+</li>
+<li><a href="#derivedFromSatelliteDataset">https://purl.archive.org/geooutageonto/#derivedFromSatelliteDataset</a>
+</li>
+<li><a href="#fromSatellite">https://purl.archive.org/geooutageonto/#fromSatellite</a>
+</li>
+<li><a href="#fromSensor">https://purl.archive.org/geooutageonto/#fromSensor</a>
+</li>
+<li><a href="#hasDatasetProduct">https://purl.archive.org/geooutageonto/#hasDatasetProduct</a>
+</li>
+<li><a href="#hasOrbit">https://purl.archive.org/geooutageonto/#hasOrbit</a>
+</li>
+<li><a href="#hasSpatialReferenceSystem">https://purl.archive.org/geooutageonto/#hasSpatialReferenceSystem</a>
+</li>
+</ul></details><h3 id="changeDataProp" class="list">Data Properties</h3>
+<details><summary><u>Modified data properties</u></summary>
+<ul><li><a href="#acquisitionDateTime">https://purl.archive.org/geooutageonto/#acquisitionDateTime</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#OutageMap, https://purl.archive.org/geooutageonto/#SatelliteImage)</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The date and time when a satellite image observation was acquired, or, for an outage map, the acquisition time of the NTL image it was derived from. For daily composites without a per-pixel observation time (e.g. Black Marble VNP46A2), this is the nominal overpass time at the county centroid (Suomi-NPP: 01:30 local solar time)."@en</li>
+</ul>
+<ul>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Deleted: rdfs:comment "The date and time when the satellite observation was acquired."@en</li>
+</ul>
+</li>
+<li><a href="#basin">https://purl.archive.org/geooutageonto/#basin</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The HURDAT2 dataset (ocean basin) the storm comes from: ATL = North Atlantic, including the Gulf of Mexico and Caribbean; EPAC = Northeast and North Central Pacific, which also contains central Pacific (CP) storms."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The ocean basin where the storm occurred (e.g., ATL, EPAC)."@en</li>
+</ul>
+</li>
+<li><a href="#cloudCoverPercentage">https://purl.archive.org/geooutageonto/#cloudCoverPercentage</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The estimated percentage of cloud cover in the satellite image or source granule."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The estimated percentage of cloud cover in the satellite image or source granule."@en</li>
+</ul>
+</li>
+<li><a href="#collectionVersion">https://purl.archive.org/geooutageonto/#collectionVersion</a>
+<ul>
+<li>Added: Domain https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The collection or processing version of the source dataset of a geospatial raster (e.g., a satellite collection number or a Köppen-Geiger dataset version)."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The collection or processing version of the source satellite dataset."@en</li>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+</li>
+<li><a href="#damageCrops">https://purl.archive.org/geooutageonto/#damageCrops</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Estimated crop damage formatted as a string."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Estimated crop damage formatted as a string."@en</li>
+</ul>
+</li>
+<li><a href="#damageProperty">https://purl.archive.org/geooutageonto/#damageProperty</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Estimated property damage formatted as a string (e.g., '250K', '2.5M')."@en</li>
+</ul>
+</li>
+<li><a href="#dayNightFlag">https://purl.archive.org/geooutageonto/#dayNightFlag</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A flag indicating whether the observation was acquired during daytime, nighttime, or both."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A flag indicating whether the observation was acquired during daytime, nighttime, or both."@en</li>
+</ul>
+</li>
+<li><a href="#deathsDirect">https://purl.archive.org/geooutageonto/#deathsDirect</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Number of direct deaths attributed to the storm event."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Number of direct deaths attributed to the storm event."@en</li>
+</ul>
+</li>
+<li><a href="#episodeId">https://purl.archive.org/geooutageonto/#episodeId</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The unique identifier for a storm episode."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The unique identifier for a storm episode."@en</li>
+</ul>
+</li>
+<li><a href="#eventEndTime">https://purl.archive.org/geooutageonto/#eventEndTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Event end date and time for tabular data."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Event end date and time for tabular data."@en</li>
+</ul>
+</li>
+<li><a href="#eventNarrative">https://purl.archive.org/geooutageonto/#eventNarrative</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A descriptive narrative detailing the storm event's progression and impacts."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A descriptive narrative detailing the storm event's progression and impacts."@en</li>
+</ul>
+</li>
+<li><a href="#eventStartTime">https://purl.archive.org/geooutageonto/#eventStartTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Event start date and time for tabular data."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Event start date and time for tabular data."@en</li>
+</ul>
+</li>
+<li><a href="#fipsCode">https://purl.archive.org/geooutageonto/#fipsCode</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."@en</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#AdministrativeArea</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."@en</li>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#AdministrativeAreaScopedEntity</li>
+</ul>
+</li>
+<li><a href="#granuleId">https://purl.archive.org/geooutageonto/#granuleId</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The source granule, scene, or file identifier for a satellite image."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The source granule, scene, or file identifier for a satellite image."@en</li>
+</ul>
+</li>
+<li><a href="#hurricaneId">https://purl.archive.org/geooutageonto/#hurricaneId</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The official NHC storm identifier, e.g. AL092021: a two-letter basin code (AL = Atlantic, EP = eastern Pacific, CP = central Pacific), the storm's sequence number within that season, and the four-digit year."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The official NHC storm identifier (e.g., AL092021)."@en</li>
+</ul>
+</li>
+<li><a href="#injuriesDirect">https://purl.archive.org/geooutageonto/#injuriesDirect</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Number of direct injuries attributed to the storm event."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Number of direct injuries attributed to the storm event."@en</li>
+</ul>
+</li>
+<li><a href="#instrumentMode">https://purl.archive.org/geooutageonto/#instrumentMode</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The instrument or acquisition mode used to capture the satellite image."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The instrument or acquisition mode used to capture the satellite image."@en</li>
+</ul>
+</li>
+<li><a href="#lat">https://purl.archive.org/geooutageonto/#lat</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Latitude as a decimal literal."@en</li>
+<li>Added: rdfs:seeAlso https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Latitude</li>
+<li>Added: rdfs:seeAlso https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#hasLatitude</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Latitude as a decimal literal."@en</li>
+<li>Deleted: SubProperty of http://www.w3.org/2003/01/geo/wgs84_pos#lat</li>
+<li>Deleted: rdfs:seeAlso https://cwrusdle.bitbucket.io/mds/hasLat</li>
+<li>Deleted: rdfs:seeAlso https://cwrusdle.bitbucket.io/mds/Latitude</li>
+</ul>
+</li>
+<li><a href="#lon">https://purl.archive.org/geooutageonto/#lon</a>
+<ul>
+<li>Added: rdfs:seeAlso https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#hasLongitude</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Longitude as a decimal literal."@en</li>
+<li>Added: rdfs:seeAlso https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#Longitude</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:seeAlso https://cwrusdle.bitbucket.io/mds/hasLong</li>
+<li>Deleted: rdfs:seeAlso https://cwrusdle.bitbucket.io/mds/Longitude</li>
+<li>Deleted: SubProperty of http://www.w3.org/2003/01/geo/wgs84_pos#long</li>
+<li>Deleted: rdfs:comment "Longitude as a decimal literal."@en</li>
+</ul>
+</li>
+<li><a href="#maxSustainedWindSpeed">https://purl.archive.org/geooutageonto/#maxSustainedWindSpeed</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Maximum sustained surface wind speed in knots (1-minute average at 10 m above the surface, the NHC best-track convention; 1 kt = 1.15 mph). On a hurricane track record it is the storm's intensity at that time; on a hurricane event record it is the highest value over the storm's lifetime. Omitted when the source has no value (HURDAT2 code -99). Determines gro:hurricaneCategory."@en</li>
+<li>Added: rdfs:seeAlso https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#WindSpeed</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:seeAlso https://cwrusdle.bitbucket.io/mds/hasWindSpeed</li>
+<li>Deleted: rdfs:comment "The maximum sustained wind speed as a literal value in knots."@en</li>
+<li>Deleted: rdfs:seeAlso https://cwrusdle.bitbucket.io/mds/WindSpeed</li>
+</ul>
+</li>
+<li><a href="#minPressure">https://purl.archive.org/geooutageonto/#minPressure</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Minimum sea-level pressure at the storm's center, in millibars (hPa). Lower values mean a stronger storm. On a hurricane track record it is the value at that time; on a hurricane event record it is the lowest value over the storm's lifetime. Omitted when not recorded (HURDAT2 code -999), which is common for older storms."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The minimum central pressure of the storm in millibars."@en</li>
+</ul>
+</li>
+<li><a href="#minorityPercentage">https://purl.archive.org/geooutageonto/#minorityPercentage</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Percentage of population that identifies as racial/ethnic minority."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Percentage of population that identifies as racial/ethnic minority."@en</li>
+</ul>
+</li>
+<li><a href="#numberOfOutages">https://purl.archive.org/geooutageonto/#numberOfOutages</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Numerical outage record per customer for county at date and time from Eagle-I dataset."@en</li>
+</ul>
+</li>
+<li><a href="#orbitNumber">https://purl.archive.org/geooutageonto/#orbitNumber</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The orbit number or pass identifier associated with the satellite image acquisition."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The orbit number or pass identifier associated with the satellite image acquisition."@en</li>
+</ul>
+</li>
+<li><a href="#povertyRate">https://purl.archive.org/geooutageonto/#povertyRate</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Percentage of population below poverty level."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Percentage of population below poverty level."@en</li>
+</ul>
+</li>
+<li><a href="#processingLevel">https://purl.archive.org/geooutageonto/#processingLevel</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The processing level of the satellite image product, such as L1B, L2, or L3."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The processing level of the satellite image product, such as L1B, L2, or L3."@en</li>
+</ul>
+</li>
+<li><a href="#productShortName">https://purl.archive.org/geooutageonto/#productShortName</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The dataset product short name associated with a geospatial raster, such as a NASA Earthdata or MODIS product identifier (e.g., 'VNP46A2') or a source DEM/climate product name (e.g., 'USGS 3DEP 1/3 arc-second DEM')."@en</li>
+<li>Added: Domain https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+</ul>
+<ul>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Deleted: rdfs:comment "The dataset product short name associated with the image, such as a NASA Earthdata or MODIS product identifier."@en</li>
+</ul>
+</li>
+<li><a href="#productionDateTime">https://purl.archive.org/geooutageonto/#productionDateTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The date and time when the source image product or granule was produced or processed."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The date and time when the source image product or granule was produced or processed."@en</li>
+</ul>
+</li>
+<li><a href="#qualityFlag">https://purl.archive.org/geooutageonto/#qualityFlag</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A quality assurance flag or summary value associated with the satellite image."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "A quality assurance flag or summary value associated with the satellite image."@en</li>
+</ul>
+</li>
+<li><a href="#recordDateTime">https://purl.archive.org/geooutageonto/#recordDateTime</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Date and time for tabular data, if only one time point provided."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Date and time for tabular data, if only one time point provided."@en</li>
+</ul>
+</li>
+<li><a href="#spatialResolution">https://purl.archive.org/geooutageonto/#spatialResolution</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The native or nominal spatial resolution of a geospatial raster or of its source product, including units when available (e.g., '500 m', '1/3 arc-second (~10 m)')."@en</li>
+<li>Added: Domain https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The native or nominal spatial resolution of the satellite image, including units when available."@en</li>
+<li>Deleted: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+</li>
+<li><a href="#statePostalCode">https://purl.archive.org/geooutageonto/#statePostalCode</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The USPS postal abbreviation for a U.S. state, territory, or the District of Columbia."@en</li>
+</ul>
+</li>
+<li><a href="#status">https://purl.archive.org/geooutageonto/#status</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "HURDAT2 system status at the time of a track record: TD = tropical depression, TS = tropical storm, HU = hurricane, EX = extratropical cyclone, SD = subtropical depression, SS = subtropical storm, LO = low that is none of the above, WV = tropical wave, DB = disturbance. This is the storm's type; its intensity class is given separately by gro:hurricaneCategory, which only TD, TS, and HU records can have, and Categories 1-5 only HU records."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The phase or status of the storm at a given time (e.g., TD, TS, HU)."@en</li>
+</ul>
+</li>
+<li><a href="#stormEventId">https://purl.archive.org/geooutageonto/#stormEventId</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The unique identifier for a specific storm event."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The unique identifier for a specific storm event."@en</li>
+</ul>
+</li>
+<li><a href="#stormEventType">https://purl.archive.org/geooutageonto/#stormEventType</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Type of storm event from the NOAA Storm Events Database."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Type of storm event from the NOAA Storm Events Database."@en</li>
+</ul>
+</li>
+<li><a href="#sviHouseholdCompositionDisabilityTheme">https://purl.archive.org/geooutageonto/#sviHouseholdCompositionDisabilityTheme</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The household composition and disability theme score from the SVI, including age, disability, and household structure."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The household composition and disability theme score from the SVI, including age, disability, and household structure."@en</li>
+</ul>
+</li>
+<li><a href="#sviHousingTransportationTheme">https://purl.archive.org/geooutageonto/#sviHousingTransportationTheme</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The housing and transportation theme score from the SVI, including housing type and vehicle access."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The housing and transportation theme score from the SVI, including housing type and vehicle access."@en</li>
+</ul>
+</li>
+<li><a href="#sviMinorityStatusLanguageTheme">https://purl.archive.org/geooutageonto/#sviMinorityStatusLanguageTheme</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The minority status and language theme score from the SVI, based on racial/ethnic minorities and language barriers."@en</li>
+</ul>
+</li>
+<li><a href="#sviOverallScore">https://purl.archive.org/geooutageonto/#sviOverallScore</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The overall Social Vulnerability Index score for the county, ranging from 0 to 1, indicating relative vulnerability."@en</li>
+</ul>
+</li>
+<li><a href="#sviSocioeconomicTheme">https://purl.archive.org/geooutageonto/#sviSocioeconomicTheme</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The socioeconomic theme score from the SVI, based on poverty, unemployment, and income indicators."@en</li>
+</ul>
+</li>
+<li><a href="#sviYear">https://purl.archive.org/geooutageonto/#sviYear</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The year of the SVI data record."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The year of the SVI data record."@en</li>
+</ul>
+</li>
+<li><a href="#temporalResolution">https://purl.archive.org/geooutageonto/#temporalResolution</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The temporal compositing or revisit interval represented by the satellite image product."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The temporal compositing or revisit interval represented by the satellite image product."@en</li>
+</ul>
+</li>
+<li><a href="#tileId">https://purl.archive.org/geooutageonto/#tileId</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The spatial tile identifier associated with a gridded satellite image product."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The spatial tile identifier associated with a gridded satellite image product."@en</li>
+</ul>
+</li>
+<li><a href="#torFScale">https://purl.archive.org/geooutageonto/#torFScale</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The Fujita or Enhanced Fujita scale of the tornado (e.g., F1, EF2)."@en</li>
+</ul>
+</li>
+<li><a href="#torLength">https://purl.archive.org/geooutageonto/#torLength</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The length of the tornado track measured in miles."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The length of the tornado track measured in miles."@en</li>
+</ul>
+</li>
+<li><a href="#torWidth">https://purl.archive.org/geooutageonto/#torWidth</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The maximum width of the tornado measured in yards."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The maximum width of the tornado measured in yards."@en</li>
+</ul>
+</li>
+<li><a href="#totalPopulation">https://purl.archive.org/geooutageonto/#totalPopulation</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The estimated total population of the county from CDC SVI (E_TOTPOP)."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "The estimated total population of the county from CDC SVI (E_TOTPOP)."@en</li>
+</ul>
+</li>
+<li><a href="#unemploymentRate">https://purl.archive.org/geooutageonto/#unemploymentRate</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "Percentage of civilian labor force that is unemployed."@en</li>
+</ul>
+<ul>
+<li>Deleted: rdfs:comment "Percentage of civilian labor force that is unemployed."@en</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Added data properties</u></summary>
+<ul><li><a href="#accountsOut">https://purl.archive.org/geooutageonto/#accountsOut</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#CountyOutageReportRecord, https://purl.archive.org/geooutageonto/#PowerOutageReport, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord)</li>
+</ul>
+</li>
+<li><a href="#accountsServed">https://purl.archive.org/geooutageonto/#accountsServed</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#CountyOutageReportRecord, https://purl.archive.org/geooutageonto/#PowerOutageReport, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord)</li>
+</ul>
+</li>
+<li><a href="#airTemperature">https://purl.archive.org/geooutageonto/#airTemperature</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#asWKT">https://purl.archive.org/geooutageonto/#asWKT</a>
+<ul>
+<li>Added: Range http://www.opengis.net/ont/geosparql#wktLiteral</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry, https://purl.archive.org/geooutageonto/#TransmissionLineGeometry)</li>
+</ul>
+</li>
+<li><a href="#azimuthAngle">https://purl.archive.org/geooutageonto/#azimuthAngle</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#balancingAuthorityCode">https://purl.archive.org/geooutageonto/#balancingAuthorityCode</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#BalancingAuthority, https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord, https://purl.archive.org/geooutageonto/#PowerPlantRecord)</li>
+</ul>
+</li>
+<li><a href="#bandNickname">https://purl.archive.org/geooutageonto/#bandNickname</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#Band</li>
+</ul>
+</li>
+<li><a href="#bandNumber">https://purl.archive.org/geooutageonto/#bandNumber</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#Band</li>
+</ul>
+</li>
+<li><a href="#bandType">https://purl.archive.org/geooutageonto/#bandType</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#Band</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#canBurnMultipleFuels">https://purl.archive.org/geooutageonto/#canBurnMultipleFuels</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#canCofireFuels">https://purl.archive.org/geooutageonto/#canCofireFuels</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+</ul>
+</li>
+<li><a href="#canSwitchOilAndGas">https://purl.archive.org/geooutageonto/#canSwitchOilAndGas</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+</ul>
+</li>
+<li><a href="#canSwitchWhileOperating">https://purl.archive.org/geooutageonto/#canSwitchWhileOperating</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+</ul>
+</li>
+<li><a href="#categoryNumber">https://purl.archive.org/geooutageonto/#categoryNumber</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SaffirSimpsonCategory</li>
+</ul>
+</li>
+<li><a href="#centralWavelength">https://purl.archive.org/geooutageonto/#centralWavelength</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#Band</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#climatePeriodEndYear">https://purl.archive.org/geooutageonto/#climatePeriodEndYear</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#KoppenClimateMap</li>
+</ul>
+</li>
+<li><a href="#climatePeriodStartYear">https://purl.archive.org/geooutageonto/#climatePeriodStartYear</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#KoppenClimateMap</li>
+</ul>
+</li>
+<li><a href="#climateScenario">https://purl.archive.org/geooutageonto/#climateScenario</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#KoppenClimateMap</li>
+</ul>
+</li>
+<li><a href="#cofireEnergySource">https://purl.archive.org/geooutageonto/#cofireEnergySource</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#connectedLineCount">https://purl.archive.org/geooutageonto/#connectedLineCount</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#coordinateReferenceSystem">https://purl.archive.org/geooutageonto/#coordinateReferenceSystem</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+</ul>
+</li>
+<li><a href="#coverageFraction">https://purl.archive.org/geooutageonto/#coverageFraction</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ClimateClassCoverage</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#currentType">https://purl.archive.org/geooutageonto/#currentType</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#darkPixelFraction">https://purl.archive.org/geooutageonto/#darkPixelFraction</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#AssetImpact</li>
+</ul>
+</li>
+<li><a href="#dayAheadDemandForecast">https://purl.archive.org/geooutageonto/#dayAheadDemandForecast</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord</li>
+</ul>
+</li>
+<li><a href="#dcNetCapacity">https://purl.archive.org/geooutageonto/#dcNetCapacity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#designWindSpeed">https://purl.archive.org/geooutageonto/#designWindSpeed</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#WindGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#detectionMethod">https://purl.archive.org/geooutageonto/#detectionMethod</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#AssetImpact, https://purl.archive.org/geooutageonto/#OutageEventRecord)</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#eiaUtilityId">https://purl.archive.org/geooutageonto/#eiaUtilityId</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ElectricUtility</li>
+</ul>
+</li>
+<li><a href="#equatorCrossingTime">https://purl.archive.org/geooutageonto/#equatorCrossingTime</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#time</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+</ul>
+</li>
+<li><a href="#estimatedRestoration">https://purl.archive.org/geooutageonto/#estimatedRestoration</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#CountyOutageReportRecord, https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord)</li>
+</ul>
+</li>
+<li><a href="#fatalityAge">https://purl.archive.org/geooutageonto/#fatalityAge</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+</ul>
+</li>
+<li><a href="#fatalityDateTime">https://purl.archive.org/geooutageonto/#fatalityDateTime</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#fatalityId">https://purl.archive.org/geooutageonto/#fatalityId</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+</ul>
+</li>
+<li><a href="#fatalityLocation">https://purl.archive.org/geooutageonto/#fatalityLocation</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+</ul>
+</li>
+<li><a href="#fatalitySex">https://purl.archive.org/geooutageonto/#fatalitySex</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#fatalityType">https://purl.archive.org/geooutageonto/#fatalityType</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormFatalityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#fineParticulateMatter">https://purl.archive.org/geooutageonto/#fineParticulateMatter</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#fuelSwitchingLimit">https://purl.archive.org/geooutageonto/#fuelSwitchingLimit</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#generatorEnergySource">https://purl.archive.org/geooutageonto/#generatorEnergySource</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#generatorId">https://purl.archive.org/geooutageonto/#generatorId</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#generatorTechnology">https://purl.archive.org/geooutageonto/#generatorTechnology</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#geohash">https://purl.archive.org/geooutageonto/#geohash</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#AdministrativeArea</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#gridEnergySource">https://purl.archive.org/geooutageonto/#gridEnergySource</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GenerationByEnergySourceRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#gridRegionCode">https://purl.archive.org/geooutageonto/#gridRegionCode</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GridRegion</li>
+</ul>
+</li>
+<li><a href="#gridVoltage">https://purl.archive.org/geooutageonto/#gridVoltage</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#hasApogeeAltitude">https://purl.archive.org/geooutageonto/#hasApogeeAltitude</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+</ul>
+</li>
+<li><a href="#hasFuelSwitchingLimits">https://purl.archive.org/geooutageonto/#hasFuelSwitchingLimits</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#hasLNGStorage">https://purl.archive.org/geooutageonto/#hasLNGStorage</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#hasMaximumLatitude">https://purl.archive.org/geooutageonto/#hasMaximumLatitude</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#hasMaximumLongitude">https://purl.archive.org/geooutageonto/#hasMaximumLongitude</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+</li>
+<li><a href="#hasMinimumLatitude">https://purl.archive.org/geooutageonto/#hasMinimumLatitude</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+</li>
+<li><a href="#hasMinimumLongitude">https://purl.archive.org/geooutageonto/#hasMinimumLongitude</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+</ul>
+</li>
+<li><a href="#hasNaturalGasStorage">https://purl.archive.org/geooutageonto/#hasNaturalGasStorage</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#hasOnSiteEnergyStorage">https://purl.archive.org/geooutageonto/#hasOnSiteEnergyStorage</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#hasOrbitAltitude">https://purl.archive.org/geooutageonto/#hasOrbitAltitude</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#hasOrbitalPeriod">https://purl.archive.org/geooutageonto/#hasOrbitalPeriod</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#hasPerigeeAltitude">https://purl.archive.org/geooutageonto/#hasPerigeeAltitude</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+</ul>
+</li>
+<li><a href="#hasPixelHeight">https://purl.archive.org/geooutageonto/#hasPixelHeight</a>
+<ul>
+<li>Added: Domain https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#hasPixelWidth">https://purl.archive.org/geooutageonto/#hasPixelWidth</a>
+<ul>
+<li>Added: Domain https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#heatIndex">https://purl.archive.org/geooutageonto/#heatIndex</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#hourlyDemand">https://purl.archive.org/geooutageonto/#hourlyDemand</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord, https://purl.archive.org/geooutageonto/#SubregionDemandRecord)</li>
+</ul>
+</li>
+<li><a href="#hourlyInterchange">https://purl.archive.org/geooutageonto/#hourlyInterchange</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#InterchangeRecord</li>
+</ul>
+</li>
+<li><a href="#hourlyNetGeneration">https://purl.archive.org/geooutageonto/#hourlyNetGeneration</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord, https://purl.archive.org/geooutageonto/#GenerationByEnergySourceRecord)</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#hourlyTotalInterchange">https://purl.archive.org/geooutageonto/#hourlyTotalInterchange</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord</li>
+</ul>
+</li>
+<li><a href="#hubHeight">https://purl.archive.org/geooutageonto/#hubHeight</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#WindGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#isBifacial">https://purl.archive.org/geooutageonto/#isBifacial</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#isMaxVoltageInferred">https://purl.archive.org/geooutageonto/#isMaxVoltageInferred</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+</ul>
+</li>
+<li><a href="#isMinVoltageInferred">https://purl.archive.org/geooutageonto/#isMinVoltageInferred</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+</ul>
+</li>
+<li><a href="#isUnderground">https://purl.archive.org/geooutageonto/#isUnderground</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+</ul>
+</li>
+<li><a href="#isVoltageInferred">https://purl.archive.org/geooutageonto/#isVoltageInferred</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+</ul>
+</li>
+<li><a href="#koppenCode">https://purl.archive.org/geooutageonto/#koppenCode</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#KoppenClimateClass</li>
+</ul>
+</li>
+<li><a href="#koppenMainGroup">https://purl.archive.org/geooutageonto/#koppenMainGroup</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#KoppenClimateClass</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#koppenRasterValue">https://purl.archive.org/geooutageonto/#koppenRasterValue</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#KoppenClimateClass</li>
+</ul>
+</li>
+<li><a href="#landSurfaceTemperature">https://purl.archive.org/geooutageonto/#landSurfaceTemperature</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#lineLength">https://purl.archive.org/geooutageonto/#lineLength</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#lineStatus">https://purl.archive.org/geooutageonto/#lineStatus</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#lineVoltage">https://purl.archive.org/geooutageonto/#lineVoltage</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#locationAzimuth">https://purl.archive.org/geooutageonto/#locationAzimuth</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormEventLocationRecord</li>
+</ul>
+</li>
+<li><a href="#locationIndex">https://purl.archive.org/geooutageonto/#locationIndex</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormEventLocationRecord</li>
+</ul>
+</li>
+<li><a href="#locationName">https://purl.archive.org/geooutageonto/#locationName</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormEventLocationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#locationRange">https://purl.archive.org/geooutageonto/#locationRange</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#StormEventLocationRecord</li>
+</ul>
+</li>
+<li><a href="#maxDeltaVelocity">https://purl.archive.org/geooutageonto/#maxDeltaVelocity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TornadoSignatureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#maxRotationalVelocity">https://purl.archive.org/geooutageonto/#maxRotationalVelocity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MesocycloneSignatureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#maxShear">https://purl.archive.org/geooutageonto/#maxShear</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TornadoSignatureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#maxVoltage">https://purl.archive.org/geooutageonto/#maxVoltage</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+</ul>
+</li>
+<li><a href="#maxWindSpeedKnots">https://purl.archive.org/geooutageonto/#maxWindSpeedKnots</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SaffirSimpsonCategory</li>
+</ul>
+</li>
+<li><a href="#maximumElevation">https://purl.archive.org/geooutageonto/#maximumElevation</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TopographicMap</li>
+</ul>
+</li>
+<li><a href="#meanElevation">https://purl.archive.org/geooutageonto/#meanElevation</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TopographicMap</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#meanSeverity">https://purl.archive.org/geooutageonto/#meanSeverity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageEventRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#mesocycloneStrengthIndex">https://purl.archive.org/geooutageonto/#mesocycloneStrengthIndex</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MesocycloneSignatureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#minVoltage">https://purl.archive.org/geooutageonto/#minVoltage</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#minWindSpeedKnots">https://purl.archive.org/geooutageonto/#minWindSpeedKnots</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SaffirSimpsonCategory</li>
+</ul>
+</li>
+<li><a href="#minimumElevation">https://purl.archive.org/geooutageonto/#minimumElevation</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TopographicMap</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#nameplateCapacity">https://purl.archive.org/geooutageonto/#nameplateCapacity</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#naturalGasLDC">https://purl.archive.org/geooutageonto/#naturalGasLDC</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#naturalGasPipeline">https://purl.archive.org/geooutageonto/#naturalGasPipeline</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#nercRegion">https://purl.archive.org/geooutageonto/#nercRegion</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#netSummerCapacity">https://purl.archive.org/geooutageonto/#netSummerCapacity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#netSummerCapacityOnGas">https://purl.archive.org/geooutageonto/#netSummerCapacityOnGas</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#netSummerCapacityOnOil">https://purl.archive.org/geooutageonto/#netSummerCapacityOnOil</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#netWinterCapacity">https://purl.archive.org/geooutageonto/#netWinterCapacity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#netWinterCapacityOnGas">https://purl.archive.org/geooutageonto/#netWinterCapacityOnGas</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#netWinterCapacityOnOil">https://purl.archive.org/geooutageonto/#netWinterCapacityOnOil</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#numberOfCustomers">https://purl.archive.org/geooutageonto/#numberOfCustomers</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#numberOfTurbines">https://purl.archive.org/geooutageonto/#numberOfTurbines</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#WindGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#observationEndTime">https://purl.archive.org/geooutageonto/#observationEndTime</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#observationStartTime">https://purl.archive.org/geooutageonto/#observationStartTime</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#operatingStatus">https://purl.archive.org/geooutageonto/#operatingStatus</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#operatingYear">https://purl.archive.org/geooutageonto/#operatingYear</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#orbitInclinationDeg">https://purl.archive.org/geooutageonto/#orbitInclinationDeg</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#orbitLongitudeDeg">https://purl.archive.org/geooutageonto/#orbitLongitudeDeg</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+</ul>
+</li>
+<li><a href="#orbitSense">https://purl.archive.org/geooutageonto/#orbitSense</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#orbitTypeId">https://purl.archive.org/geooutageonto/#orbitTypeId</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#ownerName">https://purl.archive.org/geooutageonto/#ownerName</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#peakCustomersOut">https://purl.archive.org/geooutageonto/#peakCustomersOut</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageEventRecord</li>
+</ul>
+</li>
+<li><a href="#peakSeverity">https://purl.archive.org/geooutageonto/#peakSeverity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OutageEventRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#plannedRetirementYear">https://purl.archive.org/geooutageonto/#plannedRetirementYear</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#plantCode">https://purl.archive.org/geooutageonto/#plantCode</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord, https://purl.archive.org/geooutageonto/#PowerPlantRecord)</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#plantName">https://purl.archive.org/geooutageonto/#plantName</a>
+<ul>
+<li>Added: Domain Union of (https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord, https://purl.archive.org/geooutageonto/#PowerPlantRecord)</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#plantSector">https://purl.archive.org/geooutageonto/#plantSector</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+</ul>
+</li>
+<li><a href="#precipitation">https://purl.archive.org/geooutageonto/#precipitation</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#primaryPurposeNaics">https://purl.archive.org/geooutageonto/#primaryPurposeNaics</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#pvModuleMaterial">https://purl.archive.org/geooutageonto/#pvModuleMaterial</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#radarCellId">https://purl.archive.org/geooutageonto/#radarCellId</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#RadarSignatureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#radarSiteId">https://purl.archive.org/geooutageonto/#radarSiteId</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#RadarSignatureRecord</li>
+</ul>
+</li>
+<li><a href="#regulatoryStatus">https://purl.archive.org/geooutageonto/#regulatoryStatus</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#reliabilityStandard">https://purl.archive.org/geooutageonto/#reliabilityStandard</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#repeatCycleDays">https://purl.archive.org/geooutageonto/#repeatCycleDays</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#OrbitType</li>
+</ul>
+</li>
+<li><a href="#reportedEventName">https://purl.archive.org/geooutageonto/#reportedEventName</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerOutageReport</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#reportingMonth">https://purl.archive.org/geooutageonto/#reportingMonth</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#reportingTimeZone">https://purl.archive.org/geooutageonto/#reportingTimeZone</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#BalancingAuthority</li>
+</ul>
+</li>
+<li><a href="#reportingYear">https://purl.archive.org/geooutageonto/#reportingYear</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#retirementYear">https://purl.archive.org/geooutageonto/#retirementYear</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+</ul>
+</li>
+<li><a href="#saidiWithMED">https://purl.archive.org/geooutageonto/#saidiWithMED</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#saidiWithoutMED">https://purl.archive.org/geooutageonto/#saidiWithoutMED</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#saifiWithMED">https://purl.archive.org/geooutageonto/#saifiWithMED</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</li>
+</ul>
+</li>
+<li><a href="#saifiWithoutMED">https://purl.archive.org/geooutageonto/#saifiWithoutMED</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#UtilityReliabilityRecord</li>
+</ul>
+</li>
+<li><a href="#sceneCoverage">https://purl.archive.org/geooutageonto/#sceneCoverage</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#secondaryGeneratorEnergySource">https://purl.archive.org/geooutageonto/#secondaryGeneratorEnergySource</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord</li>
+</ul>
+</li>
+<li><a href="#solarTechnologyType">https://purl.archive.org/geooutageonto/#solarTechnologyType</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#sourceDate">https://purl.archive.org/geooutageonto/#sourceDate</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#date</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#sourceReference">https://purl.archive.org/geooutageonto/#sourceReference</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#storageApplication">https://purl.archive.org/geooutageonto/#storageApplication</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnergyStorageRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#storageEnergyCapacity">https://purl.archive.org/geooutageonto/#storageEnergyCapacity</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnergyStorageRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#storageTechnology">https://purl.archive.org/geooutageonto/#storageTechnology</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnergyStorageRecord</li>
+</ul>
+</li>
+<li><a href="#strengthRank">https://purl.archive.org/geooutageonto/#strengthRank</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MesocycloneSignatureRecord</li>
+</ul>
+</li>
+<li><a href="#subSatelliteLongitude">https://purl.archive.org/geooutageonto/#subSatelliteLongitude</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SatelliteImage</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#subregionCode">https://purl.archive.org/geooutageonto/#subregionCode</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#BalancingAuthoritySubregion</li>
+</ul>
+</li>
+<li><a href="#substationId">https://purl.archive.org/geooutageonto/#substationId</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#substationName">https://purl.archive.org/geooutageonto/#substationName</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#substationNodeId">https://purl.archive.org/geooutageonto/#substationNodeId</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+</ul>
+</li>
+<li><a href="#substationStatus">https://purl.archive.org/geooutageonto/#substationStatus</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+</ul>
+</li>
+<li><a href="#substationType">https://purl.archive.org/geooutageonto/#substationType</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SubstationRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#sunlight">https://purl.archive.org/geooutageonto/#sunlight</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#EnvironmentalExposureRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#terminalNodeId">https://purl.archive.org/geooutageonto/#terminalNodeId</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#terminalSubstationName">https://purl.archive.org/geooutageonto/#terminalSubstationName</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+</ul>
+</li>
+<li><a href="#tiltAngle">https://purl.archive.org/geooutageonto/#tiltAngle</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#SolarGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#decimal</li>
+</ul>
+</li>
+<li><a href="#timeToSwitchGasToOil">https://purl.archive.org/geooutageonto/#timeToSwitchGasToOil</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#timeToSwitchOilToGas">https://purl.archive.org/geooutageonto/#timeToSwitchOilToGas</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#MultifuelGeneratorRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#transmissionLineId">https://purl.archive.org/geooutageonto/#transmissionLineId</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#turbineManufacturer">https://purl.archive.org/geooutageonto/#turbineManufacturer</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#WindGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#turbineModel">https://purl.archive.org/geooutageonto/#turbineModel</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#WindGeneratorRecord</li>
+</ul>
+</li>
+<li><a href="#utilityOwnershipType">https://purl.archive.org/geooutageonto/#utilityOwnershipType</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ElectricUtility</li>
+</ul>
+</li>
+<li><a href="#validationDate">https://purl.archive.org/geooutageonto/#validationDate</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#date</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TabularData</li>
+</ul>
+</li>
+<li><a href="#validationMethod">https://purl.archive.org/geooutageonto/#validationMethod</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TabularData</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#verticalDatum">https://purl.archive.org/geooutageonto/#verticalDatum</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TopographicMap</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#voltageClass">https://purl.archive.org/geooutageonto/#voltageClass</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#TransmissionLineRecord</li>
+</ul>
+</li>
+<li><a href="#waterSourceName">https://purl.archive.org/geooutageonto/#waterSourceName</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#PowerPlantRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#windQualityClass">https://purl.archive.org/geooutageonto/#windQualityClass</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#integer</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#WindGeneratorRecord</li>
+</ul>
+</li>
+</ul></details><details><summary><u>Deleted data properties</u></summary>
+<ul><li><a href="#http://www.w3.org/2003/01/geo/wgs84_pos#lat">http://www.w3.org/2003/01/geo/wgs84_pos#lat</a>
+</li>
+<li><a href="#http://www.w3.org/2003/01/geo/wgs84_pos#long">http://www.w3.org/2003/01/geo/wgs84_pos#long</a>
+</li>
+<li><a href="#allCauseMortalityRate">https://purl.archive.org/geooutageonto/#allCauseMortalityRate</a>
+</li>
+<li><a href="#cancerMortalityRate">https://purl.archive.org/geooutageonto/#cancerMortalityRate</a>
+</li>
+<li><a href="#cardiovascularDiseaseMortalityRate">https://purl.archive.org/geooutageonto/#cardiovascularDiseaseMortalityRate</a>
+</li>
+<li><a href="#diabetesPrevalence">https://purl.archive.org/geooutageonto/#diabetesPrevalence</a>
+</li>
+<li><a href="#obesityPrevalence">https://purl.archive.org/geooutageonto/#obesityPrevalence</a>
+</li>
+<li><a href="#sourceDownloadUrl">https://purl.archive.org/geooutageonto/#sourceDownloadUrl</a>
+</li>
+</ul></details></div>
