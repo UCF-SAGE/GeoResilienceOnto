@@ -9,7 +9,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid100",
+  "@id" : "_:genid102",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -21,7 +21,19 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid104",
+  "@id" : "_:genid106",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://purl.archive.org/geooutageonto/#CountyOutageReportRecord"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#PowerOutageReport"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid110",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -31,7 +43,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid107",
+  "@id" : "_:genid113",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -41,7 +53,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid110",
+  "@id" : "_:genid116",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -50,30 +62,6 @@
       "@id" : "https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord"
     }, {
       "@id" : "https://purl.archive.org/geooutageonto/#PowerPlantRecord"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid114",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://purl.archive.org/geooutageonto/#AssetImpact"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#OutageEventRecord"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#RestorationEventRecord"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid118",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://purl.archive.org/geooutageonto/#CountyOutageReportRecord"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord"
     } ]
   } ]
 }, {
@@ -87,7 +75,31 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid122",
+  "@id" : "_:genid120",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://purl.archive.org/geooutageonto/#AssetImpact"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#OutageEventRecord"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#RestorationEventRecord"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid124",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://purl.archive.org/geooutageonto/#CountyOutageReportRecord"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid128",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -97,7 +109,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid125",
+  "@id" : "_:genid131",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -107,7 +119,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid128",
+  "@id" : "_:genid134",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -119,7 +131,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid132",
+  "@id" : "_:genid138",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -129,33 +141,13 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid135",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#PowerPlantRecord"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid138",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#PowerPlantRecord"
-    } ]
-  } ]
-}, {
   "@id" : "_:genid141",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
+      "@id" : "https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord"
     }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
+      "@id" : "https://purl.archive.org/geooutageonto/#PowerPlantRecord"
     } ]
   } ]
 }, {
@@ -163,9 +155,9 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
+      "@id" : "https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord"
     }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
+      "@id" : "https://purl.archive.org/geooutageonto/#PowerPlantRecord"
     } ]
   } ]
 }, {
@@ -173,9 +165,9 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "https://purl.archive.org/geooutageonto/#HurricaneForecastRecord"
+      "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
     }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#HurricaneTrackRecord"
+      "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
     } ]
   } ]
 }, {
@@ -190,6 +182,26 @@
   } ]
 }, {
   "@id" : "_:genid150",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid153",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://purl.archive.org/geooutageonto/#HurricaneForecastRecord"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#HurricaneTrackRecord"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid156",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -462,20 +474,28 @@
       "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
     }, {
       "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
-    }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#Dataset"
     } ]
   } ]
 }, {
-  "@id" : "_:genid96",
+  "@id" : "_:genid95",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "https://purl.archive.org/geooutageonto/#CountyOutageReportRecord"
+      "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
     }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#PowerOutageReport"
+      "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid98",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster"
     }, {
-      "@id" : "https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord"
+      "@id" : "https://purl.archive.org/geooutageonto/#DataItem"
+    }, {
+      "@id" : "https://purl.archive.org/geooutageonto/#Dataset"
     } ]
   } ]
 }, {
@@ -1113,6 +1133,153 @@
     "@id" : "https://purl.archive.org/geooutageonto/#Informatics"
   } ]
 }, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Forecast Model"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://www.nhc.noaa.gov/modelsummary.shtml"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://www.commoncoreontologies.org/ont00000853"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A weather forecast model or forecast aid whose output is recorded as model guidance (gro:forecastModel), such as the GFS global model, the HAFS hurricane model, Google DeepMind's AI ensemble, or a consensus of several models, identified by its ATCF technique (gro:atcfTechnique, e.g. 'AVNO'). A model's run and its interpolated (early) version are separate forecast models, linked by gro:interpolatedFrom, because they become available at different times. Described by its kind (gro:forecastModelKind) and whether it is an early model (gro:earlyModel)."
+  } ],
+  "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain" : [ {
+    "@id" : "https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"
+  } ],
+  "https://purl.archive.org/geooutageonto/#inDomain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#Environmental"
+  } ],
+  "https://purl.archive.org/geooutageonto/#inSubDomain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#Meteorology"
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Forecast Model Kind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://www.commoncoreontologies.org/ont00000853"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A kind of forecast model, such as a global or regional hurricane dynamical model, a machine-learning (AI) model, an ensemble mean, a consensus aid, or a statistical model, so that model guidance can be compared by kind. A fixed vocabulary; see the gro:ForecastModelKind individuals."
+  } ],
+  "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain" : [ {
+    "@id" : "https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"
+  } ],
+  "https://purl.archive.org/geooutageonto/#inDomain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#Environmental"
+  } ],
+  "https://purl.archive.org/geooutageonto/#inSubDomain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#Meteorology"
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Consensus Aid"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A forecast combined from the forecasts of several models, as a simple average or with corrections for their past errors, such as TVCN, IVCN, or HCCA."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Ensemble Mean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "The mean of the storm positions and intensities forecast by the members of a model's ensemble, such as the GEFS mean."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Global Dynamical Model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A numerical weather prediction model of the whole atmosphere, such as the GFS, the Canadian model, or NAVGEM."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Machine-Learning Model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A weather forecast model trained on past analyses rather than solving the equations of the atmosphere (an AI model), such as Google DeepMind's cyclone ensemble, GraphCast, or GenCast."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Regional Hurricane Model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A high-resolution numerical model run on a moving grid around one storm, such as HAFS, HWRF, HMON, or COAMPS-TC."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Statistical Model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A forecast from statistical relations with climatology, persistence, or environmental predictors, such as SHIPS and LGEM for intensity, or the climatology and persistence baselines used to measure forecast skill."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Trajectory Model"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A track forecast that moves the storm with the winds of a layer of the atmosphere from a dynamical model, such as the Beta and Advection Models."
+  } ]
+}, {
   "@id" : "https://purl.archive.org/geooutageonto/#ForecastRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -1124,7 +1291,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "A record of a forecast: a statement, issued at gro:sourceIssuedAt, of what will be the case at a later time, which for most forecasts is the target time gro:recordDateTime, gro:forecastLeadHours ahead (for a restoration estimate, the estimated restoration times). Official forecasts, such as an NHC forecast point or a utility's estimated restoration time, name their source through gro:isMemberOfDataset; forecasts made by the knowledge graph or an agent state their method (gro:forecastMethod). A forecast is never changed by what later happened: it remains the forecast that was made, and is superseded only by a later forecast for the same target (see gro:supersedes)."
+    "@value" : "A record of a forecast: a statement, issued at gro:sourceIssuedAt, of what will be the case at a later time, which for most forecasts is the target time gro:recordDateTime, gro:forecastLeadHours ahead (for a restoration estimate, the estimated restoration times). Official forecasts, such as an NHC forecast point or a utility's estimated restoration time, name their source through gro:isMemberOfDataset; model guidance names its model (gro:forecastModel); forecasts made by the knowledge graph or an agent state their method (gro:forecastMethod). A forecast is never changed by what later happened: it remains the forecast that was made, and is superseded only by a later forecast from the same issuer for the same slot, which its class's gro:supersessionKey defines (for a hurricane forecast point, the same lead time; for an outage forecast, the same target time; see gro:supersedes)."
   } ],
   "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"
@@ -1394,7 +1561,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "One forecast point of a tropical cyclone advisory: the storm's forecast position (gro:lat, gro:lon), maximum sustained wind (gro:maxSustainedWindSpeed), category (gro:hurricaneCategory), and status (gro:status) at a future time (gro:recordDateTime), gro:forecastLeadHours after the advisory that issued it (gro:sourceIssuedAt; linked from the advisory by gro:hasForecastRecord). The forecast for the same storm and time from a later advisory supersedes it."
+    "@value" : "One forecast point for a tropical cyclone: the storm's forecast position (gro:lat, gro:lon), maximum sustained wind (gro:maxSustainedWindSpeed), minimum pressure (gro:minPressure), category (gro:hurricaneCategory), and status (gro:status) at a future time (gro:recordDateTime), gro:forecastLeadHours after its base time (gro:forecastBaseTime). Either an official forecast point of an NHC advisory (member of the NHC forecasts dataset, linked from the advisory by gro:hasForecastRecord), or a point of a numerical or AI weather model's forecast for the storm (model guidance, naming its model by gro:forecastModel), issued when the source made it available (gro:sourceIssuedAt). The point with the same lead time from the same issuer's next advisory or model run supersedes it, so the current points of an issuer are its latest forecast; official forecasts and each model's forecasts are kept side by side. A point with gro:forecastDissipated true has no position: the issuer forecasts no storm at that time, and the point is recorded so that it still supersedes the issuer's earlier point for the same lead time."
   } ],
   "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"
@@ -1408,11 +1575,13 @@
   "https://purl.archive.org/geooutageonto/#supersessionKey" : [ {
     "@id" : "https://purl.archive.org/geooutageonto/#describesEvent"
   }, {
+    "@id" : "https://purl.archive.org/geooutageonto/#forecastLeadHours"
+  }, {
     "@id" : "https://purl.archive.org/geooutageonto/#forecastMethod"
   }, {
-    "@id" : "https://purl.archive.org/geooutageonto/#isMemberOfDataset"
+    "@id" : "https://purl.archive.org/geooutageonto/#forecastModel"
   }, {
-    "@id" : "https://purl.archive.org/geooutageonto/#recordDateTime"
+    "@id" : "https://purl.archive.org/geooutageonto/#isMemberOfDataset"
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#HurricaneObservationEntity",
@@ -1451,10 +1620,13 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs."
+    "@value" : "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs. The storm's first best-track point also retires its other operational points (gro:retires, gro:finalizationScope), such as those at advisory times between the 6-hourly best-track times."
   } ],
   "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"
+  } ],
+  "https://purl.archive.org/geooutageonto/#finalizationScope" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#describesEvent"
   } ],
   "https://purl.archive.org/geooutageonto/#inDomain" : [ {
     "@id" : "https://purl.archive.org/geooutageonto/#Environmental"
@@ -3049,7 +3221,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "A rank of how far a record's source is trusted when records conflict, from finalized official records (gro:tierRank 1) through live official reports, official forecasts, and news, to records an agent derived or forecast (gro:tierRank 5); lower is more trusted. Decides which record supersedes which (see gro:supersedes). Records that the GeoResilienceKG pipeline derives deterministically from other records take the tier of their sources. A fixed vocabulary; see the gro:TrustTier individuals."
+    "@value" : "A rank of how far a record's source is trusted when records conflict, from finalized official records (gro:tierRank 1) through live official reports, official forecasts, model guidance, and news, to records an agent derived or forecast (gro:tierRank 6); lower is more trusted. Decides which record supersedes which (see gro:supersedes). Records that the GeoResilienceKG pipeline derives deterministically from other records take the tier of their sources. A fixed vocabulary; see the gro:TrustTier individuals."
   } ],
   "https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain" : [ {
     "@id" : "https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"
@@ -3073,7 +3245,25 @@
   } ],
   "https://purl.archive.org/geooutageonto/#tierRank" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "5"
+    "@value" : "6"
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#TrustTierModelGuidance",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#TrustTier"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Model Guidance"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "Output of a numerical or AI weather forecast model, or of an aid that combines models, such as the GFS, HAFS, or Google DeepMind track and intensity forecasts in the NHC's ATCF a-decks: what forecasters use to make an official forecast, not an official forecast itself. Each model's forecasts are kept in their own slots (gro:forecastModel), so they do not compete with the official forecast."
+  } ],
+  "https://purl.archive.org/geooutageonto/#tierRank" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "4"
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#TrustTierNews",
@@ -3091,7 +3281,7 @@
   } ],
   "https://purl.archive.org/geooutageonto/#tierRank" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "4"
+    "@value" : "5"
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#TrustTierOfficialForecast",
@@ -3270,7 +3460,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#accountsOut",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid96"
+    "@id" : "_:genid102"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -3287,7 +3477,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#accountsServed",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid100"
+    "@id" : "_:genid106"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -3304,7 +3494,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#acquisitionDateTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid104"
+    "@id" : "_:genid110"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -3355,7 +3545,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#asWKT",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid107"
+    "@id" : "_:genid113"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -3427,6 +3617,26 @@
     "@id" : "https://purl.archive.org/geooutageonto/#GenerationAndStorage"
   } ]
 }, {
+  "@id" : "https://purl.archive.org/geooutageonto/#atcfTechnique",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ATCF Technique"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://www.nhc.noaa.gov/modelsummary.shtml"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "The forecast model's technique identifier in the Automated Tropical Cyclone Forecasting System (ATCF), as in the NHC's a-deck files, e.g. 'AVNO' for the GFS, 'AVNI' for its interpolated version, or 'GDMI' for the interpolated Google DeepMind ensemble mean."
+  } ]
+}, {
   "@id" : "https://purl.archive.org/geooutageonto/#azimuthAngle",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -3447,7 +3657,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#balancingAuthorityCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid110"
+    "@id" : "_:genid116"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -4191,7 +4401,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#detectionMethod",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid114"
+    "@id" : "_:genid120"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -4203,6 +4413,23 @@
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
     "@value" : "A short description of how a derived outage event, restoration event, or asset impact was computed: the source data and the thresholds, gap tolerances, buffers, or time windows applied (e.g., 'EAGLE-I readings with at least 1000 customers out; readings more than 3 hours apart start a new event'), so derived values can be interpreted and reproduced."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#earlyModel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Early Model"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "True for an early model: one whose forecast is available within a few hours of its base time, in time for the advisory based on the same synoptic time, such as an interpolated model, a consensus, or a statistical model. False for a late model, such as a dynamical model run, whose output arrives too late for that advisory and is used, interpolated, for the next."
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#eiaUtilityId",
@@ -4259,7 +4486,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#estimatedRestoration",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid118"
+    "@id" : "_:genid124"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -4502,6 +4729,20 @@
     "@value" : "Whether the fatality was a direct ('D') or indirect ('I') result of the storm event (FATALITY_TYPE)."
   } ]
 }, {
+  "@id" : "https://purl.archive.org/geooutageonto/#finalizationScope",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "finalization scope"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#retires"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record's slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm's HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point."
+  } ]
+}, {
   "@id" : "https://purl.archive.org/geooutageonto/#fineParticulateMatter",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -4582,6 +4823,40 @@
     "@id" : "https://purl.archive.org/geooutageonto/#Outage"
   } ]
 }, {
+  "@id" : "https://purl.archive.org/geooutageonto/#forecastBaseTime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastRecord"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Forecast Base Time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "The time, in UTC, that a forecast's lead time (gro:forecastLeadHours) counts from: the initial time of a model run (its cycle, e.g. 2022-09-28T12:00Z for the 12Z GFS), or the synoptic time an NHC advisory's forecast is based on (00, 06, 12, or 18Z, before the advisory is issued). Earlier than the forecast's issue time (gro:sourceIssuedAt), which is when the forecast became available."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#forecastDissipated",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#HurricaneForecastRecord"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Forecast Dissipated"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "True on a hurricane forecast point that gives no storm at its time: the issuer forecasts that the storm will have dissipated by then (an NHC advisory's 'DISSIPATED', or a forecast time the advisory leaves out, since an NHC forecast covers five days), or a model run no longer tracks the storm at a lead time its earlier runs reached. Such a point has no position or intensity. It is recorded so that it supersedes the issuer's earlier point for the same lead time (see gro:supersessionKey), and the issuer's current forecast is always its latest one."
+  } ]
+}, {
   "@id" : "https://purl.archive.org/geooutageonto/#forecastLeadHours",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -4596,7 +4871,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "How many hours after its issue time (gro:sourceIssuedAt) a forecast's target time (gro:recordDateTime) is, as the source labels it, e.g. the 12, 24, 36, 48, 60, 72, 96, and 120 hour points of an NHC forecast."
+    "@value" : "How many hours after its base time (gro:forecastBaseTime) a forecast's target time (gro:recordDateTime) is, as the source labels it, e.g. the 12, 24, 36, 48, 60, 72, 96, and 120 hour points of an NHC forecast, which count from the synoptic time before the advisory, or the forecast hour of a model run. For a forecast without a base time, counted from its issue time (gro:sourceIssuedAt)."
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#forecastMethod",
@@ -4614,6 +4889,40 @@
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
     "@value" : "How a forecast made by the knowledge graph or an agent was produced: the model or method, its inputs, and its settings (e.g., 'analog: median outage curve of the 5 past storms most similar in category and landfall distance'), so it can be interpreted and reproduced. Official forecasts name their source through gro:isMemberOfDataset instead."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#forecastModel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastRecord"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "forecast model"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "Links a forecast from model guidance to the model or forecast aid that produced it (e.g., the GFS or HAFS-A). Part of the slot of a hurricane forecast point (gro:supersessionKey), so each model's latest run is current alongside the official forecast."
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#forecastModelKind",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "forecast model kind"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModelKind"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "The kind of a forecast model, e.g. machine learning or regional hurricane model. Multi-valued when a model is of several kinds, such as the mean of an AI ensemble."
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#fuelSwitchingLimit",
@@ -5379,7 +5688,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#hourlyDemand",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid122"
+    "@id" : "_:genid128"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5413,7 +5722,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#hourlyNetGeneration",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid125"
+    "@id" : "_:genid131"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5487,7 +5796,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#hurricaneId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid128"
+    "@id" : "_:genid134"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -5719,6 +6028,23 @@
   } ],
   "https://purl.archive.org/geooutageonto/#inSubDomain" : [ {
     "@id" : "https://purl.archive.org/geooutageonto/#TransmissionAndDistribution"
+  } ]
+}, {
+  "@id" : "https://purl.archive.org/geooutageonto/#interpolatedFrom",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "interpolated from"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#ForecastModel"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "Links an interpolated (early) forecast model to the late model it is made from: the late model's previous run, shifted and adjusted to the storm's current position and intensity (e.g., AVNI from AVNO)."
   } ]
 }, {
   "@id" : "https://purl.archive.org/geooutageonto/#isBifacial",
@@ -6900,7 +7226,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#peakCustomersOut",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid132"
+    "@id" : "_:genid138"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -6974,7 +7300,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#plantCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid135"
+    "@id" : "_:genid141"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -6991,7 +7317,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#plantName",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid138"
+    "@id" : "_:genid144"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7280,7 +7606,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#recordedAt",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid141"
+    "@id" : "_:genid147"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7633,6 +7959,28 @@
     "@value" : "The year a retired generator (gro:operatingStatus 'RE') was taken out of service, from the 'Retired and Canceled' sheets of the EIA-860 generator schedules. Distinct from gro:plannedRetirementYear, which is a scheduled future retirement."
   } ]
 }, {
+  "@id" : "https://purl.archive.org/geooutageonto/#retires",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "_:genid83"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "retires"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "_:genid86"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://purl.archive.org/geooutageonto/#finalizationScope"
+  }, {
+    "@id" : "https://purl.archive.org/geooutageonto/#supersedes"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "Links a finalized record (gro:TrustTierOfficialRecord) to a less trusted record of the same class and finalization scope (gro:finalizationScope) that stopped being current when the finalized record was recorded, without being in its slot: for example, a storm's first HURDAT2 best-track point and an operational track point from an NHC advisory at a time for which the best track has no point. Written with the finalized record, together with gro:supersededAt on the retired record. The retired record is kept."
+  } ]
+}, {
   "@id" : "https://purl.archive.org/geooutageonto/#saidiWithMED",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -7772,7 +8120,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#sourceDownloadUrl",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid83"
+    "@id" : "_:genid89"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7795,7 +8143,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#sourceIssuedAt",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid144"
+    "@id" : "_:genid150"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7866,7 +8214,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#status",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid147"
+    "@id" : "_:genid153"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -8164,7 +8512,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#supersededAt",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid150"
+    "@id" : "_:genid156"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -8184,14 +8532,14 @@
   "@id" : "https://purl.archive.org/geooutageonto/#supersedes",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid86"
+    "@id" : "_:genid92"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "supersedes"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "_:genid89"
+    "@id" : "_:genid95"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
     "@id" : "http://www.w3.org/ns/prov#wasRevisionOf"
@@ -8541,7 +8889,7 @@
   "@id" : "https://purl.archive.org/geooutageonto/#trustTier",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid92"
+    "@id" : "_:genid98"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",

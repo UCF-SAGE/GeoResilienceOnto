@@ -31,7 +31,8 @@
 <ul>
 <li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#describesEvent</li>
 <li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#recordDateTime</li>
-<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs."@en</li>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs. The storm's first best-track point also retires its other operational points (gro:retires, gro:finalizationScope), such as those at advisory times between the 6-hourly best-track times."@en</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#finalizationScope> https://purl.archive.org/geooutageonto/#describesEvent</li>
 </ul>
 <ul>
 <li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A specific 6-hourly position and intensity record for a hurricane event."@en</li>
@@ -67,6 +68,16 @@
 </ul>
 </li>
 <li><a href="#EventLifecycleStage">https://purl.archive.org/geooutageonto/#EventLifecycleStage</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#ForecastModel">https://purl.archive.org/geooutageonto/#ForecastModel</a>
+<ul>
+<li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
+</ul>
+</li>
+<li><a href="#ForecastModelKind">https://purl.archive.org/geooutageonto/#ForecastModelKind</a>
 <ul>
 <li>Added: SubClass of https://www.commoncoreontologies.org/ont00000853</li>
 </ul>
@@ -191,6 +202,18 @@
 <li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
 </ul>
 </li>
+<li><a href="#forecastModel">https://purl.archive.org/geooutageonto/#forecastModel</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ForecastModel</li>
+</ul>
+</li>
+<li><a href="#forecastModelKind">https://purl.archive.org/geooutageonto/#forecastModelKind</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#ForecastModel</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ForecastModelKind</li>
+</ul>
+</li>
 <li><a href="#generatedByAgentStep">https://purl.archive.org/geooutageonto/#generatedByAgentStep</a>
 <ul>
 <li>Added: Range http://www.w3.org/ns/prov#Entity</li>
@@ -201,6 +224,12 @@
 <ul>
 <li>Added: Range https://purl.archive.org/geooutageonto/#HurricaneForecastRecord</li>
 <li>Added: domain https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord</li>
+</ul>
+</li>
+<li><a href="#interpolatedFrom">https://purl.archive.org/geooutageonto/#interpolatedFrom</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ForecastModel</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#ForecastModel</li>
 </ul>
 </li>
 <li><a href="#lifecycleStage">https://purl.archive.org/geooutageonto/#lifecycleStage</a>
@@ -219,6 +248,12 @@
 <ul>
 <li>Added: domain Union of (https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord, https://purl.archive.org/geooutageonto/#RestorationEventRecord)</li>
 <li>Added: Range https://purl.archive.org/geooutageonto/#RestorationStatus</li>
+</ul>
+</li>
+<li><a href="#retires">https://purl.archive.org/geooutageonto/#retires</a>
+<ul>
+<li>Added: Range Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
+<li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
 </ul>
 </li>
 <li><a href="#supersedes">https://purl.archive.org/geooutageonto/#supersedes</a>
@@ -326,6 +361,18 @@
 <li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
 </ul>
 </li>
+<li><a href="#atcfTechnique">https://purl.archive.org/geooutageonto/#atcfTechnique</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ForecastModel</li>
+</ul>
+</li>
+<li><a href="#earlyModel">https://purl.archive.org/geooutageonto/#earlyModel</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ForecastModel</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+</ul>
+</li>
 <li><a href="#estimatedRestorationEarliest">https://purl.archive.org/geooutageonto/#estimatedRestorationEarliest</a>
 <ul>
 <li>Added: Domain https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord</li>
@@ -336,6 +383,18 @@
 <ul>
 <li>Added: Domain https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord</li>
 <li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+</ul>
+</li>
+<li><a href="#forecastBaseTime">https://purl.archive.org/geooutageonto/#forecastBaseTime</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#dateTime</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#ForecastRecord</li>
+</ul>
+</li>
+<li><a href="#forecastDissipated">https://purl.archive.org/geooutageonto/#forecastDissipated</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#HurricaneForecastRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
 </ul>
 </li>
 <li><a href="#forecastLeadHours">https://purl.archive.org/geooutageonto/#forecastLeadHours</a>

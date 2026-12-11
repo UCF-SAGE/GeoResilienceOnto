@@ -59,6 +59,12 @@
 # https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain
 <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# https://purl.archive.org/geooutageonto/#finalizationScope
+<https://purl.archive.org/geooutageonto/#finalizationScope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://purl.archive.org/geooutageonto/#finalizationScope> <http://www.w3.org/2000/01/rdf-schema#label> "finalization scope"@en .
+<https://purl.archive.org/geooutageonto/#finalizationScope> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://purl.archive.org/geooutageonto/#retires> .
+<https://purl.archive.org/geooutageonto/#finalizationScope> <http://www.w3.org/2004/02/skos/core#definition> "Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record's slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm's HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point."@en .
+# 
 # https://purl.archive.org/geooutageonto/#inDomain
 <https://purl.archive.org/geooutageonto/#inDomain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <https://purl.archive.org/geooutageonto/#inDomain> <http://www.w3.org/2000/01/rdf-schema#label> "in domain"@en .
@@ -340,6 +346,20 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://purl.archive.org/geooutageonto/#forEvent> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#EnergyInfrastructure> .
 <https://purl.archive.org/geooutageonto/#forEvent> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Outage> .
 # 
+# https://purl.archive.org/geooutageonto/#forecastModel
+<https://purl.archive.org/geooutageonto/#forecastModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#forecastModel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastRecord> .
+<https://purl.archive.org/geooutageonto/#forecastModel> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#ForecastModel> .
+<https://purl.archive.org/geooutageonto/#forecastModel> <http://www.w3.org/2000/01/rdf-schema#label> "forecast model"@en .
+<https://purl.archive.org/geooutageonto/#forecastModel> <http://www.w3.org/2004/02/skos/core#definition> "Links a forecast from model guidance to the model or forecast aid that produced it (e.g., the GFS or HAFS-A). Part of the slot of a hurricane forecast point (gro:supersessionKey), so each model's latest run is current alongside the official forecast."@en .
+# 
+# https://purl.archive.org/geooutageonto/#forecastModelKind
+<https://purl.archive.org/geooutageonto/#forecastModelKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#forecastModelKind> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastModel> .
+<https://purl.archive.org/geooutageonto/#forecastModelKind> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#forecastModelKind> <http://www.w3.org/2000/01/rdf-schema#label> "forecast model kind"@en .
+<https://purl.archive.org/geooutageonto/#forecastModelKind> <http://www.w3.org/2004/02/skos/core#definition> "The kind of a forecast model, e.g. machine learning or regional hurricane model. Multi-valued when a model is of several kinds, such as the mean of an AI ensemble."@en .
+# 
 # https://purl.archive.org/geooutageonto/#generatedByAgentStep
 <https://purl.archive.org/geooutageonto/#generatedByAgentStep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://purl.archive.org/geooutageonto/#generatedByAgentStep> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid25 .
@@ -605,6 +625,13 @@ _:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://purl.archive.org/geooutageonto/#interconnectedViaLine> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#EnergyInfrastructure> .
 <https://purl.archive.org/geooutageonto/#interconnectedViaLine> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#TransmissionAndDistribution> .
 # 
+# https://purl.archive.org/geooutageonto/#interpolatedFrom
+<https://purl.archive.org/geooutageonto/#interpolatedFrom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#interpolatedFrom> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastModel> .
+<https://purl.archive.org/geooutageonto/#interpolatedFrom> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#ForecastModel> .
+<https://purl.archive.org/geooutageonto/#interpolatedFrom> <http://www.w3.org/2000/01/rdf-schema#label> "interpolated from"@en .
+<https://purl.archive.org/geooutageonto/#interpolatedFrom> <http://www.w3.org/2004/02/skos/core#definition> "Links an interpolated (early) forecast model to the late model it is made from: the late model's previous run, shifted and adjusted to the storm's current position and intensity (e.g., AVNI from AVNO)."@en .
+# 
 # https://purl.archive.org/geooutageonto/#isMemberOfDataset
 <https://purl.archive.org/geooutageonto/#isMemberOfDataset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://purl.archive.org/geooutageonto/#isMemberOfDataset> <http://www.w3.org/2002/07/owl#inverseOf> <http://purl.obolibrary.org/obo/BFO_0000115> .
@@ -853,11 +880,9 @@ _:genid80 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://purl.archive.org/geooutageonto/#restorationStatus> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#EnergyInfrastructure> .
 <https://purl.archive.org/geooutageonto/#restorationStatus> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Outage> .
 # 
-# https://purl.archive.org/geooutageonto/#sourceDownloadUrl
-<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.commoncoreontologies.org/ont00001879> .
-<https://www.commoncoreontologies.org/ont00001879> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid83 .
+# https://purl.archive.org/geooutageonto/#retires
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid83 .
 _:genid83 <http://www.w3.org/2002/07/owl#unionOf> _:genid85 .
 _:genid85 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid84 .
 _:genid84 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
@@ -866,6 +891,33 @@ _:genid84 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 _:genid85 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
 _:genid85 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid83 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/2000/01/rdf-schema#range> _:genid86 .
+_:genid86 <http://www.w3.org/2002/07/owl#unionOf> _:genid88 .
+_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid87 .
+_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid86 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/2000/01/rdf-schema#label> "retires"@en .
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://purl.archive.org/geooutageonto/#finalizationScope> .
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://purl.archive.org/geooutageonto/#supersedes> .
+<https://purl.archive.org/geooutageonto/#retires> <http://www.w3.org/2004/02/skos/core#definition> "Links a finalized record (gro:TrustTierOfficialRecord) to a less trusted record of the same class and finalization scope (gro:finalizationScope) that stopped being current when the finalized record was recorded, without being in its slot: for example, a storm's first HURDAT2 best-track point and an operational track point from an NHC advisory at a time for which the best track has no point. Written with the finalized record, together with gro:supersededAt on the retired record. The retired record is kept."@en .
+# 
+# https://purl.archive.org/geooutageonto/#sourceDownloadUrl
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.commoncoreontologies.org/ont00001879> .
+<https://www.commoncoreontologies.org/ont00001879> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid89 .
+_:genid89 <http://www.w3.org/2002/07/owl#unionOf> _:genid91 .
+_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid90 .
+_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid89 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.commoncoreontologies.org/ont00000686> .
 <https://www.commoncoreontologies.org/ont00000686> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#sourceDownloadUrl> <http://www.w3.org/2000/01/rdf-schema#label> "Source Download URL"@en .
@@ -883,42 +935,42 @@ _:genid83 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://purl.archive.org/geooutageonto/#supersedes
 <https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid86 .
-_:genid86 <http://www.w3.org/2002/07/owl#unionOf> _:genid88 .
-_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid87 .
-_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
-_:genid87 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
-_:genid88 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid86 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2000/01/rdf-schema#range> _:genid89 .
-_:genid89 <http://www.w3.org/2002/07/owl#unionOf> _:genid91 .
-_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid90 .
-_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
-_:genid90 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
-_:genid91 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid89 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid92 .
+_:genid92 <http://www.w3.org/2002/07/owl#unionOf> _:genid94 .
+_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid93 .
+_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid92 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2000/01/rdf-schema#range> _:genid95 .
+_:genid95 <http://www.w3.org/2002/07/owl#unionOf> _:genid97 .
+_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid96 .
+_:genid96 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid96 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid96 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid95 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2000/01/rdf-schema#label> "supersedes"@en .
 <https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.w3.org/ns/prov#wasRevisionOf> .
 <https://purl.archive.org/geooutageonto/#supersedes> <http://www.w3.org/2004/02/skos/core#definition> "Links a record to the record it replaced as the knowledge graph's current record for the same slot (the same event and, where it applies, the same time, area, and issuer; see the rules above): a newer report, a record from a more trusted source, or a recompiled summary. Written with the new record, together with gro:supersededAt on the old one. The old record is kept: to see what was known at a past time, query by gro:recordedAt and gro:supersededAt."@en .
 # 
 # https://purl.archive.org/geooutageonto/#trustTier
 <https://purl.archive.org/geooutageonto/#trustTier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://purl.archive.org/geooutageonto/#trustTier> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid92 .
-_:genid92 <http://www.w3.org/2002/07/owl#unionOf> _:genid95 .
-_:genid95 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid94 .
-_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid93 .
-_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#Dataset> .
-_:genid93 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
-_:genid94 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid95 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
-_:genid95 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid92 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#trustTier> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid98 .
+_:genid98 <http://www.w3.org/2002/07/owl#unionOf> _:genid101 .
+_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid100 .
+_:genid100 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid99 .
+_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#Dataset> .
+_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid100 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid100 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#trustTier> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.archive.org/geooutageonto/#TrustTier> .
 <https://purl.archive.org/geooutageonto/#trustTier> <http://www.w3.org/2000/01/rdf-schema#label> "trust tier"@en .
 <https://purl.archive.org/geooutageonto/#trustTier> <http://www.w3.org/2004/02/skos/core#definition> "The trust tier of a record's source, which decides whether it can supersede another record (see the rules above gro:supersedes). Stated on a dataset (gro:Dataset), it applies to the dataset's members; stated on a record, it applies to that record and takes precedence over its dataset's tier."@en .
@@ -938,51 +990,51 @@ _:genid92 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://purl.archive.org/geooutageonto/#accountsOut
 <https://purl.archive.org/geooutageonto/#accountsOut> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#accountsOut> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid96 .
-_:genid96 <http://www.w3.org/2002/07/owl#unionOf> _:genid99 .
-_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid98 .
-_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid97 .
-_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord> .
-_:genid97 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerOutageReport> .
-_:genid98 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#CountyOutageReportRecord> .
-_:genid99 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid96 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#accountsOut> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid102 .
+_:genid102 <http://www.w3.org/2002/07/owl#unionOf> _:genid105 .
+_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid104 .
+_:genid104 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid103 .
+_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord> .
+_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid104 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerOutageReport> .
+_:genid104 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#CountyOutageReportRecord> .
+_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid102 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#accountsOut> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://purl.archive.org/geooutageonto/#accountsOut> <http://www.w3.org/2000/01/rdf-schema#label> "Accounts Out"@en .
 <https://purl.archive.org/geooutageonto/#accountsOut> <http://www.w3.org/2004/02/skos/core#definition> "The number of customer accounts without power at the time of a power outage report (the source's 'Current Number Out' or 'Total Accounts Without Power'), for the same area and utilities as gro:accountsServed. Absent when the report left the cell blank."@en .
 # 
 # https://purl.archive.org/geooutageonto/#accountsServed
 <https://purl.archive.org/geooutageonto/#accountsServed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#accountsServed> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid100 .
-_:genid100 <http://www.w3.org/2002/07/owl#unionOf> _:genid103 .
-_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid102 .
-_:genid102 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid101 .
-_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord> .
-_:genid101 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid102 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerOutageReport> .
-_:genid102 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#CountyOutageReportRecord> .
-_:genid103 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid100 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#accountsServed> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid106 .
+_:genid106 <http://www.w3.org/2002/07/owl#unionOf> _:genid109 .
+_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid108 .
+_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid107 .
+_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord> .
+_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerOutageReport> .
+_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#CountyOutageReportRecord> .
+_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid106 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#accountsServed> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://purl.archive.org/geooutageonto/#accountsServed> <http://www.w3.org/2000/01/rdf-schema#label> "Accounts Served"@en .
 <https://purl.archive.org/geooutageonto/#accountsServed> <http://www.w3.org/2004/02/skos/core#definition> "The number of customer accounts that a power outage report states are served in the area of the row: by one utility in one county (gro:UtilityOutageReportRecord), by all utilities in a county (gro:CountyOutageReportRecord), or over all counties a report lists (gro:PowerOutageReport). The denominator for the share of accounts without power (gro:accountsOut)."@en .
 # 
 # https://purl.archive.org/geooutageonto/#acquisitionDateTime
 <https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid104 .
-_:genid104 <http://www.w3.org/2002/07/owl#unionOf> _:genid106 .
-_:genid106 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid105 .
-_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
-_:genid105 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid106 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#OutageMap> .
-_:genid106 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid104 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid110 .
+_:genid110 <http://www.w3.org/2002/07/owl#unionOf> _:genid112 .
+_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid111 .
+_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#SatelliteImage> .
+_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#OutageMap> .
+_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid110 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Acquisition DateTime"@en .
 <https://purl.archive.org/geooutageonto/#acquisitionDateTime> <http://www.w3.org/2004/02/skos/core#definition> "The date and time when a satellite image observation was acquired, or, for an outage map, the acquisition time of the NTL image it was derived from. For daily composites without a per-pixel observation time (e.g. Black Marble VNP46A2), this is the nominal overpass time at the county centroid (Suomi-NPP: 01:30 local solar time)."@en .
@@ -1003,15 +1055,15 @@ _:genid104 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#asWKT
 <https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid107 .
-_:genid107 <http://www.w3.org/2002/07/owl#unionOf> _:genid109 .
-_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid108 .
-_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#TransmissionLineGeometry> .
-_:genid108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry> .
-_:genid109 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid113 .
+_:genid113 <http://www.w3.org/2002/07/owl#unionOf> _:genid115 .
+_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid114 .
+_:genid114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#TransmissionLineGeometry> .
+_:genid114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#AdministrativeAreaGeometry> .
+_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opengis.net/ont/geosparql#wktLiteral> .
 <https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/2000/01/rdf-schema#label> "as WKT"@en .
 <https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.commoncoreontologies.org/ont00001765> .
@@ -1019,6 +1071,14 @@ _:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://purl.archive.org/geooutageonto/#asWKT> <http://www.w3.org/2004/02/skos/core#definition> "The Well-Known Text (WKT) serialization of an administrative area or transmission line geometry, encoded as a geosparql:wktLiteral in WGS 84 (CRS84) coordinate order. Defined by this ontology in place of geosparql:asWKT so that the property is anchored to a CCO Descriptive Information Content Entity domain rather than to the non-BFO-conformant geosparql:Geometry."@en .
 <https://purl.archive.org/geooutageonto/#asWKT> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
 <https://purl.archive.org/geooutageonto/#asWKT> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Geospatial> .
+# 
+# https://purl.archive.org/geooutageonto/#atcfTechnique
+<https://purl.archive.org/geooutageonto/#atcfTechnique> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#atcfTechnique> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastModel> .
+<https://purl.archive.org/geooutageonto/#atcfTechnique> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://purl.archive.org/geooutageonto/#atcfTechnique> <http://www.w3.org/2000/01/rdf-schema#label> "ATCF Technique"@en .
+<https://purl.archive.org/geooutageonto/#atcfTechnique> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.nhc.noaa.gov/modelsummary.shtml> .
+<https://purl.archive.org/geooutageonto/#atcfTechnique> <http://www.w3.org/2004/02/skos/core#definition> "The forecast model's technique identifier in the Automated Tropical Cyclone Forecasting System (ATCF), as in the NHC's a-deck files, e.g. 'AVNO' for the GFS, 'AVNI' for its interpolated version, or 'GDMI' for the interpolated Google DeepMind ensemble mean."@en .
 # 
 # https://purl.archive.org/geooutageonto/#azimuthAngle
 <https://purl.archive.org/geooutageonto/#azimuthAngle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -1029,18 +1089,18 @@ _:genid107 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#balancingAuthorityCode
 <https://purl.archive.org/geooutageonto/#balancingAuthorityCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#balancingAuthorityCode> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid110 .
-_:genid110 <http://www.w3.org/2002/07/owl#unionOf> _:genid113 .
-_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid112 .
-_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid111 .
-_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerPlantRecord> .
-_:genid111 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord> .
-_:genid112 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#BalancingAuthority> .
-_:genid113 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid110 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#balancingAuthorityCode> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid116 .
+_:genid116 <http://www.w3.org/2002/07/owl#unionOf> _:genid119 .
+_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid118 .
+_:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid117 .
+_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerPlantRecord> .
+_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord> .
+_:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#BalancingAuthority> .
+_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#balancingAuthorityCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#balancingAuthorityCode> <http://www.w3.org/2000/01/rdf-schema#label> "Balancing Authority Code"@en .
 <https://purl.archive.org/geooutageonto/#balancingAuthorityCode> <http://www.w3.org/2004/02/skos/core#definition> "The EIA code of a balancing authority (e.g., 'FPL', 'ERCO', 'PJM'): the identifier of a gro:BalancingAuthority, or, on a plant or generator record, the balancing authority the plant belongs to. Matches the respondent codes of the EIA-930 hourly grid data; generators are also linked to the authority directly by gro:inBalancingAuthority."@en .
@@ -1244,21 +1304,28 @@ _:genid110 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#detectionMethod
 <https://purl.archive.org/geooutageonto/#detectionMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#detectionMethod> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid114 .
-_:genid114 <http://www.w3.org/2002/07/owl#unionOf> _:genid117 .
-_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid116 .
-_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid115 .
-_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#RestorationEventRecord> .
-_:genid115 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#OutageEventRecord> .
-_:genid116 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#AssetImpact> .
-_:genid117 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#detectionMethod> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid120 .
+_:genid120 <http://www.w3.org/2002/07/owl#unionOf> _:genid123 .
+_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid122 .
+_:genid122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid121 .
+_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#RestorationEventRecord> .
+_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#OutageEventRecord> .
+_:genid122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#AssetImpact> .
+_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid120 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#detectionMethod> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#detectionMethod> <http://www.w3.org/2000/01/rdf-schema#label> "Detection Method"@en .
 <https://purl.archive.org/geooutageonto/#detectionMethod> <http://www.w3.org/2004/02/skos/core#definition> "A short description of how a derived outage event, restoration event, or asset impact was computed: the source data and the thresholds, gap tolerances, buffers, or time windows applied (e.g., 'EAGLE-I readings with at least 1000 customers out; readings more than 3 hours apart start a new event'), so derived values can be interpreted and reproduced."@en .
+# 
+# https://purl.archive.org/geooutageonto/#earlyModel
+<https://purl.archive.org/geooutageonto/#earlyModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#earlyModel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastModel> .
+<https://purl.archive.org/geooutageonto/#earlyModel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://purl.archive.org/geooutageonto/#earlyModel> <http://www.w3.org/2000/01/rdf-schema#label> "Early Model"@en .
+<https://purl.archive.org/geooutageonto/#earlyModel> <http://www.w3.org/2004/02/skos/core#definition> "True for an early model: one whose forecast is available within a few hours of its base time, in time for the advisory based on the same synoptic time, such as an interpolated model, a consensus, or a statistical model. False for a late model, such as a dynamical model run, whose output arrives too late for that advisory and is used, interpolated, for the next."@en .
 # 
 # https://purl.archive.org/geooutageonto/#eiaUtilityId
 <https://purl.archive.org/geooutageonto/#eiaUtilityId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -1283,18 +1350,18 @@ _:genid114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#estimatedRestoration
 <https://purl.archive.org/geooutageonto/#estimatedRestoration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#estimatedRestoration> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid118 .
-_:genid118 <http://www.w3.org/2002/07/owl#unionOf> _:genid121 .
-_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid120 .
-_:genid120 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid119 .
-_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord> .
-_:genid119 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid120 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord> .
-_:genid120 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#CountyOutageReportRecord> .
-_:genid121 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#estimatedRestoration> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid124 .
+_:genid124 <http://www.w3.org/2002/07/owl#unionOf> _:genid127 .
+_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid126 .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid125 .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#UtilityOutageReportRecord> .
+_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#EstimatedRestorationRecord> .
+_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#CountyOutageReportRecord> .
+_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid124 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#estimatedRestoration> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#estimatedRestoration> <http://www.w3.org/2000/01/rdf-schema#label> "Estimated Restoration"@en .
 <https://purl.archive.org/geooutageonto/#estimatedRestoration> <http://www.w3.org/2004/02/skos/core#definition> "The restoration estimate a power outage report gives for a utility in a county (or for a county), verbatim: hours until service is restored (e.g., '24', '<24', '>72', '>5 days') or a status ('TBD', 'Restored', 'Assessing Damage', 'Not Significantly Impacted', 'Unsafe and/or Inaccessible', 'Rebuild'). Kept as text because the reports mix hour counts, ranges, and statuses, and use footnote marks (e.g., '24*'). An estimated restoration record parsed from the row keeps the same text next to the times and status parsed from it (gro:estimatedRestorationEarliest, gro:estimatedRestorationLatest, gro:restorationStatus)."@en .
@@ -1390,12 +1457,26 @@ _:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/2000/01/rdf-schema#label> "FIPS Code"@en .
 <https://purl.archive.org/geooutageonto/#fipsCode> <http://www.w3.org/2004/02/skos/core#definition> "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."@en .
 # 
+# https://purl.archive.org/geooutageonto/#forecastBaseTime
+<https://purl.archive.org/geooutageonto/#forecastBaseTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#forecastBaseTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastRecord> .
+<https://purl.archive.org/geooutageonto/#forecastBaseTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.archive.org/geooutageonto/#forecastBaseTime> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast Base Time"@en .
+<https://purl.archive.org/geooutageonto/#forecastBaseTime> <http://www.w3.org/2004/02/skos/core#definition> "The time, in UTC, that a forecast's lead time (gro:forecastLeadHours) counts from: the initial time of a model run (its cycle, e.g. 2022-09-28T12:00Z for the 12Z GFS), or the synoptic time an NHC advisory's forecast is based on (00, 06, 12, or 18Z, before the advisory is issued). Earlier than the forecast's issue time (gro:sourceIssuedAt), which is when the forecast became available."@en .
+# 
+# https://purl.archive.org/geooutageonto/#forecastDissipated
+<https://purl.archive.org/geooutageonto/#forecastDissipated> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://purl.archive.org/geooutageonto/#forecastDissipated> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> .
+<https://purl.archive.org/geooutageonto/#forecastDissipated> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://purl.archive.org/geooutageonto/#forecastDissipated> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast Dissipated"@en .
+<https://purl.archive.org/geooutageonto/#forecastDissipated> <http://www.w3.org/2004/02/skos/core#definition> "True on a hurricane forecast point that gives no storm at its time: the issuer forecasts that the storm will have dissipated by then (an NHC advisory's 'DISSIPATED', or a forecast time the advisory leaves out, since an NHC forecast covers five days), or a model run no longer tracks the storm at a lead time its earlier runs reached. Such a point has no position or intensity. It is recorded so that it supersedes the issuer's earlier point for the same lead time (see gro:supersessionKey), and the issuer's current forecast is always its latest one."@en .
+# 
 # https://purl.archive.org/geooutageonto/#forecastLeadHours
 <https://purl.archive.org/geooutageonto/#forecastLeadHours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://purl.archive.org/geooutageonto/#forecastLeadHours> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.archive.org/geooutageonto/#ForecastRecord> .
 <https://purl.archive.org/geooutageonto/#forecastLeadHours> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://purl.archive.org/geooutageonto/#forecastLeadHours> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast Lead Hours"@en .
-<https://purl.archive.org/geooutageonto/#forecastLeadHours> <http://www.w3.org/2004/02/skos/core#definition> "How many hours after its issue time (gro:sourceIssuedAt) a forecast's target time (gro:recordDateTime) is, as the source labels it, e.g. the 12, 24, 36, 48, 60, 72, 96, and 120 hour points of an NHC forecast."@en .
+<https://purl.archive.org/geooutageonto/#forecastLeadHours> <http://www.w3.org/2004/02/skos/core#definition> "How many hours after its base time (gro:forecastBaseTime) a forecast's target time (gro:recordDateTime) is, as the source labels it, e.g. the 12, 24, 36, 48, 60, 72, 96, and 120 hour points of an NHC forecast, which count from the synoptic time before the advisory, or the forecast hour of a model run. For a forecast without a base time, counted from its issue time (gro:sourceIssuedAt)."@en .
 # 
 # https://purl.archive.org/geooutageonto/#forecastMethod
 <https://purl.archive.org/geooutageonto/#forecastMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -1584,15 +1665,15 @@ _:genid118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#hourlyDemand
 <https://purl.archive.org/geooutageonto/#hourlyDemand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#hourlyDemand> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid122 .
-_:genid122 <http://www.w3.org/2002/07/owl#unionOf> _:genid124 .
-_:genid124 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid123 .
-_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#SubregionDemandRecord> .
-_:genid123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid124 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord> .
-_:genid124 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#hourlyDemand> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid128 .
+_:genid128 <http://www.w3.org/2002/07/owl#unionOf> _:genid130 .
+_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid129 .
+_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#SubregionDemandRecord> .
+_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord> .
+_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid128 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#hourlyDemand> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://purl.archive.org/geooutageonto/#hourlyDemand> <http://www.w3.org/2000/01/rdf-schema#label> "Hourly Demand (MWh)"@en .
 <https://purl.archive.org/geooutageonto/#hourlyDemand> <http://www.w3.org/2004/02/skos/core#definition> "Electricity demand in megawatt-hours for the hour: the electricity consumed within the balancing authority, region, or subregion, including losses (EIA-930 metric 'D'). Sharp drops during an event indicate load lost to outages."@en .
@@ -1606,15 +1687,15 @@ _:genid122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#hourlyNetGeneration
 <https://purl.archive.org/geooutageonto/#hourlyNetGeneration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#hourlyNetGeneration> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid125 .
-_:genid125 <http://www.w3.org/2002/07/owl#unionOf> _:genid127 .
-_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid126 .
-_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GenerationByEnergySourceRecord> .
-_:genid126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord> .
-_:genid127 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#hourlyNetGeneration> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid131 .
+_:genid131 <http://www.w3.org/2002/07/owl#unionOf> _:genid133 .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid132 .
+_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GenerationByEnergySourceRecord> .
+_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#BalancingAuthorityHourlyRecord> .
+_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#hourlyNetGeneration> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://purl.archive.org/geooutageonto/#hourlyNetGeneration> <http://www.w3.org/2000/01/rdf-schema#label> "Hourly Net Generation (MWh)"@en .
 <https://purl.archive.org/geooutageonto/#hourlyNetGeneration> <http://www.w3.org/2004/02/skos/core#definition> "Net generation in megawatt-hours for the hour from generators in the balancing authority or region (EIA-930 metric 'NG'), either in total or, on a gro:GenerationByEnergySourceRecord, from one energy source. Can be negative for storage that is charging."@en .
@@ -1635,18 +1716,18 @@ _:genid125 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#hurricaneId
 <https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid128 .
-_:genid128 <http://www.w3.org/2002/07/owl#unionOf> _:genid131 .
-_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid130 .
-_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid129 .
-_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#TropicalCyclone> .
-_:genid129 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneEventRecord> .
-_:genid130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord> .
-_:genid131 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid128 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid134 .
+_:genid134 <http://www.w3.org/2002/07/owl#unionOf> _:genid137 .
+_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid136 .
+_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid135 .
+_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#TropicalCyclone> .
+_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneEventRecord> .
+_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord> .
+_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2000/01/rdf-schema#label> "Storm ID"@en .
 <https://purl.archive.org/geooutageonto/#hurricaneId> <http://www.w3.org/2004/02/skos/core#definition> "The official NHC storm identifier, e.g. AL092021: a two-letter basin code (AL = Atlantic, EP = eastern Pacific, CP = central Pacific), the storm's sequence number within that season, and the four-digit year. NHC advisories (as the ATCF identifier) and HURDAT2 use the same identifier, so it joins a storm's live and finalized records and identifies the gro:TropicalCyclone they describe."@en .
@@ -2065,15 +2146,15 @@ _:genid128 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#peakCustomersOut
 <https://purl.archive.org/geooutageonto/#peakCustomersOut> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#peakCustomersOut> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid132 .
-_:genid132 <http://www.w3.org/2002/07/owl#unionOf> _:genid134 .
-_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid133 .
-_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#RestorationEventRecord> .
-_:genid133 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#OutageEventRecord> .
-_:genid134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#peakCustomersOut> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid138 .
+_:genid138 <http://www.w3.org/2002/07/owl#unionOf> _:genid140 .
+_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid139 .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#RestorationEventRecord> .
+_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#OutageEventRecord> .
+_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#peakCustomersOut> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://purl.archive.org/geooutageonto/#peakCustomersOut> <http://www.w3.org/2000/01/rdf-schema#label> "Peak Customers Out"@en .
 <https://purl.archive.org/geooutageonto/#peakCustomersOut> <http://www.w3.org/2004/02/skos/core#definition> "The largest number of customers without power in the county at any one time during the outage event: the maximum gro:numberOfOutages over the EAGLE-I customer outage records the event was derived from. Not a cumulative count of affected customers. On a restoration event record it is the same peak, from which the restoration percentages are measured."@en .
@@ -2094,30 +2175,30 @@ _:genid132 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#plantCode
 <https://purl.archive.org/geooutageonto/#plantCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#plantCode> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid135 .
-_:genid135 <http://www.w3.org/2002/07/owl#unionOf> _:genid137 .
-_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid136 .
-_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerPlantRecord> .
-_:genid136 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord> .
-_:genid137 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#plantCode> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid141 .
+_:genid141 <http://www.w3.org/2002/07/owl#unionOf> _:genid143 .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid142 .
+_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerPlantRecord> .
+_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord> .
+_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#plantCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#plantCode> <http://www.w3.org/2000/01/rdf-schema#label> "EIA Plant Code"@en .
 <https://purl.archive.org/geooutageonto/#plantCode> <http://www.w3.org/2004/02/skos/core#definition> "The EIA-assigned plant identification code (Plant Code / Plant ID) of a power plant, or of the power plant a generator belongs to. Shared by a plant's records across data years."@en .
 # 
 # https://purl.archive.org/geooutageonto/#plantName
 <https://purl.archive.org/geooutageonto/#plantName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#plantName> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid138 .
-_:genid138 <http://www.w3.org/2002/07/owl#unionOf> _:genid140 .
-_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid139 .
-_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerPlantRecord> .
-_:genid139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord> .
-_:genid140 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#plantName> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid144 .
+_:genid144 <http://www.w3.org/2002/07/owl#unionOf> _:genid146 .
+_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid145 .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#PowerPlantRecord> .
+_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#GeneratorInventoryRecord> .
+_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#plantName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#plantName> <http://www.w3.org/2000/01/rdf-schema#label> "Plant Name"@en .
 <https://purl.archive.org/geooutageonto/#plantName> <http://www.w3.org/2004/02/skos/core#definition> "The name of a power plant, or of the power plant a generator belongs to."@en .
@@ -2236,15 +2317,15 @@ _:genid138 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#recordedAt
 <https://purl.archive.org/geooutageonto/#recordedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#recordedAt> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid141 .
-_:genid141 <http://www.w3.org/2002/07/owl#unionOf> _:genid143 .
-_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid142 .
-_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
-_:genid142 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
-_:genid143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#recordedAt> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid147 .
+_:genid147 <http://www.w3.org/2002/07/owl#unionOf> _:genid149 .
+_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid148 .
+_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#recordedAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://purl.archive.org/geooutageonto/#recordedAt> <http://www.w3.org/2000/01/rdf-schema#label> "Recorded At"@en .
 <https://purl.archive.org/geooutageonto/#recordedAt> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.w3.org/ns/prov#generatedAtTime> .
@@ -2385,15 +2466,15 @@ _:genid141 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#sourceIssuedAt
 <https://purl.archive.org/geooutageonto/#sourceIssuedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#sourceIssuedAt> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid144 .
-_:genid144 <http://www.w3.org/2002/07/owl#unionOf> _:genid146 .
-_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid145 .
-_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
-_:genid145 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
-_:genid146 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#sourceIssuedAt> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid150 .
+_:genid150 <http://www.w3.org/2002/07/owl#unionOf> _:genid152 .
+_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid151 .
+_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#sourceIssuedAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://purl.archive.org/geooutageonto/#sourceIssuedAt> <http://www.w3.org/2000/01/rdf-schema#label> "Source Issued At"@en .
 <https://purl.archive.org/geooutageonto/#sourceIssuedAt> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.org/dc/terms/issued> .
@@ -2422,15 +2503,15 @@ _:genid144 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#status
 <https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid147 .
-_:genid147 <http://www.w3.org/2002/07/owl#unionOf> _:genid149 .
-_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid148 .
-_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> .
-_:genid148 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> .
-_:genid149 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid153 .
+_:genid153 <http://www.w3.org/2002/07/owl#unionOf> _:genid155 .
+_:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid154 .
+_:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> .
+_:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> .
+_:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid153 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2000/01/rdf-schema#label> "Storm Status"@en .
 <https://purl.archive.org/geooutageonto/#status> <http://www.w3.org/2004/02/skos/core#definition> "HURDAT2 system status at the time of a track record: TD = tropical depression, TS = tropical storm, HU = hurricane, EX = extratropical cyclone, SD = subtropical depression, SS = subtropical storm, LO = low that is none of the above, WV = tropical wave, DB = disturbance. This is the storm's type; its intensity class is given separately by gro:hurricaneCategory, which only TD, TS, and HU records can have, and Categories 1-5 only HU records. Operational track records and forecast records from NHC advisories use the same codes: a post-tropical point is EX (extratropical) or LO (remnant low)."@en .
@@ -2543,15 +2624,15 @@ _:genid147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://purl.archive.org/geooutageonto/#supersededAt
 <https://purl.archive.org/geooutageonto/#supersededAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.archive.org/geooutageonto/#supersededAt> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid150 .
-_:genid150 <http://www.w3.org/2002/07/owl#unionOf> _:genid152 .
-_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid151 .
-_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
-_:genid151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
-_:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#supersededAt> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid156 .
+_:genid156 <http://www.w3.org/2002/07/owl#unionOf> _:genid158 .
+_:genid158 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid157 .
+_:genid157 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid157 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.archive.org/geooutageonto/#DataItem> .
+_:genid157 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid158 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster> .
+_:genid158 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid156 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#supersededAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://purl.archive.org/geooutageonto/#supersededAt> <http://www.w3.org/2000/01/rdf-schema#label> "Superseded At"@en .
 <https://purl.archive.org/geooutageonto/#supersededAt> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.w3.org/ns/prov#invalidatedAtTime> .
@@ -3009,11 +3090,30 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://purl.archive.org/geooutageonto/#EventLifecycleStage> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
 <https://purl.archive.org/geooutageonto/#EventLifecycleStage> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Informatics> .
 # 
+# https://purl.archive.org/geooutageonto/#ForecastModel
+<https://purl.archive.org/geooutageonto/#ForecastModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.commoncoreontologies.org/ont00000853> .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast Model"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.nhc.noaa.gov/modelsummary.shtml> .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <http://www.w3.org/2004/02/skos/core#definition> "A weather forecast model or forecast aid whose output is recorded as model guidance (gro:forecastModel), such as the GFS global model, the HAFS hurricane model, Google DeepMind's AI ensemble, or a consensus of several models, identified by its ATCF technique (gro:atcfTechnique, e.g. 'AVNO'). A model's run and its interpolated (early) version are separate forecast models, linked by gro:interpolatedFrom, because they become available at different times. Described by its kind (gro:forecastModelKind) and whether it is an early model (gro:earlyModel)."@en .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> .
+<https://purl.archive.org/geooutageonto/#ForecastModel> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKind
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.commoncoreontologies.org/ont00000853> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast Model Kind"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <http://www.w3.org/2004/02/skos/core#definition> "A kind of forecast model, such as a global or regional hurricane dynamical model, a machine-learning (AI) model, an ensemble mean, a consensus aid, or a statistical model, so that model guidance can be compared by kind. A fixed vocabulary; see the gro:ForecastModelKind individuals."@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> .
+# 
 # https://purl.archive.org/geooutageonto/#ForecastRecord
 <https://purl.archive.org/geooutageonto/#ForecastRecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#ForecastRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
 <https://purl.archive.org/geooutageonto/#ForecastRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast Record"@en .
-<https://purl.archive.org/geooutageonto/#ForecastRecord> <http://www.w3.org/2004/02/skos/core#definition> "A record of a forecast: a statement, issued at gro:sourceIssuedAt, of what will be the case at a later time, which for most forecasts is the target time gro:recordDateTime, gro:forecastLeadHours ahead (for a restoration estimate, the estimated restoration times). Official forecasts, such as an NHC forecast point or a utility's estimated restoration time, name their source through gro:isMemberOfDataset; forecasts made by the knowledge graph or an agent state their method (gro:forecastMethod). A forecast is never changed by what later happened: it remains the forecast that was made, and is superseded only by a later forecast for the same target (see gro:supersedes)."@en .
+<https://purl.archive.org/geooutageonto/#ForecastRecord> <http://www.w3.org/2004/02/skos/core#definition> "A record of a forecast: a statement, issued at gro:sourceIssuedAt, of what will be the case at a later time, which for most forecasts is the target time gro:recordDateTime, gro:forecastLeadHours ahead (for a restoration estimate, the estimated restoration times). Official forecasts, such as an NHC forecast point or a utility's estimated restoration time, name their source through gro:isMemberOfDataset; model guidance names its model (gro:forecastModel); forecasts made by the knowledge graph or an agent state their method (gro:forecastMethod). A forecast is never changed by what later happened: it remains the forecast that was made, and is superseded only by a later forecast from the same issuer for the same slot, which its class's gro:supersessionKey defines (for a hurricane forecast point, the same lead time; for an outage forecast, the same target time; see gro:supersedes)."@en .
 <https://purl.archive.org/geooutageonto/#ForecastRecord> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
 <https://purl.archive.org/geooutageonto/#ForecastRecord> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Informatics> .
 # 
@@ -3121,14 +3221,15 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#ForecastRecord> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane Forecast Record"@en .
-<https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <http://www.w3.org/2004/02/skos/core#definition> "One forecast point of a tropical cyclone advisory: the storm's forecast position (gro:lat, gro:lon), maximum sustained wind (gro:maxSustainedWindSpeed), category (gro:hurricaneCategory), and status (gro:status) at a future time (gro:recordDateTime), gro:forecastLeadHours after the advisory that issued it (gro:sourceIssuedAt; linked from the advisory by gro:hasForecastRecord). The forecast for the same storm and time from a later advisory supersedes it."@en .
+<https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <http://www.w3.org/2004/02/skos/core#definition> "One forecast point for a tropical cyclone: the storm's forecast position (gro:lat, gro:lon), maximum sustained wind (gro:maxSustainedWindSpeed), minimum pressure (gro:minPressure), category (gro:hurricaneCategory), and status (gro:status) at a future time (gro:recordDateTime), gro:forecastLeadHours after its base time (gro:forecastBaseTime). Either an official forecast point of an NHC advisory (member of the NHC forecasts dataset, linked from the advisory by gro:hasForecastRecord), or a point of a numerical or AI weather model's forecast for the storm (model guidance, naming its model by gro:forecastModel), issued when the source made it available (gro:sourceIssuedAt). The point with the same lead time from the same issuer's next advisory or model run supersedes it, so the current points of an issuer are its latest forecast; official forecasts and each model's forecasts are kept side by side. A point with gro:forecastDissipated true has no position: the issuer forecasts no storm at that time, and the point is recorded so that it still supersedes the issuer's earlier point for the same lead time."@en .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#describesEvent> .
+<https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#forecastLeadHours> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#forecastMethod> .
+<https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#forecastModel> .
 <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#isMemberOfDataset> .
-<https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#recordDateTime> .
 # 
 # https://purl.archive.org/geooutageonto/#HurricaneObservationEntity
 <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3144,8 +3245,9 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> .
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.archive.org/geooutageonto/#TabularData> .
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2000/01/rdf-schema#label> "Hurricane Track Record"@en .
-<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs."@en .
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs. The storm's first best-track point also retires its other operational points (gro:retires, gro:finalizationScope), such as those at advisory times between the 6-hourly best-track times."@en .
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
+<https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <https://purl.archive.org/geooutageonto/#finalizationScope> <https://purl.archive.org/geooutageonto/#describesEvent> .
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> .
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> .
 <https://purl.archive.org/geooutageonto/#HurricaneTrackRecord> <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#describesEvent> .
@@ -3628,7 +3730,7 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://purl.archive.org/geooutageonto/#TrustTier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.archive.org/geooutageonto/#TrustTier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.commoncoreontologies.org/ont00000853> .
 <https://purl.archive.org/geooutageonto/#TrustTier> <http://www.w3.org/2000/01/rdf-schema#label> "Trust Tier"@en .
-<https://purl.archive.org/geooutageonto/#TrustTier> <http://www.w3.org/2004/02/skos/core#definition> "A rank of how far a record's source is trusted when records conflict, from finalized official records (gro:tierRank 1) through live official reports, official forecasts, and news, to records an agent derived or forecast (gro:tierRank 5); lower is more trusted. Decides which record supersedes which (see gro:supersedes). Records that the GeoResilienceKG pipeline derives deterministically from other records take the tier of their sources. A fixed vocabulary; see the gro:TrustTier individuals."@en .
+<https://purl.archive.org/geooutageonto/#TrustTier> <http://www.w3.org/2004/02/skos/core#definition> "A rank of how far a record's source is trusted when records conflict, from finalized official records (gro:tierRank 1) through live official reports, official forecasts, model guidance, and news, to records an agent derived or forecast (gro:tierRank 6); lower is more trusted. Decides which record supersedes which (see gro:supersedes). Records that the GeoResilienceKG pipeline derives deterministically from other records take the tier of their sources. A fixed vocabulary; see the gro:TrustTier individuals."@en .
 <https://purl.archive.org/geooutageonto/#TrustTier> <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> .
 <https://purl.archive.org/geooutageonto/#TrustTier> <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Informatics> .
 # 
@@ -3697,6 +3799,48 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # #
 # #################################################################
 # 
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus
+<https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus> <http://www.w3.org/2000/01/rdf-schema#label> "Consensus Aid"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus> <http://www.w3.org/2004/02/skos/core#definition> "A forecast combined from the forecasts of several models, as a simple average or with corrections for their past errors, such as TVCN, IVCN, or HCCA."@en .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean
+<https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean> <http://www.w3.org/2000/01/rdf-schema#label> "Ensemble Mean"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean> <http://www.w3.org/2004/02/skos/core#definition> "The mean of the storm positions and intensities forecast by the members of a model's ensemble, such as the GEFS mean."@en .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal
+<https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal> <http://www.w3.org/2000/01/rdf-schema#label> "Global Dynamical Model"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal> <http://www.w3.org/2004/02/skos/core#definition> "A numerical weather prediction model of the whole atmosphere, such as the GFS, the Canadian model, or NAVGEM."@en .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning
+<https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning> <http://www.w3.org/2000/01/rdf-schema#label> "Machine-Learning Model"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning> <http://www.w3.org/2004/02/skos/core#definition> "A weather forecast model trained on past analyses rather than solving the equations of the atmosphere (an AI model), such as Google DeepMind's cyclone ensemble, GraphCast, or GenCast."@en .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane
+<https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane> <http://www.w3.org/2000/01/rdf-schema#label> "Regional Hurricane Model"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane> <http://www.w3.org/2004/02/skos/core#definition> "A high-resolution numerical model run on a moving grid around one storm, such as HAFS, HWRF, HMON, or COAMPS-TC."@en .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical
+<https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical> <http://www.w3.org/2000/01/rdf-schema#label> "Statistical Model"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical> <http://www.w3.org/2004/02/skos/core#definition> "A forecast from statistical relations with climatology, persistence, or environmental predictors, such as SHIPS and LGEM for intensity, or the climatology and persistence baselines used to measure forecast skill."@en .
+# 
+# https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory
+<https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#ForecastModelKind> .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory> <http://www.w3.org/2000/01/rdf-schema#label> "Trajectory Model"@en .
+<https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory> <http://www.w3.org/2004/02/skos/core#definition> "A track forecast that moves the storm with the winds of a layer of the atmosphere from a dynamical model, such as the Beta and Advection Models."@en .
 # 
 # https://purl.archive.org/geooutageonto/#LifecycleStageActive
 <https://purl.archive.org/geooutageonto/#LifecycleStageActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -3830,14 +3974,21 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # https://purl.archive.org/geooutageonto/#TrustTierAgentDerived
 <https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#TrustTier> .
-<https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> <https://purl.archive.org/geooutageonto/#tierRank> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> <https://purl.archive.org/geooutageonto/#tierRank> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> <http://www.w3.org/2000/01/rdf-schema#label> "Agent Derived"@en .
 <https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> <http://www.w3.org/2004/02/skos/core#definition> "A record that an automated agent derived, extracted, or forecast, such as an outage forecast or a summary compiled by the SPRINT agent, linked to the step that made it by gro:generatedByAgentStep. Never supersedes a record of another tier; its forecasts are scored against the official records that arrive later."@en .
+# 
+# https://purl.archive.org/geooutageonto/#TrustTierModelGuidance
+<https://purl.archive.org/geooutageonto/#TrustTierModelGuidance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://purl.archive.org/geooutageonto/#TrustTierModelGuidance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#TrustTier> .
+<https://purl.archive.org/geooutageonto/#TrustTierModelGuidance> <https://purl.archive.org/geooutageonto/#tierRank> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#TrustTierModelGuidance> <http://www.w3.org/2000/01/rdf-schema#label> "Model Guidance"@en .
+<https://purl.archive.org/geooutageonto/#TrustTierModelGuidance> <http://www.w3.org/2004/02/skos/core#definition> "Output of a numerical or AI weather forecast model, or of an aid that combines models, such as the GFS, HAFS, or Google DeepMind track and intensity forecasts in the NHC's ATCF a-decks: what forecasters use to make an official forecast, not an official forecast itself. Each model's forecasts are kept in their own slots (gro:forecastModel), so they do not compete with the official forecast."@en .
 # 
 # https://purl.archive.org/geooutageonto/#TrustTierNews
 <https://purl.archive.org/geooutageonto/#TrustTierNews> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://purl.archive.org/geooutageonto/#TrustTierNews> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://purl.archive.org/geooutageonto/#TrustTier> .
-<https://purl.archive.org/geooutageonto/#TrustTierNews> <https://purl.archive.org/geooutageonto/#tierRank> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://purl.archive.org/geooutageonto/#TrustTierNews> <https://purl.archive.org/geooutageonto/#tierRank> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://purl.archive.org/geooutageonto/#TrustTierNews> <http://www.w3.org/2000/01/rdf-schema#label> "News"@en .
 <https://purl.archive.org/geooutageonto/#TrustTierNews> <http://www.w3.org/2004/02/skos/core#definition> "Information from a news report or another non-official publication, used where no official source covers it yet."@en .
 # 

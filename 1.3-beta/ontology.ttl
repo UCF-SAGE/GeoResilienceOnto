@@ -76,6 +76,13 @@
 <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> rdf:type owl:AnnotationProperty .
 
 
+###  https://purl.archive.org/geooutageonto/#finalizationScope
+<https://purl.archive.org/geooutageonto/#finalizationScope> rdf:type owl:AnnotationProperty ;
+                                                            rdfs:label "finalization scope"@en ;
+                                                            rdfs:seeAlso <https://purl.archive.org/geooutageonto/#retires> ;
+                                                            <http://www.w3.org/2004/02/skos/core#definition> "Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record's slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm's HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point."@en .
+
+
 ###  https://purl.archive.org/geooutageonto/#inDomain
 <https://purl.archive.org/geooutageonto/#inDomain> rdf:type owl:AnnotationProperty ;
                                                    rdfs:label "in domain"@en ;
@@ -341,6 +348,22 @@ xsd:time rdf:type rdfs:Datatype .
                                                    <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Outage> .
 
 
+###  https://purl.archive.org/geooutageonto/#forecastModel
+<https://purl.archive.org/geooutageonto/#forecastModel> rdf:type owl:ObjectProperty ;
+                                                        rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastRecord> ;
+                                                        rdfs:range <https://purl.archive.org/geooutageonto/#ForecastModel> ;
+                                                        rdfs:label "forecast model"@en ;
+                                                        <http://www.w3.org/2004/02/skos/core#definition> "Links a forecast from model guidance to the model or forecast aid that produced it (e.g., the GFS or HAFS-A). Part of the slot of a hurricane forecast point (gro:supersessionKey), so each model's latest run is current alongside the official forecast."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#forecastModelKind
+<https://purl.archive.org/geooutageonto/#forecastModelKind> rdf:type owl:ObjectProperty ;
+                                                            rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastModel> ;
+                                                            rdfs:range <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                            rdfs:label "forecast model kind"@en ;
+                                                            <http://www.w3.org/2004/02/skos/core#definition> "The kind of a forecast model, e.g. machine learning or regional hurricane model. Multi-valued when a model is of several kinds, such as the mean of an AI ensemble."@en .
+
+
 ###  https://purl.archive.org/geooutageonto/#generatedByAgentStep
 <https://purl.archive.org/geooutageonto/#generatedByAgentStep> rdf:type owl:ObjectProperty ;
                                                                rdfs:domain [ rdf:type owl:Class ;
@@ -598,6 +621,14 @@ xsd:time rdf:type rdfs:Datatype .
                                                                 <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#TransmissionAndDistribution> .
 
 
+###  https://purl.archive.org/geooutageonto/#interpolatedFrom
+<https://purl.archive.org/geooutageonto/#interpolatedFrom> rdf:type owl:ObjectProperty ;
+                                                           rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastModel> ;
+                                                           rdfs:range <https://purl.archive.org/geooutageonto/#ForecastModel> ;
+                                                           rdfs:label "interpolated from"@en ;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Links an interpolated (early) forecast model to the late model it is made from: the late model's previous run, shifted and adjusted to the storm's current position and intensity (e.g., AVNI from AVNO)."@en .
+
+
 ###  https://purl.archive.org/geooutageonto/#isMemberOfDataset
 <https://purl.archive.org/geooutageonto/#isMemberOfDataset> rdf:type owl:ObjectProperty ;
                                                             owl:inverseOf <http://purl.obolibrary.org/obo/BFO_0000115> ;
@@ -814,6 +845,24 @@ xsd:time rdf:type rdfs:Datatype .
                                                             <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Outage> .
 
 
+###  https://purl.archive.org/geooutageonto/#retires
+<https://purl.archive.org/geooutageonto/#retires> rdf:type owl:ObjectProperty ;
+                                                  rdfs:domain [ rdf:type owl:Class ;
+                                                                owl:unionOf ( <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster>
+                                                                              <https://purl.archive.org/geooutageonto/#DataItem>
+                                                                            )
+                                                              ] ;
+                                                  rdfs:range [ rdf:type owl:Class ;
+                                                               owl:unionOf ( <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster>
+                                                                             <https://purl.archive.org/geooutageonto/#DataItem>
+                                                                           )
+                                                             ] ;
+                                                  rdfs:label "retires"@en ;
+                                                  rdfs:seeAlso <https://purl.archive.org/geooutageonto/#finalizationScope> ,
+                                                               <https://purl.archive.org/geooutageonto/#supersedes> ;
+                                                  <http://www.w3.org/2004/02/skos/core#definition> "Links a finalized record (gro:TrustTierOfficialRecord) to a less trusted record of the same class and finalization scope (gro:finalizationScope) that stopped being current when the finalized record was recorded, without being in its slot: for example, a storm's first HURDAT2 best-track point and an operational track point from an NHC advisory at a time for which the best track has no point. Written with the finalized record, together with gro:supersededAt on the retired record. The retired record is kept."@en .
+
+
 ###  https://purl.archive.org/geooutageonto/#sourceDownloadUrl
 <https://purl.archive.org/geooutageonto/#sourceDownloadUrl> rdf:type owl:ObjectProperty ;
                                                             rdfs:subPropertyOf <https://www.commoncoreontologies.org/ont00001879> ;
@@ -948,6 +997,15 @@ xsd:time rdf:type rdfs:Datatype .
                                                 <http://www.w3.org/2004/02/skos/core#definition> "The Well-Known Text (WKT) serialization of an administrative area or transmission line geometry, encoded as a geosparql:wktLiteral in WGS 84 (CRS84) coordinate order. Defined by this ontology in place of geosparql:asWKT so that the property is anchored to a CCO Descriptive Information Content Entity domain rather than to the non-BFO-conformant geosparql:Geometry."@en ;
                                                 <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
                                                 <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Geospatial> .
+
+
+###  https://purl.archive.org/geooutageonto/#atcfTechnique
+<https://purl.archive.org/geooutageonto/#atcfTechnique> rdf:type owl:DatatypeProperty ;
+                                                        rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastModel> ;
+                                                        rdfs:range xsd:string ;
+                                                        rdfs:label "ATCF Technique"@en ;
+                                                        rdfs:seeAlso <https://www.nhc.noaa.gov/modelsummary.shtml> ;
+                                                        <http://www.w3.org/2004/02/skos/core#definition> "The forecast model's technique identifier in the Automated Tropical Cyclone Forecasting System (ATCF), as in the NHC's a-deck files, e.g. 'AVNO' for the GFS, 'AVNI' for its interpolated version, or 'GDMI' for the interpolated Google DeepMind ensemble mean."@en .
 
 
 ###  https://purl.archive.org/geooutageonto/#azimuthAngle
@@ -1209,6 +1267,14 @@ xsd:time rdf:type rdfs:Datatype .
                                                           <http://www.w3.org/2004/02/skos/core#definition> "A short description of how a derived outage event, restoration event, or asset impact was computed: the source data and the thresholds, gap tolerances, buffers, or time windows applied (e.g., 'EAGLE-I readings with at least 1000 customers out; readings more than 3 hours apart start a new event'), so derived values can be interpreted and reproduced."@en .
 
 
+###  https://purl.archive.org/geooutageonto/#earlyModel
+<https://purl.archive.org/geooutageonto/#earlyModel> rdf:type owl:DatatypeProperty ;
+                                                     rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastModel> ;
+                                                     rdfs:range xsd:boolean ;
+                                                     rdfs:label "Early Model"@en ;
+                                                     <http://www.w3.org/2004/02/skos/core#definition> "True for an early model: one whose forecast is available within a few hours of its base time, in time for the advisory based on the same synoptic time, such as an interpolated model, a consensus, or a statistical model. False for a late model, such as a dynamical model run, whose output arrives too late for that advisory and is used, interpolated, for the next."@en .
+
+
 ###  https://purl.archive.org/geooutageonto/#eiaUtilityId
 <https://purl.archive.org/geooutageonto/#eiaUtilityId> rdf:type owl:DatatypeProperty ;
                                                        rdfs:domain <https://purl.archive.org/geooutageonto/#ElectricUtility> ;
@@ -1350,12 +1416,28 @@ xsd:time rdf:type rdfs:Datatype .
                                                    <http://www.w3.org/2004/02/skos/core#definition> "The Federal Information Processing Standards (FIPS) code of a county, state, territory, or the District of Columbia."@en .
 
 
+###  https://purl.archive.org/geooutageonto/#forecastBaseTime
+<https://purl.archive.org/geooutageonto/#forecastBaseTime> rdf:type owl:DatatypeProperty ;
+                                                           rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastRecord> ;
+                                                           rdfs:range xsd:dateTime ;
+                                                           rdfs:label "Forecast Base Time"@en ;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "The time, in UTC, that a forecast's lead time (gro:forecastLeadHours) counts from: the initial time of a model run (its cycle, e.g. 2022-09-28T12:00Z for the 12Z GFS), or the synoptic time an NHC advisory's forecast is based on (00, 06, 12, or 18Z, before the advisory is issued). Earlier than the forecast's issue time (gro:sourceIssuedAt), which is when the forecast became available."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#forecastDissipated
+<https://purl.archive.org/geooutageonto/#forecastDissipated> rdf:type owl:DatatypeProperty ;
+                                                             rdfs:domain <https://purl.archive.org/geooutageonto/#HurricaneForecastRecord> ;
+                                                             rdfs:range xsd:boolean ;
+                                                             rdfs:label "Forecast Dissipated"@en ;
+                                                             <http://www.w3.org/2004/02/skos/core#definition> "True on a hurricane forecast point that gives no storm at its time: the issuer forecasts that the storm will have dissipated by then (an NHC advisory's 'DISSIPATED', or a forecast time the advisory leaves out, since an NHC forecast covers five days), or a model run no longer tracks the storm at a lead time its earlier runs reached. Such a point has no position or intensity. It is recorded so that it supersedes the issuer's earlier point for the same lead time (see gro:supersessionKey), and the issuer's current forecast is always its latest one."@en .
+
+
 ###  https://purl.archive.org/geooutageonto/#forecastLeadHours
 <https://purl.archive.org/geooutageonto/#forecastLeadHours> rdf:type owl:DatatypeProperty ;
                                                             rdfs:domain <https://purl.archive.org/geooutageonto/#ForecastRecord> ;
                                                             rdfs:range xsd:integer ;
                                                             rdfs:label "Forecast Lead Hours"@en ;
-                                                            <http://www.w3.org/2004/02/skos/core#definition> "How many hours after its issue time (gro:sourceIssuedAt) a forecast's target time (gro:recordDateTime) is, as the source labels it, e.g. the 12, 24, 36, 48, 60, 72, 96, and 120 hour points of an NHC forecast."@en .
+                                                            <http://www.w3.org/2004/02/skos/core#definition> "How many hours after its base time (gro:forecastBaseTime) a forecast's target time (gro:recordDateTime) is, as the source labels it, e.g. the 12, 24, 36, 48, 60, 72, 96, and 120 hour points of an NHC forecast, which count from the synoptic time before the advisory, or the forecast hour of a model run. For a forecast without a base time, counted from its issue time (gro:sourceIssuedAt)."@en .
 
 
 ###  https://purl.archive.org/geooutageonto/#forecastMethod
@@ -3133,11 +3215,32 @@ xsd:time rdf:type rdfs:Datatype .
                                                               <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Informatics> .
 
 
+###  https://purl.archive.org/geooutageonto/#ForecastModel
+<https://purl.archive.org/geooutageonto/#ForecastModel> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000853> ;
+                                                        rdfs:label "Forecast Model"@en ;
+                                                        rdfs:seeAlso <https://www.nhc.noaa.gov/modelsummary.shtml> ;
+                                                        <http://www.w3.org/2004/02/skos/core#definition> "A weather forecast model or forecast aid whose output is recorded as model guidance (gro:forecastModel), such as the GFS global model, the HAFS hurricane model, Google DeepMind's AI ensemble, or a consensus of several models, identified by its ATCF technique (gro:atcfTechnique, e.g. 'AVNO'). A model's run and its interpolated (early) version are separate forecast models, linked by gro:interpolatedFrom, because they become available at different times. Described by its kind (gro:forecastModelKind) and whether it is an early model (gro:earlyModel)."@en ;
+                                                        <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
+                                                        <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> ;
+                                                        <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKind
+<https://purl.archive.org/geooutageonto/#ForecastModelKind> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000853> ;
+                                                            rdfs:label "Forecast Model Kind"@en ;
+                                                            <http://www.w3.org/2004/02/skos/core#definition> "A kind of forecast model, such as a global or regional hurricane dynamical model, a machine-learning (AI) model, an ensemble mean, a consensus aid, or a statistical model, so that model guidance can be compared by kind. A fixed vocabulary; see the gro:ForecastModelKind individuals."@en ;
+                                                            <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
+                                                            <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> ;
+                                                            <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> .
+
+
 ###  https://purl.archive.org/geooutageonto/#ForecastRecord
 <https://purl.archive.org/geooutageonto/#ForecastRecord> rdf:type owl:Class ;
                                                          rdfs:subClassOf <https://purl.archive.org/geooutageonto/#TabularData> ;
                                                          rdfs:label "Forecast Record"@en ;
-                                                         <http://www.w3.org/2004/02/skos/core#definition> "A record of a forecast: a statement, issued at gro:sourceIssuedAt, of what will be the case at a later time, which for most forecasts is the target time gro:recordDateTime, gro:forecastLeadHours ahead (for a restoration estimate, the estimated restoration times). Official forecasts, such as an NHC forecast point or a utility's estimated restoration time, name their source through gro:isMemberOfDataset; forecasts made by the knowledge graph or an agent state their method (gro:forecastMethod). A forecast is never changed by what later happened: it remains the forecast that was made, and is superseded only by a later forecast for the same target (see gro:supersedes)."@en ;
+                                                         <http://www.w3.org/2004/02/skos/core#definition> "A record of a forecast: a statement, issued at gro:sourceIssuedAt, of what will be the case at a later time, which for most forecasts is the target time gro:recordDateTime, gro:forecastLeadHours ahead (for a restoration estimate, the estimated restoration times). Official forecasts, such as an NHC forecast point or a utility's estimated restoration time, name their source through gro:isMemberOfDataset; model guidance names its model (gro:forecastModel); forecasts made by the knowledge graph or an agent state their method (gro:forecastMethod). A forecast is never changed by what later happened: it remains the forecast that was made, and is superseded only by a later forecast from the same issuer for the same slot, which its class's gro:supersessionKey defines (for a hurricane forecast point, the same lead time; for an outage forecast, the same target time; see gro:supersedes)."@en ;
                                                          <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
                                                          <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Informatics> .
 
@@ -3257,14 +3360,15 @@ xsd:time rdf:type rdfs:Datatype .
                                                                   rdfs:subClassOf <https://purl.archive.org/geooutageonto/#ForecastRecord> ,
                                                                                   <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> ;
                                                                   rdfs:label "Hurricane Forecast Record"@en ;
-                                                                  <http://www.w3.org/2004/02/skos/core#definition> "One forecast point of a tropical cyclone advisory: the storm's forecast position (gro:lat, gro:lon), maximum sustained wind (gro:maxSustainedWindSpeed), category (gro:hurricaneCategory), and status (gro:status) at a future time (gro:recordDateTime), gro:forecastLeadHours after the advisory that issued it (gro:sourceIssuedAt; linked from the advisory by gro:hasForecastRecord). The forecast for the same storm and time from a later advisory supersedes it."@en ;
+                                                                  <http://www.w3.org/2004/02/skos/core#definition> "One forecast point for a tropical cyclone: the storm's forecast position (gro:lat, gro:lon), maximum sustained wind (gro:maxSustainedWindSpeed), minimum pressure (gro:minPressure), category (gro:hurricaneCategory), and status (gro:status) at a future time (gro:recordDateTime), gro:forecastLeadHours after its base time (gro:forecastBaseTime). Either an official forecast point of an NHC advisory (member of the NHC forecasts dataset, linked from the advisory by gro:hasForecastRecord), or a point of a numerical or AI weather model's forecast for the storm (model guidance, naming its model by gro:forecastModel), issued when the source made it available (gro:sourceIssuedAt). The point with the same lead time from the same issuer's next advisory or model run supersedes it, so the current points of an issuer are its latest forecast; official forecasts and each model's forecasts are kept side by side. A point with gro:forecastDissipated true has no position: the issuer forecasts no storm at that time, and the point is recorded so that it still supersedes the issuer's earlier point for the same lead time."@en ;
                                                                   <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
                                                                   <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> ;
                                                                   <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> ;
                                                                   <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#describesEvent> ,
+                                                                                                                            <https://purl.archive.org/geooutageonto/#forecastLeadHours> ,
                                                                                                                             <https://purl.archive.org/geooutageonto/#forecastMethod> ,
-                                                                                                                            <https://purl.archive.org/geooutageonto/#isMemberOfDataset> ,
-                                                                                                                            <https://purl.archive.org/geooutageonto/#recordDateTime> .
+                                                                                                                            <https://purl.archive.org/geooutageonto/#forecastModel> ,
+                                                                                                                            <https://purl.archive.org/geooutageonto/#isMemberOfDataset> .
 
 
 ###  https://purl.archive.org/geooutageonto/#HurricaneObservationEntity
@@ -3282,8 +3386,9 @@ xsd:time rdf:type rdfs:Datatype .
                                                                rdfs:subClassOf <https://purl.archive.org/geooutageonto/#HurricaneObservationEntity> ,
                                                                                <https://purl.archive.org/geooutageonto/#TabularData> ;
                                                                rdfs:label "Hurricane Track Record"@en ;
-                                                               <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs."@en ;
+                                                               <http://www.w3.org/2004/02/skos/core#definition> "The position (gro:lat, gro:lon), intensity (gro:maxSustainedWindSpeed, gro:minPressure, gro:hurricaneCategory), and system status (gro:status) of a tropical cyclone at one time (gro:recordDateTime), usually 6-hourly. Either a best-track point from HURDAT2, linked from the storm's event record by gro:hasTrackRecord, or an operational point: the storm's position and intensity at the time of an NHC advisory, linked from the advisory. A best-track point supersedes the operational point for the same storm and time (gro:supersedes), so the two must have different IRIs. The storm's first best-track point also retires its other operational points (gro:retires, gro:finalizationScope), such as those at advisory times between the 6-hourly best-track times."@en ;
                                                                <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
+                                                               <https://purl.archive.org/geooutageonto/#finalizationScope> <https://purl.archive.org/geooutageonto/#describesEvent> ;
                                                                <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Environmental> ;
                                                                <https://purl.archive.org/geooutageonto/#inSubDomain> <https://purl.archive.org/geooutageonto/#Meteorology> ;
                                                                <https://purl.archive.org/geooutageonto/#supersessionKey> <https://purl.archive.org/geooutageonto/#describesEvent> ,
@@ -3819,7 +3924,7 @@ xsd:time rdf:type rdfs:Datatype .
 <https://purl.archive.org/geooutageonto/#TrustTier> rdf:type owl:Class ;
                                                     rdfs:subClassOf <https://www.commoncoreontologies.org/ont00000853> ;
                                                     rdfs:label "Trust Tier"@en ;
-                                                    <http://www.w3.org/2004/02/skos/core#definition> "A rank of how far a record's source is trusted when records conflict, from finalized official records (gro:tierRank 1) through live official reports, official forecasts, and news, to records an agent derived or forecast (gro:tierRank 5); lower is more trusted. Decides which record supersedes which (see gro:supersedes). Records that the GeoResilienceKG pipeline derives deterministically from other records take the tier of their sources. A fixed vocabulary; see the gro:TrustTier individuals."@en ;
+                                                    <http://www.w3.org/2004/02/skos/core#definition> "A rank of how far a record's source is trusted when records conflict, from finalized official records (gro:tierRank 1) through live official reports, official forecasts, model guidance, and news, to records an agent derived or forecast (gro:tierRank 6); lower is more trusted. Decides which record supersedes which (see gro:supersedes). Records that the GeoResilienceKG pipeline derives deterministically from other records take the tier of their sources. A fixed vocabulary; see the gro:TrustTier individuals."@en ;
                                                     <https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain> <https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto> ;
                                                     <https://purl.archive.org/geooutageonto/#inDomain> <https://purl.archive.org/geooutageonto/#Informatics> .
 
@@ -3899,6 +4004,55 @@ xsd:time rdf:type rdfs:Datatype .
 #################################################################
 #    Individuals
 #################################################################
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus
+<https://purl.archive.org/geooutageonto/#ForecastModelKindConsensus> rdf:type owl:NamedIndividual ,
+                                                                              <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                     rdfs:label "Consensus Aid"@en ;
+                                                                     <http://www.w3.org/2004/02/skos/core#definition> "A forecast combined from the forecasts of several models, as a simple average or with corrections for their past errors, such as TVCN, IVCN, or HCCA."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean
+<https://purl.archive.org/geooutageonto/#ForecastModelKindEnsembleMean> rdf:type owl:NamedIndividual ,
+                                                                                 <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                        rdfs:label "Ensemble Mean"@en ;
+                                                                        <http://www.w3.org/2004/02/skos/core#definition> "The mean of the storm positions and intensities forecast by the members of a model's ensemble, such as the GEFS mean."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal
+<https://purl.archive.org/geooutageonto/#ForecastModelKindGlobal> rdf:type owl:NamedIndividual ,
+                                                                           <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                  rdfs:label "Global Dynamical Model"@en ;
+                                                                  <http://www.w3.org/2004/02/skos/core#definition> "A numerical weather prediction model of the whole atmosphere, such as the GFS, the Canadian model, or NAVGEM."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning
+<https://purl.archive.org/geooutageonto/#ForecastModelKindMachineLearning> rdf:type owl:NamedIndividual ,
+                                                                                    <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                           rdfs:label "Machine-Learning Model"@en ;
+                                                                           <http://www.w3.org/2004/02/skos/core#definition> "A weather forecast model trained on past analyses rather than solving the equations of the atmosphere (an AI model), such as Google DeepMind's cyclone ensemble, GraphCast, or GenCast."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane
+<https://purl.archive.org/geooutageonto/#ForecastModelKindRegionalHurricane> rdf:type owl:NamedIndividual ,
+                                                                                      <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                             rdfs:label "Regional Hurricane Model"@en ;
+                                                                             <http://www.w3.org/2004/02/skos/core#definition> "A high-resolution numerical model run on a moving grid around one storm, such as HAFS, HWRF, HMON, or COAMPS-TC."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical
+<https://purl.archive.org/geooutageonto/#ForecastModelKindStatistical> rdf:type owl:NamedIndividual ,
+                                                                                <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                       rdfs:label "Statistical Model"@en ;
+                                                                       <http://www.w3.org/2004/02/skos/core#definition> "A forecast from statistical relations with climatology, persistence, or environmental predictors, such as SHIPS and LGEM for intensity, or the climatology and persistence baselines used to measure forecast skill."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory
+<https://purl.archive.org/geooutageonto/#ForecastModelKindTrajectory> rdf:type owl:NamedIndividual ,
+                                                                               <https://purl.archive.org/geooutageonto/#ForecastModelKind> ;
+                                                                      rdfs:label "Trajectory Model"@en ;
+                                                                      <http://www.w3.org/2004/02/skos/core#definition> "A track forecast that moves the storm with the winds of a layer of the atmosphere from a dynamical model, such as the Beta and Advection Models."@en .
+
 
 ###  https://purl.archive.org/geooutageonto/#LifecycleStageActive
 <https://purl.archive.org/geooutageonto/#LifecycleStageActive> rdf:type owl:NamedIndividual ,
@@ -4050,15 +4204,23 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://purl.archive.org/geooutageonto/#TrustTierAgentDerived
 <https://purl.archive.org/geooutageonto/#TrustTierAgentDerived> rdf:type owl:NamedIndividual ,
                                                                          <https://purl.archive.org/geooutageonto/#TrustTier> ;
-                                                                <https://purl.archive.org/geooutageonto/#tierRank> 5 ;
+                                                                <https://purl.archive.org/geooutageonto/#tierRank> 6 ;
                                                                 rdfs:label "Agent Derived"@en ;
                                                                 <http://www.w3.org/2004/02/skos/core#definition> "A record that an automated agent derived, extracted, or forecast, such as an outage forecast or a summary compiled by the SPRINT agent, linked to the step that made it by gro:generatedByAgentStep. Never supersedes a record of another tier; its forecasts are scored against the official records that arrive later."@en .
+
+
+###  https://purl.archive.org/geooutageonto/#TrustTierModelGuidance
+<https://purl.archive.org/geooutageonto/#TrustTierModelGuidance> rdf:type owl:NamedIndividual ,
+                                                                          <https://purl.archive.org/geooutageonto/#TrustTier> ;
+                                                                 <https://purl.archive.org/geooutageonto/#tierRank> 4 ;
+                                                                 rdfs:label "Model Guidance"@en ;
+                                                                 <http://www.w3.org/2004/02/skos/core#definition> "Output of a numerical or AI weather forecast model, or of an aid that combines models, such as the GFS, HAFS, or Google DeepMind track and intensity forecasts in the NHC's ATCF a-decks: what forecasters use to make an official forecast, not an official forecast itself. Each model's forecasts are kept in their own slots (gro:forecastModel), so they do not compete with the official forecast."@en .
 
 
 ###  https://purl.archive.org/geooutageonto/#TrustTierNews
 <https://purl.archive.org/geooutageonto/#TrustTierNews> rdf:type owl:NamedIndividual ,
                                                                  <https://purl.archive.org/geooutageonto/#TrustTier> ;
-                                                        <https://purl.archive.org/geooutageonto/#tierRank> 4 ;
+                                                        <https://purl.archive.org/geooutageonto/#tierRank> 5 ;
                                                         rdfs:label "News"@en ;
                                                         <http://www.w3.org/2004/02/skos/core#definition> "Information from a news report or another non-official publication, used where no official source covers it yet."@en .
 
