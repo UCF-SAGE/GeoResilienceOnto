@@ -137,7 +137,7 @@
     <owl:AnnotationProperty rdf:about="https://purl.archive.org/geooutageonto/#finalizationScope">
         <rdfs:label xml:lang="en">finalization scope</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://purl.archive.org/geooutageonto/#retires"/>
-        <skos:definition xml:lang="en">Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record&apos;s slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm&apos;s HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point.</skos:definition>
+        <skos:definition xml:lang="en">Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record&apos;s slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm&apos;s HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point; and on gro:OutageEventRecord and gro:RestorationEventRecord with gro:describesEvent, so that a county outage&apos;s record derived from a finalized dataset (such as EAGLE-I) replaces the records derived from live reports (such as the Florida PSC&apos;s), which are in other slots because their dataset differs.</skos:definition>
     </owl:AnnotationProperty>
     
 
@@ -228,6 +228,13 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/BFO_0000132 -->
+
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000132"/>
+    
+
+
     <!-- https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#containsBand -->
 
 
@@ -294,6 +301,21 @@
         <skos:definition xml:lang="en">Links an EIA-860 generator record to the record of the power plant it belongs to for the same data year (matched on gro:plantCode and gro:reportingYear). An EIA-860M monthly generator record links to the plant record of the latest annual EIA-860 release.</skos:definition>
         <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
         <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#GenerationAndStorage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://purl.archive.org/geooutageonto/#attributedToWeatherEvent -->
+
+
+    <owl:ObjectProperty rdf:about="https://purl.archive.org/geooutageonto/#attributedToWeatherEvent">
+        <rdfs:domain rdf:resource="https://purl.archive.org/geooutageonto/#PowerOutageEvent"/>
+        <rdfs:range rdf:resource="https://purl.archive.org/geooutageonto/#WeatherEvent"/>
+        <rdfs:label xml:lang="en">attributed to weather event</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://purl.archive.org/geooutageonto/#associatedWeatherEvent"/>
+        <skos:definition xml:lang="en">Links a power outage to the weather event it is attributed to: by its source, such as the outages in a Florida Public Service Commission report issued for a named hurricane; or, for a source that names no weather event (such as EAGLE-I customer outage counts), by the documented space-and-time match of the pipeline that derived the outage&apos;s records, stated in their gro:detectionMethod (such as a hurricane track passing within a set distance of the county around the outage&apos;s start). Either way it does not claim that every outage counted was caused by the weather event. The store&apos;s source episodes show which source made each link. Given both on a storm-wide outage and on its county parts (gro:partOfEvent), so either can be found from the storm. Between records, gro:associatedWeatherEvent records a space-and-time coincidence without attributing the outage.</skos:definition>
+        <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
+        <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
     </owl:ObjectProperty>
     
 
@@ -1126,6 +1148,21 @@
         <rdfs:range rdf:resource="https://purl.archive.org/geooutageonto/#StormEpisodeRecord"/>
         <rdfs:label xml:lang="en">part of episode</rdfs:label>
         <skos:definition xml:lang="en">Links an individual storm event record, or a storm event location point, to its broader storm episode record.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://purl.archive.org/geooutageonto/#partOfEvent -->
+
+
+    <owl:ObjectProperty rdf:about="https://purl.archive.org/geooutageonto/#partOfEvent">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000132"/>
+        <rdfs:domain rdf:resource="https://purl.archive.org/geooutageonto/#ResilienceEvent"/>
+        <rdfs:range rdf:resource="https://purl.archive.org/geooutageonto/#ResilienceEvent"/>
+        <rdfs:label xml:lang="en">part of event</rdfs:label>
+        <skos:definition xml:lang="en">Links an event to a larger event it is part of: the power outage in one county to the storm-wide outage it belongs to, or the restoration of power in one county to the storm-wide restoration. A part has the same kind as the whole (an outage is part of an outage, a restoration of a restoration). Records about the whole, such as a state&apos;s outage totals, describe the whole; records about one county describe the part.</skos:definition>
+        <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
+        <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
     </owl:ObjectProperty>
     
 
@@ -2577,6 +2614,20 @@
     
 
 
+    <!-- https://purl.archive.org/geooutageonto/#hurdatRecordIdentifier -->
+
+
+    <owl:DatatypeProperty rdf:about="https://purl.archive.org/geooutageonto/#hurdatRecordIdentifier">
+        <rdfs:domain rdf:resource="https://purl.archive.org/geooutageonto/#HurricaneTrackRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">HURDAT2 Record Identifier</rdfs:label>
+        <skos:definition xml:lang="en">The record identifier HURDAT2 gives a best-track point, verbatim: C = closest approach to a coast without landfall, G = genesis, I = intensity peak (pressure and wind), L = landfall (see gro:isLandfall), P = minimum central pressure, R = additional detail on rapid intensification, S = change of status, T = additional detail on the track, W = maximum sustained wind. Absent on the regular 6-hourly points, which have none.</skos:definition>
+        <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#Environmental"/>
+        <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Meteorology"/>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- https://purl.archive.org/geooutageonto/#hurricaneId -->
 
 
@@ -2629,6 +2680,20 @@
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:label xml:lang="en">Is Bifacial</rdfs:label>
         <skos:definition xml:lang="en">Whether the solar generator uses bifacial panels, which collect light on both faces.</skos:definition>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://purl.archive.org/geooutageonto/#isLandfall -->
+
+
+    <owl:DatatypeProperty rdf:about="https://purl.archive.org/geooutageonto/#isLandfall">
+        <rdfs:domain rdf:resource="https://purl.archive.org/geooutageonto/#HurricaneTrackRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="en">Is Landfall</rdfs:label>
+        <skos:definition xml:lang="en">True on a track record at which the storm&apos;s center crossed a coastline: a landfall. In HURDAT2 these are the best-track points with record identifier L (gro:hurdatRecordIdentifier), which are often between the 6-hourly synoptic times, and include landfalls outside the United States (e.g., Cuba or Mexico); the landfall&apos;s place follows from the record&apos;s gro:lat and gro:lon. Absent (not false) on records that make no statement about landfall, such as operational track records from NHC advisories.</skos:definition>
+        <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#Environmental"/>
+        <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Meteorology"/>
     </owl:DatatypeProperty>
     
 
@@ -5267,6 +5332,7 @@
         <rdfs:label xml:lang="en">Outage Event Record</rdfs:label>
         <skos:definition xml:lang="en">A record of one power outage event in one county (gro:representsCounty): a continuous period, from gro:eventStartTime to gro:eventEndTime, during which a significant number of the county&apos;s customers or normally lit areas were without power. Derived by the GeoResilienceKG pipeline from finer-grained outage data: from EAGLE-I customer outage records as a run of readings at or above a customer threshold (with gro:peakCustomersOut), or from NTL outage maps as a run of nights with high outage severity (with gro:peakSeverity, gro:meanSeverity, and gro:derivedFromOutageMap). The record is a member of the derived dataset that names its source (gro:isMemberOfDataset), and gro:detectionMethod states the thresholds used. Linked to the weather events it coincides with (gro:associatedWeatherEvent) and to evidence about individual grid assets (gro:AssetImpact, via gro:forEvent). Describes a gro:PowerOutageEvent (gro:describesEvent). While an outage is under way, live sources yield successive versions of its record, each superseding the last (gro:supersedes), and gro:lifecycleStage says whether the outage is forecast, active, concluded, or finalized.</skos:definition>
         <index-en:inDomain rdf:resource="https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"/>
+        <geooutageonto:finalizationScope rdf:resource="https://purl.archive.org/geooutageonto/#describesEvent"/>
         <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
         <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
         <geooutageonto:supersessionKey rdf:resource="https://purl.archive.org/geooutageonto/#describesEvent"/>
@@ -5316,7 +5382,7 @@
     <owl:Class rdf:about="https://purl.archive.org/geooutageonto/#PowerOutageEvent">
         <rdfs:subClassOf rdf:resource="https://purl.archive.org/geooutageonto/#ResilienceEvent"/>
         <rdfs:label xml:lang="en">Power Outage Event</rdfs:label>
-        <skos:definition xml:lang="en">A loss of electric service to customers in one area, usually a county, over a continuous period. Described by outage event records (gro:OutageEventRecord, which can come from more than one source for the same outage), outage snapshots, and outage forecasts (gro:OutageForecastRecord).</skos:definition>
+        <skos:definition xml:lang="en">A loss of electric service to customers in one area, usually a county, over a continuous period. Described by outage event records (gro:OutageEventRecord, which can come from more than one source for the same outage), outage snapshots, and outage forecasts (gro:OutageForecastRecord). The outages a source reports under one weather event, such as a hurricane, form a storm-wide outage whose county outages are parts of it (gro:partOfEvent); both are linked to the weather event by gro:attributedToWeatherEvent.</skos:definition>
         <index-en:inDomain rdf:resource="https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"/>
         <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
         <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
@@ -5331,7 +5397,7 @@
         <rdfs:subClassOf rdf:resource="https://purl.archive.org/geooutageonto/#StateScopedEntity"/>
         <rdfs:subClassOf rdf:resource="https://purl.archive.org/geooutageonto/#TabularData"/>
         <rdfs:label xml:lang="en">Power Outage Report</rdfs:label>
-        <skos:definition xml:lang="en">One issue of a periodic power outage report published during a hurricane or other emergency, such as a Florida Public Service Commission hurricane season power outage report: a snapshot, at gro:recordDateTime, of the customer accounts without power in the state it covers (gro:representsState), with the totals over the counties it lists (gro:accountsOut, gro:accountsServed), usually the whole state. Names the emergency it was issued for (gro:reportedEventName) and, for a tropical cyclone, links to the storm&apos;s HURDAT2 record (gro:associatedWeatherEvent). Its county and utility rows are gro:CountyOutageReportRecord and gro:UtilityOutageReportRecord instances that point to it by gro:partOfOutageReport; the source document is linked by gro:sourceDownloadUrl.</skos:definition>
+        <skos:definition xml:lang="en">One issue of a periodic power outage report published during a hurricane or other emergency, such as a Florida Public Service Commission hurricane season power outage report: a snapshot, at gro:recordDateTime, of the customer accounts without power in the state it covers (gro:representsState), with the totals over the counties it lists (gro:accountsOut, gro:accountsServed), usually the whole state. Names the emergency it was issued for (gro:reportedEventName) and, for a tropical cyclone, links to the storm&apos;s HURDAT2 record (gro:associatedWeatherEvent) and describes the storm-wide outage (gro:describesEvent, a gro:PowerOutageEvent attributed to the storm). Its county and utility rows are gro:CountyOutageReportRecord and gro:UtilityOutageReportRecord instances that point to it by gro:partOfOutageReport; the source document is linked by gro:sourceDownloadUrl.</skos:definition>
         <index-en:inDomain rdf:resource="https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"/>
         <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
         <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
@@ -5400,7 +5466,7 @@
     <owl:Class rdf:about="https://purl.archive.org/geooutageonto/#RestorationEvent">
         <rdfs:subClassOf rdf:resource="https://purl.archive.org/geooutageonto/#ResilienceEvent"/>
         <rdfs:label xml:lang="en">Restoration Event</rdfs:label>
-        <skos:definition xml:lang="en">The restoration of electric service after a power outage (gro:restorationOf), from when the number of customers without power peaks until service is restored. Described by restoration event records (gro:RestorationEventRecord) and by estimated restoration times (gro:EstimatedRestorationRecord).</skos:definition>
+        <skos:definition xml:lang="en">The restoration of electric service after a power outage (gro:restorationOf), from when the number of customers without power peaks until service is restored. Described by restoration event records (gro:RestorationEventRecord) and by estimated restoration times (gro:EstimatedRestorationRecord). The restoration in one county is part (gro:partOfEvent) of the storm-wide restoration, which restores the storm-wide outage.</skos:definition>
         <index-en:inDomain rdf:resource="https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"/>
         <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
         <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
@@ -5417,6 +5483,7 @@
         <rdfs:label xml:lang="en">Restoration Event Record</rdfs:label>
         <skos:definition xml:lang="en">A record of the restoration of power after one outage in one county (gro:representsCounty), describing a gro:RestorationEvent: when restoration began, at the outage&apos;s peak (gro:eventStartTime, with gro:peakCustomersOut); when 50%, 90%, and 95% of the peak had been restored (gro:restoration50PercentTime, gro:restoration90PercentTime, gro:restoration95PercentTime); and when service was restored, as the number of customers without power fell back below the outage threshold (gro:eventEndTime, absent while restoration continues). Derived from outage snapshots, such as EAGLE-I customer counts or power outage report rows (gro:derivedFromRecord), with the thresholds stated in gro:detectionMethod. Recompiled as new snapshots arrive, each version superseding the last; gro:restorationStatus gives the latest reported status and gro:lifecycleStage the stage.</skos:definition>
         <index-en:inDomain rdf:resource="https://cwrusdle.bitbucket.io/mdsdom/GeoOutageOnto"/>
+        <geooutageonto:finalizationScope rdf:resource="https://purl.archive.org/geooutageonto/#describesEvent"/>
         <geooutageonto:inDomain rdf:resource="https://purl.archive.org/geooutageonto/#EnergyInfrastructure"/>
         <geooutageonto:inSubDomain rdf:resource="https://purl.archive.org/geooutageonto/#Outage"/>
         <geooutageonto:supersessionKey rdf:resource="https://purl.archive.org/geooutageonto/#describesEvent"/>

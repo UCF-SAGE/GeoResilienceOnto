@@ -42,10 +42,19 @@
 <ul>
 <li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#describesEvent</li>
 <li>Added: <https://purl.archive.org/geooutageonto/#supersessionKey> https://purl.archive.org/geooutageonto/#isMemberOfDataset</li>
+<li>Added: <https://purl.archive.org/geooutageonto/#finalizationScope> https://purl.archive.org/geooutageonto/#describesEvent</li>
 <li>Added: <http://www.w3.org/2004/02/skos/core#definition> "A record of one power outage event in one county (gro:representsCounty): a continuous period, from gro:eventStartTime to gro:eventEndTime, during which a significant number of the county's customers or normally lit areas were without power. Derived by the GeoResilienceKG pipeline from finer-grained outage data: from EAGLE-I customer outage records as a run of readings at or above a customer threshold (with gro:peakCustomersOut), or from NTL outage maps as a run of nights with high outage severity (with gro:peakSeverity, gro:meanSeverity, and gro:derivedFromOutageMap). The record is a member of the derived dataset that names its source (gro:isMemberOfDataset), and gro:detectionMethod states the thresholds used. Linked to the weather events it coincides with (gro:associatedWeatherEvent) and to evidence about individual grid assets (gro:AssetImpact, via gro:forEvent). Describes a gro:PowerOutageEvent (gro:describesEvent). While an outage is under way, live sources yield successive versions of its record, each superseding the last (gro:supersedes), and gro:lifecycleStage says whether the outage is forecast, active, concluded, or finalized."@en</li>
 </ul>
 <ul>
 <li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "A record of one power outage event in one county (gro:representsCounty): a continuous period, from gro:eventStartTime to gro:eventEndTime, during which a significant number of the county's customers or normally lit areas were without power. Derived by the GeoResilienceKG pipeline from finer-grained outage data: from EAGLE-I customer outage records as a run of readings at or above a customer threshold (with gro:peakCustomersOut), or from NTL outage maps as a run of nights with high outage severity (with gro:peakSeverity, gro:meanSeverity, and gro:derivedFromOutageMap). The record is a member of the derived dataset that names its source (gro:isMemberOfDataset), and gro:detectionMethod states the thresholds used. Linked to the weather events it coincides with (gro:associatedWeatherEvent) and to evidence about individual grid assets (gro:AssetImpact, via gro:forEvent)."@en</li>
+</ul>
+</li>
+<li><a href="#PowerOutageReport">https://purl.archive.org/geooutageonto/#PowerOutageReport</a>
+<ul>
+<li>Added: <http://www.w3.org/2004/02/skos/core#definition> "One issue of a periodic power outage report published during a hurricane or other emergency, such as a Florida Public Service Commission hurricane season power outage report: a snapshot, at gro:recordDateTime, of the customer accounts without power in the state it covers (gro:representsState), with the totals over the counties it lists (gro:accountsOut, gro:accountsServed), usually the whole state. Names the emergency it was issued for (gro:reportedEventName) and, for a tropical cyclone, links to the storm's HURDAT2 record (gro:associatedWeatherEvent) and describes the storm-wide outage (gro:describesEvent, a gro:PowerOutageEvent attributed to the storm). Its county and utility rows are gro:CountyOutageReportRecord and gro:UtilityOutageReportRecord instances that point to it by gro:partOfOutageReport; the source document is linked by gro:sourceDownloadUrl."@en</li>
+</ul>
+<ul>
+<li>Deleted: <http://www.w3.org/2004/02/skos/core#definition> "One issue of a periodic power outage report published during a hurricane or other emergency, such as a Florida Public Service Commission hurricane season power outage report: a snapshot, at gro:recordDateTime, of the customer accounts without power in the state it covers (gro:representsState), with the totals over the counties it lists (gro:accountsOut, gro:accountsServed), usually the whole state. Names the emergency it was issued for (gro:reportedEventName) and, for a tropical cyclone, links to the storm's HURDAT2 record (gro:associatedWeatherEvent). Its county and utility rows are gro:CountyOutageReportRecord and gro:UtilityOutageReportRecord instances that point to it by gro:partOfOutageReport; the source document is linked by gro:sourceDownloadUrl."@en</li>
 </ul>
 </li>
 <li><a href="#StormEventRecord">https://purl.archive.org/geooutageonto/#StormEventRecord</a>
@@ -189,7 +198,15 @@
 </ul>
 </li>
 </ul></details><details><summary><u>Added object properties</u></summary>
-<ul><li><a href="#derivedFromRecord">https://purl.archive.org/geooutageonto/#derivedFromRecord</a>
+<ul><li><a href="#http://purl.obolibrary.org/obo/BFO_0000132">http://purl.obolibrary.org/obo/BFO_0000132</a>
+</li>
+<li><a href="#attributedToWeatherEvent">https://purl.archive.org/geooutageonto/#attributedToWeatherEvent</a>
+<ul>
+<li>Added: Range https://purl.archive.org/geooutageonto/#WeatherEvent</li>
+<li>Added: domain https://purl.archive.org/geooutageonto/#PowerOutageEvent</li>
+</ul>
+</li>
+<li><a href="#derivedFromRecord">https://purl.archive.org/geooutageonto/#derivedFromRecord</a>
 <ul>
 <li>Added: domain Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
 <li>Added: Range Union of (https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#GeospatialRaster, https://purl.archive.org/geooutageonto/#DataItem)</li>
@@ -236,6 +253,13 @@
 <ul>
 <li>Added: domain Union of (https://purl.archive.org/geooutageonto/#HurricaneAdvisoryRecord, https://purl.archive.org/geooutageonto/#HurricaneEventRecord, https://purl.archive.org/geooutageonto/#OutageEventRecord, https://purl.archive.org/geooutageonto/#RestorationEventRecord)</li>
 <li>Added: Range https://purl.archive.org/geooutageonto/#EventLifecycleStage</li>
+</ul>
+</li>
+<li><a href="#partOfEvent">https://purl.archive.org/geooutageonto/#partOfEvent</a>
+<ul>
+<li>Added: domain https://purl.archive.org/geooutageonto/#ResilienceEvent</li>
+<li>Added: SubProperty of http://purl.obolibrary.org/obo/BFO_0000132</li>
+<li>Added: Range https://purl.archive.org/geooutageonto/#ResilienceEvent</li>
 </ul>
 </li>
 <li><a href="#restorationOf">https://purl.archive.org/geooutageonto/#restorationOf</a>
@@ -407,6 +431,18 @@
 <ul>
 <li>Added: Domain https://purl.archive.org/geooutageonto/#ForecastRecord</li>
 <li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#hurdatRecordIdentifier">https://purl.archive.org/geooutageonto/#hurdatRecordIdentifier</a>
+<ul>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</li>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#string</li>
+</ul>
+</li>
+<li><a href="#isLandfall">https://purl.archive.org/geooutageonto/#isLandfall</a>
+<ul>
+<li>Added: Range http://www.w3.org/2001/XMLSchema#boolean</li>
+<li>Added: Domain https://purl.archive.org/geooutageonto/#HurricaneTrackRecord</li>
 </ul>
 </li>
 <li><a href="#predictedCustomersOut">https://purl.archive.org/geooutageonto/#predictedCustomersOut</a>

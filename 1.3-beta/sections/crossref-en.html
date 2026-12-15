@@ -1036,7 +1036,7 @@ This section provides details for each class and property defined by GeoResilien
     is in domain of
    </dt>
    <dd>
-    <a href="#status" title="https://purl.archive.org/geooutageonto/#status">Storm Status</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hurricaneCategory" title="https://purl.archive.org/geooutageonto/#hurricaneCategory">hurricane category</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hurdatRecordIdentifier" title="https://purl.archive.org/geooutageonto/#hurdatRecordIdentifier">HURDAT2 Record Identifier</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isLandfall" title="https://purl.archive.org/geooutageonto/#isLandfall">Is Landfall</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#status" title="https://purl.archive.org/geooutageonto/#status">Storm Status</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hurricaneCategory" title="https://purl.archive.org/geooutageonto/#hurricaneCategory">hurricane category</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
@@ -1365,7 +1365,7 @@ This section provides details for each class and property defined by GeoResilien
   <h3>Power Outage Event<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#PowerOutageEvent</p>
   <div class="comment">
-   <span class="markdown">A loss of electric service to customers in one area, usually a county, over a continuous period. Described by outage event records (gro:OutageEventRecord, which can come from more than one source for the same outage), outage snapshots, and outage forecasts (gro:OutageForecastRecord).</span>
+   <span class="markdown">A loss of electric service to customers in one area, usually a county, over a continuous period. Described by outage event records (gro:OutageEventRecord, which can come from more than one source for the same outage), outage snapshots, and outage forecasts (gro:OutageForecastRecord). The outages a source reports under one weather event, such as a hurricane, form a storm-wide outage whose county outages are parts of it (gro:partOfEvent); both are linked to the weather event by gro:attributedToWeatherEvent.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1373,6 +1373,12 @@ This section provides details for each class and property defined by GeoResilien
    </dt>
    <dd>
     <a href="#ResilienceEvent" title="https://purl.archive.org/geooutageonto/#ResilienceEvent">Resilience Event</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#attributedToWeatherEvent" title="https://purl.archive.org/geooutageonto/#attributedToWeatherEvent">attributed to weather event</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
@@ -1386,7 +1392,7 @@ This section provides details for each class and property defined by GeoResilien
   <h3>Power Outage Report<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#PowerOutageReport</p>
   <div class="comment">
-   <span class="markdown">One issue of a periodic power outage report published during a hurricane or other emergency, such as a Florida Public Service Commission hurricane season power outage report: a snapshot, at gro:recordDateTime, of the customer accounts without power in the state it covers (gro:representsState), with the totals over the counties it lists (gro:accountsOut, gro:accountsServed), usually the whole state. Names the emergency it was issued for (gro:reportedEventName) and, for a tropical cyclone, links to the storm's HURDAT2 record (gro:associatedWeatherEvent). Its county and utility rows are gro:CountyOutageReportRecord and gro:UtilityOutageReportRecord instances that point to it by gro:partOfOutageReport; the source document is linked by gro:sourceDownloadUrl.</span>
+   <span class="markdown">One issue of a periodic power outage report published during a hurricane or other emergency, such as a Florida Public Service Commission hurricane season power outage report: a snapshot, at gro:recordDateTime, of the customer accounts without power in the state it covers (gro:representsState), with the totals over the counties it lists (gro:accountsOut, gro:accountsServed), usually the whole state. Names the emergency it was issued for (gro:reportedEventName) and, for a tropical cyclone, links to the storm's HURDAT2 record (gro:associatedWeatherEvent) and describes the storm-wide outage (gro:describesEvent, a gro:PowerOutageEvent attributed to the storm). Its county and utility rows are gro:CountyOutageReportRecord and gro:UtilityOutageReportRecord instances that point to it by gro:partOfOutageReport; the source document is linked by gro:sourceDownloadUrl.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1504,10 +1510,16 @@ This section provides details for each class and property defined by GeoResilien
     <a href="#PowerOutageEvent" title="https://purl.archive.org/geooutageonto/#PowerOutageEvent">Power Outage Event</a> <sup class="type-c" title="class">c</sup>, <a href="#RestorationEvent" title="https://purl.archive.org/geooutageonto/#RestorationEvent">Restoration Event</a> <sup class="type-c" title="class">c</sup>, <a href="#WeatherEvent" title="https://purl.archive.org/geooutageonto/#WeatherEvent">Weather Event</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#partOfEvent" title="https://purl.archive.org/geooutageonto/#partOfEvent">part of event</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#describesEvent" title="https://purl.archive.org/geooutageonto/#describesEvent">describes event</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#describesEvent" title="https://purl.archive.org/geooutageonto/#describesEvent">describes event</a> <sup class="type-op" title="object property">op</sup>, <a href="#partOfEvent" title="https://purl.archive.org/geooutageonto/#partOfEvent">part of event</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -1515,7 +1527,7 @@ This section provides details for each class and property defined by GeoResilien
   <h3>Restoration Event<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#RestorationEvent</p>
   <div class="comment">
-   <span class="markdown">The restoration of electric service after a power outage (gro:restorationOf), from when the number of customers without power peaks until service is restored. Described by restoration event records (gro:RestorationEventRecord) and by estimated restoration times (gro:EstimatedRestorationRecord).</span>
+   <span class="markdown">The restoration of electric service after a power outage (gro:restorationOf), from when the number of customers without power peaks until service is restored. Described by restoration event records (gro:RestorationEventRecord) and by estimated restoration times (gro:EstimatedRestorationRecord). The restoration in one county is part (gro:partOfEvent) of the storm-wide restoration, which restores the storm-wide outage.</span>
   </div>
   <dl class="description">
    <dt>
@@ -2388,6 +2400,12 @@ This section provides details for each class and property defined by GeoResilien
    <dd>
     <a href="#TropicalCyclone" title="https://purl.archive.org/geooutageonto/#TropicalCyclone">Tropical Cyclone</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#attributedToWeatherEvent" title="https://purl.archive.org/geooutageonto/#attributedToWeatherEvent">attributed to weather event</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
   </dl>
  </div>
  <div class="entity" id="WeatherEventRecord">
@@ -2443,6 +2461,7 @@ This section provides details for each class and property defined by GeoResilien
  <ul class="hlist">
   <li><a href="#associatedWeatherEvent" title="https://purl.archive.org/geooutageonto/#associatedWeatherEvent">associated weather event</a></li>
   <li><a href="#atPowerPlant" title="https://purl.archive.org/geooutageonto/#atPowerPlant">at power plant</a></li>
+  <li><a href="#attributedToWeatherEvent" title="https://purl.archive.org/geooutageonto/#attributedToWeatherEvent">attributed to weather event</a></li>
   <li><a href="#climateClass" title="https://purl.archive.org/geooutageonto/#climateClass">climate class</a></li>
   <li><a href="#connectsSubstation" title="https://purl.archive.org/geooutageonto/#connectsSubstation">connects substation</a></li>
   <li><a href="#connectsToLine" title="https://purl.archive.org/geooutageonto/#connectsToLine">connects to line</a></li>
@@ -2496,6 +2515,7 @@ This section provides details for each class and property defined by GeoResilien
   <li><a href="#operatedByUtility" title="https://purl.archive.org/geooutageonto/#operatedByUtility">operated by utility</a></li>
   <li><a href="#ownedByUtility" title="https://purl.archive.org/geooutageonto/#ownedByUtility">owned by utility</a></li>
   <li><a href="#partOfEpisode" title="https://purl.archive.org/geooutageonto/#partOfEpisode">part of episode</a></li>
+  <li><a href="#partOfEvent" title="https://purl.archive.org/geooutageonto/#partOfEvent">part of event</a></li>
   <li><a href="#partOfOutageReport" title="https://purl.archive.org/geooutageonto/#partOfOutageReport">part of outage report</a></li>
   <li><a href="#peakHurricaneCategory" title="https://purl.archive.org/geooutageonto/#peakHurricaneCategory">peak hurricane category</a></li>
   <li><a href="#reportedByBalancingAuthority" title="https://purl.archive.org/geooutageonto/#reportedByBalancingAuthority">reported by balancing authority</a></li>
@@ -2553,6 +2573,29 @@ This section provides details for each class and property defined by GeoResilien
     </dt>
     <dd>
      <a href="#PowerPlantRecord" title="https://purl.archive.org/geooutageonto/#PowerPlantRecord">Power Plant Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="attributedToWeatherEvent">
+  <h3>attributed to weather event<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#attributedToWeatherEvent</p>
+  <div class="comment">
+   <span class="markdown">Links a power outage to the weather event it is attributed to: by its source, such as the outages in a Florida Public Service Commission report issued for a named hurricane; or, for a source that names no weather event (such as EAGLE-I customer outage counts), by the documented space-and-time match of the pipeline that derived the outage's records, stated in their gro:detectionMethod (such as a hurricane track passing within a set distance of the county around the outage's start). Either way it does not claim that every outage counted was caused by the weather event. The store's source episodes show which source made each link. Given both on a storm-wide outage and on its county parts (gro:partOfEvent), so either can be found from the storm. Between records, gro:associatedWeatherEvent records a space-and-time coincidence without attributing the outage.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#PowerOutageEvent" title="https://purl.archive.org/geooutageonto/#PowerOutageEvent">Power Outage Event</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#WeatherEvent" title="https://purl.archive.org/geooutageonto/#WeatherEvent">Weather Event</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -3833,6 +3876,35 @@ This section provides details for each class and property defined by GeoResilien
    </dl>
   </div>
  </div>
+ <div class="entity" id="partOfEvent">
+  <h3>part of event<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#partOfEvent</p>
+  <div class="comment">
+   <span class="markdown">Links an event to a larger event it is part of: the power outage in one county to the storm-wide outage it belongs to, or the restoration of power in one county to the storm-wide restoration. A part has the same kind as the whole (an outage is part of an outage, a restoration of a restoration). Records about the whole, such as a state's outage totals, describe the whole; records about one county describe the part.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="http://purl.obolibrary.org/obo/BFO_0000132" target="_blank" title="http://purl.obolibrary.org/obo/BFO_0000132">B F O 0000132</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#ResilienceEvent" title="https://purl.archive.org/geooutageonto/#ResilienceEvent">Resilience Event</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#ResilienceEvent" title="https://purl.archive.org/geooutageonto/#ResilienceEvent">Resilience Event</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="partOfOutageReport">
   <h3>part of outage report<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#partOfOutageReport</p>
@@ -4247,8 +4319,10 @@ This section provides details for each class and property defined by GeoResilien
   <li><a href="#hourlyInterchange" title="https://purl.archive.org/geooutageonto/#hourlyInterchange">Hourly Interchange (MWh)</a></li>
   <li><a href="#hourlyNetGeneration" title="https://purl.archive.org/geooutageonto/#hourlyNetGeneration">Hourly Net Generation (MWh)</a></li>
   <li><a href="#hourlyTotalInterchange" title="https://purl.archive.org/geooutageonto/#hourlyTotalInterchange">Hourly Total Interchange (MWh)</a></li>
+  <li><a href="#hurdatRecordIdentifier" title="https://purl.archive.org/geooutageonto/#hurdatRecordIdentifier">HURDAT2 Record Identifier</a></li>
   <li><a href="#instrumentMode" title="https://purl.archive.org/geooutageonto/#instrumentMode">Instrument Mode</a></li>
   <li><a href="#isBifacial" title="https://purl.archive.org/geooutageonto/#isBifacial">Is Bifacial</a></li>
+  <li><a href="#isLandfall" title="https://purl.archive.org/geooutageonto/#isLandfall">Is Landfall</a></li>
   <li><a href="#isMaxVoltageInferred" title="https://purl.archive.org/geooutageonto/#isMaxVoltageInferred">Is Maximum Voltage Inferred</a></li>
   <li><a href="#isMinVoltageInferred" title="https://purl.archive.org/geooutageonto/#isMinVoltageInferred">Is Minimum Voltage Inferred</a></li>
   <li><a href="#isUnderground" title="https://purl.archive.org/geooutageonto/#isUnderground">Is Underground</a></li>
@@ -6313,6 +6387,29 @@ This section provides details for each class and property defined by GeoResilien
    </dl>
   </div>
  </div>
+ <div class="entity" id="hurdatRecordIdentifier">
+  <h3>HURDAT2 Record Identifier<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#hurdatRecordIdentifier</p>
+  <div class="comment">
+   <span class="markdown">The record identifier HURDAT2 gives a best-track point, verbatim: C = closest approach to a coast without landfall, G = genesis, I = intensity peak (pressure and wind), L = landfall (see gro:isLandfall), P = minimum central pressure, R = additional detail on rapid intensification, S = change of status, T = additional detail on the track, W = maximum sustained wind. Absent on the regular 6-hourly points, which have none.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#HurricaneTrackRecord" title="https://purl.archive.org/geooutageonto/#HurricaneTrackRecord">Hurricane Track Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="instrumentMode">
   <h3>Instrument Mode<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#instrumentMode</p>
@@ -6349,6 +6446,29 @@ This section provides details for each class and property defined by GeoResilien
     </dt>
     <dd>
      <a href="#SolarGeneratorRecord" title="https://purl.archive.org/geooutageonto/#SolarGeneratorRecord">Solar Generator Record</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isLandfall">
+  <h3>Is Landfall<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#isLandfall</p>
+  <div class="comment">
+   <span class="markdown">True on a track record at which the storm's center crossed a coastline: a landfall. In HURDAT2 these are the best-track points with record identifier L (gro:hurdatRecordIdentifier), which are often between the 6-hourly synoptic times, and include landfalls outside the United States (e.g., Cuba or Mexico); the landfall's place follows from the record's gro:lat and gro:lon. Absent (not false) on records that make no statement about landfall, such as operational track records from NHC advisories.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#HurricaneTrackRecord" title="https://purl.archive.org/geooutageonto/#HurricaneTrackRecord">Hurricane Track Record</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -9942,7 +10062,7 @@ This section provides details for each class and property defined by GeoResilien
   <h3>finalization scope<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://purl.archive.org/geooutageonto/#finalizationScope</p>
   <div class="comment">
-   <span class="markdown">Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record's slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm's HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point.</span>
+   <span class="markdown">Names a property that scopes the records of the class it is stated on that a finalized record replaces as a whole. When a record of the class from the most trusted tier (gro:TrustTierOfficialRecord) is recorded, every current record of the class from a less trusted tier with the same values for all of the scope properties stops being current at that time (gro:retires), whether or not it is in the finalized record's slot, and a less trusted record of the class recorded later in the same scope is never current. A scope property that a record lacks counts as one shared value, as for gro:supersessionKey. Not inherited by subclasses. Stated on gro:HurricaneTrackRecord with gro:describesEvent, so that a storm's HURDAT2 best track replaces its whole operational track, including positions at advisory times for which the best track has no point; and on gro:OutageEventRecord and gro:RestorationEventRecord with gro:describesEvent, so that a county outage's record derived from a finalized dataset (such as EAGLE-I) replaces the records derived from live reports (such as the Florida PSC's), which are in other slots because their dataset differs.</span>
   </div>
  </div>
  <div class="entity" id="https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html#inDomain">
